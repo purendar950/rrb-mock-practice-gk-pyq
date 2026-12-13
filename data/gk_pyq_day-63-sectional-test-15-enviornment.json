@@ -1,0 +1,282 @@
+[
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "5f632efee1bf981521901fae",
+  "q": "What is the pH value of acid rain?",
+  "o": [
+   "Less than 5.6",
+   "More than 5.6",
+   "Equal to 7.0 ",
+   "More than 7.0"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Less than 5.6</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Acid rain is caused by a chemical reaction that begins when compounds like sulfur dioxide and nitrogen oxides are discharged into the air</strong>.</li>\n\t<li>These substances can rise very high into the atmosphere, where they mix and react with water, oxygen, and other chemicals to form more acidic pollutants, known as<strong> acid rain</strong>.</li>\n\t<li>Human activities are the main cause of acid rain.</li>\n\t<li>Over the past few decades,<strong> humans have released so many different chemicals into the air</strong> that they have changed the mix of gases in the atmosphere.</li>\n\t<li>Power plants release the majority of sulfur dioxide and much of the nitrogen oxides when they burn fossil fuels, such as coal, to produce electricity.</li>\n\t<li><strong>Besides, the exhausts from cars, trucks, and buses release nitrogen oxides and </strong><strong>sulphur dioxide into the air. These pollutants cause acid rain</strong>.</li>\n</ul>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></p>\n\n<ul>\n\t<li><span class=\"ILfuVd NA6bn\" style=\"\"><span class=\"hgKElc\" style=\"\"><b style=\"\">pH</b>: Potential of Hydrogen </span></span></li>\n\t<li>pH is a measure of how acidic/basic water is.</li>\n\t<li>The range goes from 0 to 14, with 7 being neutral. pHs of less than 7 symbolize acidity, whereas a pH of greater than 7 indicates a base.</li>\n\t<li>The concept of pH value is introduced in 1909 by S&oslash;ren S&oslash;rensen as a suitable way of expressing acidity&mdash;the negative logarithm of hydrogen ion concentration.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "6213906e34955d9f08d7e45b",
+  "q": "<span style=\"\">Which of the following is called the secondary air pollutant?</span>",
+  "o": [
+   "Sulphur Dioxide",
+   "<span style=\"\">Carbon Monoxide</span>",
+   "<span style=\"\">Nitrogen Dioxide</span>",
+   "Ozone"
+  ],
+  "a": 1,
+  "s": "<p><u><strong>Concept:</strong></u></p>\n\n<p><strong>Air pollutants:</strong></p>\n\n<ul>\n\t<li>Pollutants are classified in different ways.</li>\n\t<li>According to origin pollutants are two types.</li>\n</ul>\n\n<p><span style=\"font-weight: 700; \"><u>Explanation:</u></span></p>\n\n<p><strong>Primary pollutants:</strong></p>\n\n<ul>\n\t<li>These are directly<strong> emitted from the sources in the atmosphere in a harmful form.</strong></li>\n\t<li>They can be <strong>natural (volcanic eruptions or fires, for example) or of anthropogenic origin (carbon monoxide from vehicles).</strong></li>\n</ul>\n\n<p><strong>Secondary Pollutants:</strong></p>\n\n<ul>\n\t<li>These are <strong>derived from primary pollutants</strong> due to<strong> chemical or photochemical reactions </strong>in the atmosphere they become hazardous after reaction in the air. </li>\n\t<li>The best known of the secondary pollutants is certain gases that are synthesized by photochemical reactions in the lower atmosphere.</li>\n\t<li>The primary emitted chemicals in these reactions are hydrocarbons and gaseous oxides of nitrogen such as nitric oxide and nitrogen dioxide. </li>\n\t<li>Its origin lies in the interactions between the primary emissions in the atmosphere.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<p><strong>Examples of primary and secondary air pollutants:</strong></p>\n\n<table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:300px;\" width=\"300\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td style=\"height:22px;\">\n\t\t\t<p align=\"center\"><strong>Primary Pollutants</strong></p>\n\t\t\t</td>\n\t\t\t<td style=\"height:22px;\">\n\t\t\t<p align=\"center\"><strong>Secondary Pollutants</strong></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"height:103px;\">\n\t\t\t<ul>\n\t\t\t\t<li>Carbon monoxide (CO)</li>\n\t\t\t\t<li>Oxides of nitrogen (NOx, NO)</li>\n\t\t\t\t<li>Sulfur oxides (SOx)</li>\n\t\t\t\t<li>Volatile organic compounds (VOCs) highly</li>\n\t\t\t\t<li>Particulate matter (dust, ash, salt particles)</li>\n\t\t\t</ul>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<ul>\n\t\t\t\t<li>Ozone</li>\n\t\t\t\t<li>PAN</li>\n\t\t\t\t<li>Smog</li>\n\t\t\t\t<li>Formaldehyde</li>\n\t\t\t\t<li>Sulphuric Acid</li>\n\t\t\t</ul>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<p><u><strong>Thus, o<span style=\"\">zone is called the secondary air pollutant.</span></strong></u></p>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "5ea4618df60d5d53736fd6ad",
+  "q": "Which of the following gases is <strong>NOT </strong>a major greenhouse gas that causes climate change?",
+  "o": [
+   "Carbon dioxide",
+   "Methane",
+   "Carbon monoxide",
+   "Nitrous oxide"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>Carbon monoxide.</strong></u></p>\n\n<p><strong>Carbon monoxide</strong> is <u><strong>NOT</strong></u> a <strong>major greenhouse gas</strong>.</p>\n\n<ul>\n\t<li>Carbon monoxide is <strong>toxic to animals</strong> that use hemoglobin as an oxygen carrier.</li>\n\t<li>A greenhouse gas is a gas that absorbs and emits radiant energy within the thermal infrared range.</li>\n\t<li>Greenhouse gases cause the greenhouse effect on planets.</li>\n\t<li>The primary greenhouse gases in Earth's atmosphere are <strong>Water vapor</strong>, <strong>Carbon dioxide</strong>, <strong>Methane</strong>, <strong>Nitrous oxide</strong>, and <strong>Ozone</strong>.</li>\n</ul>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:350px;\">\n\t<caption><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></caption>\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>Methane</td>\n\t\t\t<td>\n\t\t\t<ul>\n\t\t\t\t<li>A hydrocarbon gas is produced both through natural sources and human activities.</li>\n\t\t\t\t<li>Methane is a far more active greenhouse gas than carbon dioxide, but also one which is much less abundant in the atmosphere.</li>\n\t\t\t</ul>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Carbon dioxide</td>\n\t\t\t<td>\n\t\t\t<ul>\n\t\t\t\t<li>A minor but very important component of the atmosphere.</li>\n\t\t\t\t<li>Released through human activities such as deforestation and burning fossil fuels, as well as natural processes such as respiration and volcanic eruptions.</li>\n\t\t\t\t<li>Carbon dioxide is the most important of Earth's long-lived greenhouse gases.</li>\n\t\t\t</ul>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Nitrous oxide</td>\n\t\t\t<td>\n\t\t\t<ul>\n\t\t\t\t<li>Nitrous oxide, commonly known as laughing gas or nitrous.</li>\n\t\t\t\t<li>A powerful greenhouse gas produced by soil cultivation practices.</li>\n\t\t\t\t<li>Nitrous oxide is a powerful oxidizer similar to molecular oxygen.</li>\n\t\t\t</ul>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "6469c9cd9e61173ced3dcc7b",
+  "q": "Which pollution causes Itai-Itai disease in human beings?",
+  "o": [
+   "Mercury pollution",
+   "Cadmium pollution",
+   "Arsenic pollution",
+   "Nitrate pollution"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <strong>Cadmium pollution.</strong></p>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></p>\n\n<ul>\n\t<li><strong> </strong>Itai-Itai, which literally translates to <strong>'it hurts, it hurts' is the name given to cadmium poisoning.</strong></li>\n\t<li><strong>The disease Itai Itai is caused by Cadmium.</strong></li>\n\t<li>This name was given to the disease by the locals of <strong>Toyama Prefecture of Japan in 1912</strong>.</li>\n\t<li>This disease was recognized as the Four Big <strong>Pollution Diseases of Japan.</strong></li>\n\t<li>Cadmium is a naturally occurring toxic heavy metal.</li>\n\t<li>It is an extremely toxic industrial and environmental pollutant classified as a human carcinogen.</li>\n\t<li>It is used in the manufacturing of NiCd rechargeable batteries.</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/06/Annotation%202021-06-13%20200132.png\" style=\"color: rgb(33, 37, 41); width: 300px; height: 300px;\" /></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span> </p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:350px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><strong>Element<span style=\"white-space:pre\"> </span></strong></td>\n\t\t\t<td><strong><span style=\"color: rgb(33, 37, 41);\">Disease</span></strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<div>Mercury<span style=\"white-space:pre\"> </span></div>\n\t\t\t</td>\n\t\t\t<td><span style=\"color: rgb(33, 37, 41);\">Minamata</span></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"color: rgb(33, 37, 41);\">Nitrate</span><span style=\"color: rgb(33, 37, 41); white-space: pre;\"> </span></td>\n\t\t\t<td><span style=\"color: rgb(33, 37, 41);\">Blue baby syndrome</span></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"color: rgb(33, 37, 41);\">Arsenic</span><span style=\"color: rgb(33, 37, 41); white-space: pre;\"> </span></td>\n\t\t\t<td><span style=\"color: rgb(33, 37, 41);\">Blackfoot</span></td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "63a1857f8e7ce2f34ee9a47c",
+  "q": "The pollutants which move downwards with percolating ground water are called",
+  "o": [
+   "<span style=\"\">Earthites</span>",
+   "<span style=\"\">Leachates</span>",
+   "<span style=\"\">Pericardial</span>",
+   "<span style=\"\">Percolates</span>"
+  ],
+  "a": 1,
+  "s": "<p><span style=\"\">The correct answer is <strong>'Leachates'</strong>.</span></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><strong>The pollutants which move downwards with percolating groundwater are called leachates.</strong></li>\n\t<li>Leachate can be defined as a liquid that passes through or <strong>leaches through a landfill</strong> and has extracted, dissolved, and suspended matter in it.</li>\n\t<li>They are the <strong>pollutants</strong> found in groundwater which <strong>makes it unfit for use</strong> thus causing a great problem.</li>\n\t<li>In <strong>older landfills</strong> and those with <strong>no membrane </strong>between<strong> </strong>the<strong> waste </strong>and the <strong>underlying geology</strong>, leachate is free to <strong>egress the waste directly into</strong> the <strong>groundwater</strong>.</li>\n\t<li>In such cases, <strong>high concentrations</strong> of leachate are often found in nearby <strong>springs and flushes.</strong></li>\n</ul>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></strong></p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:350px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><strong>Term</strong></td>\n\t\t\t<td style=\"text-align: center;\"><strong>Meaning</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><span style=\"\">Earthites</span></td>\n\t\t\t<td style=\"text-align: center;\">A person from planet Earth (nonstandard)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><span style=\"\">Pericardial</span></td>\n\t\t\t<td style=\"text-align: center;\">of or relating to the Pericardium (the membranous sac enclosing the heart)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><span style=\"\">Percolates</span></td>\n\t\t\t<td style=\"text-align: center;\">to pass (a liquid) gradually through small spaces or a porous substance</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "62b6a3d35afa9f3cba9b076c",
+  "q": "Which pH range of rain water is considered as indicator of acid rain?",
+  "o": [
+   "Below 5.6",
+   "Above 7",
+   "From 6.2 to 6.9",
+   "8.2 to 12"
+  ],
+  "a": 1,
+  "s": "<p><u><strong>Concept:</strong></u></p>\n\n<p><b>pH:</b></p>\n\n<ul>\n\t<li>pH should be thought of simply as a number which <strong>indicates</strong> the<strong> acidic or basic</strong> <strong>nature </strong>of a solution.</li>\n\t<li>The<strong> pH</strong> of a <strong>neutral solution is 7.</strong></li>\n\t<li>Values<strong> less than 7 </strong>on the pH scale represent an <strong>acidic solution.</strong></li>\n</ul>\n\n<p><u><strong>Explanation:</strong></u></p>\n\n<p><strong>Acid rain:</strong></p>\n\n<ul>\n\t<li>When the pH of the <strong>rainwater drops below 5.6,</strong> it is called <strong>acid rain.</strong></li>\n\t<li>Acid rain refers to the ways in which <strong>acid</strong> from the <strong>atmosphere</strong> is <strong>deposited on the earth's surface</strong>.</li>\n\t<li><strong>Oxides of nitrogen</strong> and sulphur which are <strong>acidic in nature</strong> can be <strong>blown by the wind</strong> along with <strong>solid particles</strong> in the <strong>atmosphere</strong> and finally settle down either on the ground as <strong>dry deposition</strong> or in<strong> water, fog and snow</strong> as wet deposition.</li>\n\t<li>Acid rain is a byproduct of a variety of <strong>human activities</strong> that emit the oxides of <strong>sulphur and nitrogen</strong> into the <strong>atmosphere.</strong></li>\n</ul>\n\n<p><strong><u>Thus, b<span style=\"\">elow the 5.6 pH range of rainwater is considered an indicator of acid rain.</span></u></strong></p>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "63b1435af945e6fdf903940d",
+  "q": "Chlorofluorocarbons (CFCs) are also known as ________.  ",
+  "o": [
+   "Chlorocarbon",
+   "Fluoromethane",
+   "Anisol",
+   "Freon"
+  ],
+  "a": 3,
+  "s": "<p style=\"color: rgb(33, 37, 41);\">The correct answer is <span style=\"font-weight: bolder;\"><u>Freon.</u></span></p>\n\n<p style=\"color: rgb(33, 37, 41);\"><span style=\"font-weight: bolder;\"><u><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points:</u></span></strong></span></span></u>Freon</span></p>\n\n<ul>\n\t<li>Freon is a <span style=\"font-weight: bolder;\">simple fluorinated aliphatic organic compound </span>that is used in commerce and industry.</li>\n\t<li>In addition to fluorine and carbon, Freons often contain <span style=\"font-weight: bolder;\">hydrogen, chlorine, or bromine.</span></li>\n\t<li>Thus, Freons are types of <span style=\"font-weight: bolder;\">chlorofluorocarbons (CFCs), hydrochlorofluorocarbons (HCFCs), and related compounds.</span></li>\n\t<li>The name Freon is a trademark registered by <span style=\"font-weight: bolder;\">E.I. du Pont de Nemours &amp; Company.</span></li>\n\t<li>The Freons are<span style=\"font-weight: bolder;\"> colorless, odorless, nonflammable, noncorrosive</span> gases or liquids of low toxicity that were introduced as refrigerants in the 1930s.</li>\n\t<li>They also proved useful as <span style=\"font-weight: bolder;\">propellants for aerosols</span> and in numerous technical applications.</li>\n\t<li>Their <span style=\"font-weight: bolder;\">low boiling points, low surface tension, and low viscosity</span> make them especially useful refrigerants.</li>\n\t<li>They are <span style=\"font-weight: bolder;\">extremely stable, inert compounds.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "61d3ef7d67b24dd8f7cad01b",
+  "q": "Which of the following Ultraviolet rays is most dangerous?",
+  "o": [
+   "UV - A",
+   "UV - B",
+   "UV - C",
+   "None"
+  ],
+  "a": 2,
+  "s": "<p style=\"\"><u><span style=\"font-weight: 700;\">Explanation:</span></u></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">UV</span><span style=\"font-weight: 700;\">-C Ra</span><span style=\"font-weight: 700;\">ys are most dangerous</span> because they penetrate the second layer of skin and causes skin cancer.</li>\n</ul>\n\n<p><span style=\"font-weight: 700;\">The three types of UV rays and their effects are as follows:</span></p>\n\n<ul style=\"\">\n\t<li>E = h&nu; [&nu; = frequency]</li>\n\t<li>E &prop; &nu; </li>\n\t<li><span style=\"color: rgb(32, 33, 36);\">From this equation, you can see that as wavelength increases, the frequency of the wave decreases.</span></li>\n\t<li><span style=\"color: rgb(32, 33, 36);\">The energy associated with a wave is directly proportional to its frequency.</span></li>\n\t<li><span style=\"color: rgb(32, 33, 36);\">Hence, </span><span style=\"font-weight: 700;\">the higher the frequency</span><span style=\"color: rgb(32, 33, 36);\">,<span style=\"font-weight: 700;\"> the shorter the wavelength and the higher the energy of the wave.</span></span></li>\n\t<li><font color=\"#202124\"><span style=\"font-weight: 700;\">Hence, UV C having a wavelength of 100nm has the highest damaging effect, i.e. more dange</span><span style=\"font-weight: 700;\">rous,</span></font><span style=\"font-weight: 700;\"> when compared to UV A.</span></li>\n</ul>\n\n<p><u><strong><span style=\"font-weight: 700;\">​Thus, </span><span style=\"\">UV C is the most dangerous ultraviolet ray.</span></strong></u></p>\n\n<p style=\"\"><font color=\"#202124\"><span style=\"font-weight: 700;\">​</span></font><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/22/01/61d3ef7d67b24dd8f7cad01b_16413985268391.png\" /></p>\n\n<ul style=\"\">\n\t<li>Although <span style=\"font-weight: 700;\">UV C is more dangerous they do not pass through the Earth's atmosphere.</span></li>\n\t<li>It is <span style=\"font-weight: 700;\">completely absorbed by the ozone layer.</span></li>\n\t<li>UVC radiation can <span style=\"font-weight: 700;\">cause severe burns of the skin and eye injuries (photokeratitis).</span></li>\n\t<li>These <span style=\"font-weight: 700;\">changes occur rapidly when coming in contact with UV C when compared to UV A.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "5e0ded69e2686a659da2928f",
+  "q": "Human activities that cause climate change on the earth include",
+  "o": [
+   "Burning of forests",
+   "Agricultural activities",
+   "Use of aerosol cans",
+   "All of the above"
+  ],
+  "a": 0,
+  "s": "<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p><span style=\"font-weight: 700;\">​Climate change:</span></p>\n\n<ul>\n\t<li>The type of climate we experience now might be prevailing over the last 10,000 years with minor and occasionally wide fluctuations.</li>\n\t<li>The planet earth has <span style=\"font-weight: 700;\">witnessed many variations in climate since the beginning.</span></li>\n\t<li>The causes of climate change are many, <span style=\"font-weight: 700;\">population increase, natural phenomenon, terrestrial causes, biodiversity loss alongwith global warming.</span></li>\n\t<li>Human activities cause climate change by affecting the Earth's atmosphere.</li>\n\t<li>CO<sub>2 </sub>which is responsible for man-made global warming is highly produced by human activities.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Manmade or anthropogenic causes are the most significant effect of climate change.</li>\n\t<li>The <span style=\"font-weight: 700;\">increasing </span>trend in the <span style=\"font-weight: 700;\">concentration of greenhouse gases</span> in the atmosphere is <span style=\"font-weight: 700;\">likely to cause global warming.</span></li>\n</ul>\n\n<p><strong>Some human activities that cause climate change:</strong></p>\n\n<ul>\n\t<li>Burning of forests.</li>\n</ul>\n\n<ul>\n\t<li>Agricultural activities.</li>\n</ul>\n\n<ul>\n\t<li>Use of aerosol cans.</li>\n</ul>\n\n<ul>\n\t<li>Burning of fossil fuels.</li>\n</ul>\n\n<ul>\n\t<li>Cement manufacturing.</li>\n</ul>\n\n<ul>\n\t<li>Urbanization.</li>\n\t<li>Deforestation, etc.</li>\n</ul>\n\n<p><u><strong>Thus, human activities that cause climate change on the earth include all the above.</strong></u></p>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "657043ad4408cda9cb8300df",
+  "q": "__________ is the process of overgrowth of plants and algae in lakes. ",
+  "o": [
+   "Photosynthesis",
+   "Eutrophication",
+   "Reproduction",
+   "Transpiration"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong><span style=\"color: rgb(33, 37, 41);\">Eutrophication</span>.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); font-weight: var(--bs-body-font-weight); text-align: var(--bs-body-text-align);\">​​</span></strong></span></p>\n\n<p> </p>\n\n<ul>\n\t<li>Eutrophication occurs when excessive nutrients, particularly nitrogen and phosphorus, enter a water body. <em><strong>Hence, option 2 is correct.</strong></em></li>\n\t<li><strong>These nutrients promote the rapid growth of plants and algae, leading to:</strong>\n\t<ul>\n\t\t<li><strong>Algal blooms, </strong>which can deplete oxygen in the water.</li>\n\t\t<li><strong>Decreased biodiversity as aquatic life s</strong>truggles to survive due to low oxygen levels (hypoxia).</li>\n\t\t<li><strong>Water quality degradation, </strong>impacting ecosystems and human uses.</li>\n\t</ul>\n\t</li>\n\t<li>Eutrophication can occur naturally over time but is often accelerated by human activities, such as agricultural runoff, sewage discharge, and industrial effluents.</li>\n</ul>\n\n<p> </p>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "5f00bd2bac49d82b268c9cc8",
+  "q": "Which among the following pollutants is a secondary pollutant?",
+  "o": [
+   "Ozone ",
+   "Nitrogen Oxide ",
+   "Sulphur Dioxide ",
+   "Carbon Monoxide "
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is option<strong> 1</strong> i.e <strong><u>Ozone</u></strong>.</p>\n\n<ul>\n\t<li>Secondary pollutants are <strong>not emitted directly</strong> from a source like the primary pollutant.\n\n\t<ul>\n\t\t<li>Secondary pollutants are pollutants formed from the combination of primary pollutants with some other compound in the atmosphere.</li>\n\t\t<li>Examples of secondary pollutants are <strong>Ozone</strong>, PAN (Peroxy acetyl nitrate), Smog, and Secondary particulate matter.</li>\n\t</ul>\n\t</li>\n\t<li>Ozone is a highly reactive allotrope of Oxygen.\n\t<ul>\n\t\t<li>Chemical formula: <strong>O<sub>3</sub>.</strong></li>\n\t\t<li>Ozone is present in the <strong>Stratosphere.</strong></li>\n\t\t<li>Ozone will absorb most of the ultraviolet (UV) radiation emitted by the Sun.</li>\n\t\t<li><strong>Chlorofluorocarbons </strong>(CFCs) is one of the main substance that causes ozone depletion.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Sulfur dioxide</strong> is a toxic gas responsible for the smell of burnt matches.</li>\n\t<li><strong>Carbon monoxide</strong> is a toxic gas produced from the partial oxidation of carbon-containing compounds.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "614ad170b4f53870fa37469f",
+  "q": "Which of the following air pollutants combines with hemoglobin and reduces the oxygen supply of organs?",
+  "o": [
+   "Sulphur Dioxide",
+   "Carbon Dioxide",
+   "Ozone",
+   "Carbon Monoxide"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <b><u>Carbon Monoxide.</u></b></p>\n\n<p style=\"\"><span style=\"font-weight: 700;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /> <strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span>Carbon monoxide:</span></p>\n\n<ul style=\"\">\n\t<li>Carbon monoxide (CO is a colourless, odourless, tasteless, and toxic air pollutant which is produced in the incomplete combustion of carbon-containing fuels, such as gasoline, natural gas, oil, coal, and wood.</li>\n\t<li>The emission of carbon monoxide CO from automobiles has caused a hazard to human health.</li>\n\t<li><span style=\"font-weight: 700;\">The binding of carbon monoxide to hemoglobin, forming carboxyhemoglobin, reduces the amount of oxygen available to the heart muscle and other tissues for synthesizing ATP.</span></li>\n</ul>\n\n<p style=\"\"><span style=\"font-weight: 700;\">​Particulate Matter:</span></p>\n\n<ul style=\"\">\n\t<li>Particulate matter are small particles which remain suspended in air. The reduce visibility by scattering and carry aeroallergens by providing them surface.</li>\n</ul>\n\n<p style=\"\"><span style=\"font-weight: 700;\">Nitrogen Oxides:</span></p>\n\n<ul style=\"\">\n\t<li>Photochemical smog is haze in the atmosphere accompanied by high levels of ozone and nitrogen of sunlight on pollutants.</li>\n</ul>\n\n<p style=\"\"><span style=\"font-weight: 700;\">Sulphur dioxide:</span></p>\n\n<ul style=\"\">\n\t<li>Sulphur dioxide is the basic air pollutant amongst all the oxides of sulphur.</li>\n\t<li>SO<span style=\" line-height: 0; position: relative; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">2</span> is an irritant gas, and when inhaled, affects our mucous membranes.</li>\n\t<li><span style=\"font-weight: 700;\">Sulphur dioxide causes respiratory disease in living beings.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "5fffe075202e28ae1a19abe8",
+  "q": "The main gas responsible for ozone depletion is:",
+  "o": [
+   "Carbon dioxide",
+   "Nitrogen dioxide",
+   "Methane",
+   "Chloro fluro carbon"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Chloro Fluro carbon</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The <strong>ozone layer</strong> is a <strong>layer</strong> in the <strong>earth's stratosphere</strong> that <strong>contains</strong> <strong>high levels of ozone</strong>. </li>\n\t<li>This layer of <strong>ozone absorbs</strong> <strong>97 - 99 %</strong> of the <strong>UV radiation from the sun </strong>and <strong>protects </strong>the <strong>earth </strong>from <strong>UV rays</strong>.</li>\n\t<li><strong>Chemical compounds</strong> that cause <strong>ozone layer</strong> <strong>depletion </strong>is called <strong>(ODSs)</strong> <strong>Ozone Depleting Substances.</strong></li>\n\t<li><strong>Chlorofluorocarbons, Carbon tetrachloride, hydrochlorofluorocarbons, methyl chloroform, hydro Bromo fluorocarbons, halons are examples of ODSs.</strong></li>\n\t<li>When <strong>ODSs </strong>come into <strong>contact </strong>with <strong>ozone</strong>, they <strong>destroy </strong>it and it is <strong>called Ozone layer depletion</strong>.</li>\n</ul>\n\n<p>​<span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>On <strong>earth</strong>, <strong>Fauna</strong> is also adversely <strong>affected </strong>by <strong>ozone layer depletion</strong>.</li>\n\t<li><strong>16 September</strong> is <strong>observed </strong>as \"<strong>World Ozone day</strong>\".</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "64ec408f612b3cedc7afa575",
+  "q": "Concentration of which of the following Green house gas is not directly influenced by human activities?",
+  "o": [
+   "Ozone",
+   "Carbon dioxide",
+   "Water Vapour",
+   "<span style=\"color: rgb(33, 37, 41);\">Methane</span>"
+  ],
+  "a": 2,
+  "s": "<p>The Correct answer is <u><strong>Water Vapour</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Greenhouse gases are those <strong>that absorb and emit infrared radiation in the wavelength range emitted by Earth</strong>.</li>\n\t<li><strong>Carbon dioxide (0.04%), nitrous oxide, methane, and ozone</strong> are trace gases that account for<strong> almost 0.1% of Earth's atmosphere</strong> and have an appreciable greenhouse effect. In order, the most abundant (clarification needed) greenhouse gases in Earth's atmosphere are</li>\n</ul>\n\n<ol style=\"margin-left: 40px;\">\n\t<li>Water vapour (H2O)</li>\n\t<li>Carbon dioxide (CO2)</li>\n\t<li>Methane (CH4)</li>\n\t<li>Nitrous oxide (N2O)</li>\n\t<li>Ozone (O3)</li>\n\t<li>Chlorofluorocarbons (CFCs)</li>\n\t<li>Hydrofluorocarbons (includes HCFCs and HFCs)</li>\n</ol>\n\n<ul>\n\t<li><strong>Out of these GHGs Water Vapour is not created by human activity</strong>. All the other GHG are emitted through Vehicular emission, Industry, Cooling Devices etc.</li>\n\t<li>Atmospheric concentrations are <strong>determined by the balance between sources (emissions of the gas from human activities and natural systems) and sinks (the removal of the gas from the atmosphere by conversion to a different chemical compound or absorption by bodies of water)</strong>. </li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "6460ac92ca8e8f72e78d5288",
+  "q": "Which of the following is not a biodegradable polluter? ",
+  "o": [
+   "Faecal matter",
+   "Pesticide",
+   "Urine",
+   "Domestic waste"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <strong><span style=\"color: rgb(33, 37, 41);\">Pesticide.</span></strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Biodegradable pollutants </strong>are substances or materials that can be broken down and decomposed by natural processes, such as bacteria or other living organisms, into simpler and non-harmful compounds.</li>\n\t<li>These pollutants include organic materials like<strong> food waste, paper, and natural fibers.</strong></li>\n\t<li><strong>Non-biodegradable pollutants</strong>, on the other hand, are substances or materials that do not break down easily or naturally in the environment over a short period of time.</li>\n\t<li>They persist in the environment and can cause long-term harm. Examples of non-biodegradable pollutants include <strong>plastics, certain chemicals, heavy metals, and synthetic materials.</strong></li>\n\t<li><strong>Faecal matter - </strong>Biodegradable organic waste from the digestive system of animals and humans that can be broken down by bacteria and other microorganisms.</li>\n\t<li><strong>Urine - </strong>Biodegradable liquid waste produced by the kidneys that contains dissolved waste products and can decompose naturally.</li>\n\t<li><strong>Domestic waste -</strong> Biodegradable waste generated from households, such as food scraps, paper, and plant material, which can be decomposed by biological processes.</li>\n\t<li><strong>Pesticide - Non-biodegradable chemical substances used to control pests and insects that persist in the environment and can accumulate in the food chain, causing ecological and health concerns.</strong></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "6017fbd2993419179c13ba59",
+  "q": "In which one of the following geographical regions of India was 'Rat-Hole Mining' prevalent until it was declared illegal by the National Green Tribunal?",
+  "o": [
+   "North-east",
+   "South-west",
+   "North-west",
+   "South-east"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>North-east.</strong></u></p>\n\n<ul>\n\t<li>The 'Rat-Hole Mining' was prevalent in the <u><strong>north-east</strong></u> states until it was declared illegal by the National Green Tribunal.</li>\n\t<li>The National Green Tribunal had ordered an interim ban on Rat-Hole Coal Mining in Jaintia Hills of Meghalaya on <strong>17<sup>th</sup> April 2014.</strong></li>\n\t<li>Coal reserves are predominantly found in north-east regions like<strong> Assam and Meghalaya.</strong></li>\n\t<li><strong>Rat-Hole Mining</strong> is a primitive and hazardous method of mining for coal.</li>\n\t<li>Rat-Hole Mining is done with tunnels that are only 3-4 feet in diameter, leading to pits ranging from 5-100 sq. mt deep.</li>\n\t<li>In Rat-Hole Mining the coal is taken out manually, loaded into a bucket, and dumped on a nearby un-mined area.</li>\n\t<li>It was banned soon after a petition submitted on pollution issues in the <strong>Kopili river</strong> due to the acidic discharge from the mines.</li>\n\t<li>The studies conducted by the <strong>North-Eastern Hill University, Shillong</strong> says that the Kopili river has turned acidic due to the discharge of acidic water from mines and the leaching of heavy metals.</li>\n\t<li>Even after the ban, the practice continues unabated.</li>\n\t<li>Water from rivers and streams in the mining area will gradually become unfit for drinking and irrigation and is toxic to plants and animals.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "60cc76922b50af755bbecde9",
+  "q": "Which one of the following is the cause of acid rain?",
+  "o": [
+   "Water pollution",
+   "Noise pullution",
+   "land pollution",
+   "Air pollution"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Air Pollution.</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li>Acid rain is rain that has been made acidic by certain pollutants in the air.</li>\n\t<li><strong>It is caused by a chemical reaction that begins when compounds like sulfur dioxide and nitrogen oxides are released into the air.</strong></li>\n\t<li><strong>These substances can rise very high into the atmosphere, where they mix and react with water, oxygen, and other chemicals to form more acidic pollutants, and ultimately falls with rain. </strong></li>\n\t<li>Effects:\n\t<ul>\n\t\t<li>It depletes all nutrients which are required for the growth and survival of plants.</li>\n\t\t<li>It alters the composition of the soil, ultimately reducing the crop yield.</li>\n\t\t<li>It causes respiratory issues in animals and humans.</li>\n\t\t<li>It affects the aquatic ecosystem by altering the chemical composition of the water.</li>\n\t\t<li>It corrodes the buildings and monuments made up of stones and metals.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/10/ACID%20RAIN.png\" style=\"width: 450px; height: 270px;\" /></p>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "61cfddc7b855f5c1fd5bcbf8",
+  "q": "<p>Which of the following statements is correct regarding the Soil Pollution?</p>\n",
+  "o": [
+   "It is another form of land pollution, where the lower layer of the soil is damaged.",
+   "This is caused by the overuse of chemical fertilizers and pesticides. ",
+   "This leads to the increase of fertile land.",
+   "The land when contaminated with toxic chemicals and pesticides lead to the problem of skin cancer only. "
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is<b><u> </u></b><u><strong>This is caused by the overuse of chemical fertilizers and pesticides.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p><strong>Soil pollution</strong></p>\n\n<ul>\n\t<li><strong>It is the degradation of land due to the disposal of waste on land.</strong></li>\n\t<li>Any substance (solid, liquid or gaseous) that is discharged, emitted or deposited in the environment in such a way that it alters the environment causes land pollution</li>\n\t<li>Effects of Soil Pollution\n\t<ul>\n\t\t<li><strong>It is another form of land pollution, where the upper layer of the soil is damaged. Hence, Statement 1 is not correct.</strong></li>\n\t\t<li><strong>This is caused by the overuse of chemical fertilizers and pesticides. </strong><span style=\"font-weight: 700; \">Hence, Statement 2 is correct.</span></li>\n\t\t<li><strong>This leads to the loss of fertile land. Pesticides kill not only pests but also human beings. </strong><span style=\"font-weight: 700; \">Hence, Statement 3 is not correct.</span></li>\n\t\t<li><strong>The land when contaminated with toxic chemicals and pesticides lead to the problem of skin cancer and the human respiratory system. </strong><span style=\"font-weight: 700; \">Hence, Statement 4 is not correct.</span></li>\n\t\t<li>The toxic chemicals can reach our bodies through foods and vegetables.</li>\n\t\t<li>Landfills and waste dumping lead to air pollution.</li>\n\t\t<li>The abnormal toxic substances spread in the atmosphere cause transmit respiratory diseases among the masses.</li>\n\t\t<li>The animal kingdom has suffered the most in the past decades.</li>\n\t\t<li><strong>They face a serious threat with regards to loss of habitat and natural environment.</strong></li>\n\t\t<li>The constant human activity on land is leaving it polluted, forcing these species to move farther away.</li>\n\t\t<li>Sometimes several species are pushed to the verge of extinction or disappear due to no conducive environment.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "5ea8211bf60d5d21280d3928",
+  "q": "______ are a subset of air pollution that refers to the tiny particles suspended everywhere in our atmosphere.",
+  "o": [
+   "Loan",
+   "Aerosols",
+   "Genomes",
+   "Humus"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>Aerosols</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Aerosols </strong>are a subset of air pollution that refers to the tiny particles suspended everywhere in our atmosphere.</li>\n\t<li><strong>Aero-solution</strong> is abbreviated as <strong>aerosol</strong>, is a <strong>suspension of fine solid particles or water droplets in the air</strong>.</li>\n\t<li>The size of particles ranges from <strong>10<sup>-9</sup> m to 10<sup>-4</sup> m</strong>.</li>\n\t<li>The <strong>natural aerosols</strong> include fog, mist, dust, etc.</li>\n\t<li>The <strong>aerosol that have originated due to human activity</strong> include particulate air pollutants and smoke.</li>\n\t<li><strong>Genome</strong> refers to the genetic material of an organism. It can be either DNA or RNA depending on the creature.</li>\n\t<li>The organic material that is formed by the decomposition of dead animals and plants and enrich the soil is termed as <strong>humus</strong>.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 63] Sectional Test 15 (Enviornment)",
+  "year": "2026",
+  "qid": "6544fc22c7b4808b7277e678",
+  "q": "Which was the highest ever Tsunami occured in the contemporary history?",
+  "o": [
+   "Krakatau Volcano and Tsunami",
+   "Arica Earthquake and Tsunami",
+   "Lisbon Earthquake and Tsunami",
+   "Indian Ocean Earthquake and Tsunami"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Indian Ocean Earthquake and Tsunami</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The <strong>Sumatra-Andaman earthquake</strong>, which happened on <strong>26 December 2004 </strong>at 07:58:53 local time, was one of the most powerful earthquakes recorded in history. It had an estimated magnitude of 9.1 - 9.3 Mw and its epicenter was off the west coast of northern <strong>Sumatra, Indonesia.</strong></li>\n\t<li>The earthquake was an undersea megathrust quake and resulted from a rupture along the fault between the Burma Plate and the Indian Plate. It reached a Mercalli intensity of up to IX in some areas.</li>\n\t<li>The earthquake subsequently generated a devastating tsunami with waves reaching up to 30 meters (100 feet) high. Known in some parts of the world as the Boxing Day Tsunami, it caused catastrophic destruction to coastal communities around the Indian Ocean.</li>\n\t<li>It is estimated that the tsunami killed approximately 227,898 people across 14 countries, marking it as one of the deadliest natural disasters in recorded history.</li>\n\t<li>The hardest hit regions included coastal provinces such as Aceh in Indonesia, Sri Lanka, Tamil Nadu in India, and Khao Lak in Thailand with Banda Aceh reporting the largest number of deaths. This event caused significant disruptions to living conditions and commerce in these regions, becoming the deadliest natural disaster of the 21st century.</li>\n</ul>\n"
+ }
+]

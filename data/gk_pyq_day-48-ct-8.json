@@ -1,0 +1,156 @@
+[
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "5f2a6542d00cca0d17253f56",
+  "q": "In summer season, the top and outer surface of the house are painted white because:",
+  "o": [
+   "A white surface reflects more heat energy and absorbs less heat energy.",
+   "White surface absorbs more heat energy and reflects less heat energy.",
+   "It is cheaper and long lasting.",
+   "It gives better appearance to the build"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>White surface reflects more heat energy and absorbs less heat energy</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>A white surface reflects more heat energy and absorbs less heat energy this is the reason the top and outer surfaces of the house are painted white.</li>\n\t<li>White color is a poor emitter of heat.</li>\n\t<li>Hence, white-colored clothes are preferred in summer.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>The <strong>black</strong> color is a <strong>good absorber and a better emitter of heat.</strong></li>\n\t<li>Hence, the inner side of the solar cooker is painted black</li>\n\t<li>Transfer of it takes place in three ways <strong>conduction, convection, and radiation.</strong></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "603f0ac47b744bd3f09f15ca",
+  "q": "The amount of heat required for a substance to change from one state to another without change in temperature is called:",
+  "o": [
+   "Convection",
+   "Specific Heat",
+   "Radiation",
+   "Latent Heat"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong><span data-darkreader-inline-bgcolor=\"\" data-darkreader-inline-color=\"\" style=\"color: rgb(51, 51, 51); background-color: rgb(255, 255, 255); --darkreader-inline-color: #c8c3bc; --darkreader-inline-bgcolor: #181a1b;\">Latent Heat</span></strong></u>.</p>\n\n<p><strong><u>Concept</u>:</strong></p>\n\n<ul>\n\t<li style=\"box-sizing: border-box;\"><span style=\"box-sizing: border-box; font-weight: 700;\">Latent Heat -</span> It is the heat required to convert a solid into a liquid or vapour, or a liquid into a vapour,<strong> without a change of temperature.</strong></li>\n\t<li style=\"box-sizing: border-box;\">English scientific expert <span style=\"box-sizing: border-box; font-weight: 700;\">Joseph Black </span>presented the idea of latent heat.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The <strong>specific heat</strong> is the amount of heat per unit mass required to raise the temperature by one degree Celsius. </li>\n\t<li>The specific heat of<span style=\"font-weight: 700;\"> water is 1 calorie/gram &deg;C = 4.186 joule/gram &deg;C, </span>which is higher than many other common substances.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "5ffd4475b39fa8c859b1bd94",
+  "q": "An ice block is left to melt on a metal tray. When the ice block melts___________.",
+  "o": [
+   "The temperature of the metal tray decreases",
+   "The temperature of the metal tray increases",
+   "The temperature of the ice block melts above 0&deg; C",
+   "The temperature of the ice block is below 0&deg; C "
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>The temperature of the metal tray decreases.</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li>When an ice block melts on a metal tray, the<strong> ice block will absorb heat from its surrounding. </strong></li>\n\t<li>Since the immediate surrounding is the <strong>metal tray</strong>, the <strong>heat will be absorbed</strong> from it and its<strong> temperature will reduce. </strong></li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Latent heat of fusion:</strong>\n\n\t<ul>\n\t\t<li>The <strong>amount of heat </strong>required to convert <strong>one unit amount of substance </strong>from the <strong>solid phase to the liquid phase</strong>, leaving the <strong>temperature of the system unaltered</strong>, is known as the<strong> latent heat of fusion. </strong></li>\n\t\t<li>The <strong>heat absorbed from the surrounding</strong> is only used to <strong>change the state</strong> and that is why the <strong>temperature is not increased. </strong></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "5e4a478df60d5d5c20000632",
+  "q": "Which of the following is used to measure heat radiation?",
+  "o": [
+   "Barometer",
+   "Chronometer",
+   "Barograph",
+   "Bolometer"
+  ],
+  "a": 3,
+  "s": "<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:300px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><strong>S No</strong></td>\n\t\t\t<td><strong>Scientific Instruments</strong></td>\n\t\t\t<td><strong>Uses</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>1</td>\n\t\t\t<td>Bolometer</td>\n\t\t\t<td>Measures Heat Radiation</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2</td>\n\t\t\t<td>Barograph</td>\n\t\t\t<td>Records atmospheric pressure</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>3</td>\n\t\t\t<td>Dynamo</td>\n\t\t\t<td>Converts mechanical energy into electrical energy</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>4</td>\n\t\t\t<td>Barometer</td>\n\t\t\t<td>Measures atmospheric pressure</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>5</td>\n\t\t\t<td>Hygrometer</td>\n\t\t\t<td>Measures humidity</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>6</td>\n\t\t\t<td>Hydrometer</td>\n\t\t\t<td>Measures the relative density of liquids based on the concept of buoyancy</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>7</td>\n\t\t\t<td>Pyrometer</td>\n\t\t\t<td>Measures high temperature</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>8</td>\n\t\t\t<td>Calorimeter</td>\n\t\t\t<td>Measures the heat of chemical reactions or physical changes as well as heat capacity.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>9</td>\n\t\t\t<td>Fathometer</td>\n\t\t\t<td>Measures the depth of the ocean</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "6238057dc7f830931ae09a18",
+  "q": "<span style=\"\">The heat from burning of wood in a room spreads to corner of the room. Identify the process (es) by which heat is transferred.</span>",
+  "o": [
+   "Convection and Radiation",
+   "Only Conduction",
+   "Conduction and convection",
+   "Only convection"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is<u><strong> <span style=\"\">Convection and Radiation.</span></strong></u></p>\n\n<p><u><strong><span style=\"\">Concept: </span></strong></u></p>\n\n<p><strong>Conduction</strong></p>\n\n<ul>\n\t<li>The process by which heat is transferred from the hotter end to the colder end of an object is known as conduction.  In solids, generally, the heat is transferred by the process of conduction</li>\n\t<li>For example, <span style=\"\">The heat from the metal handle utensils when put on the gas stove and heated. </span></li>\n</ul>\n\n<p><strong>Convection</strong></p>\n\n<ul>\n\t<li>When water is heated the water near the flame gets hot. Hot water rises up. The cold water from the sides moves down towards the source of heat. This water also gets hot and rises and water from the sides move down. This process continues till the whole water gets heated. This mode of heat transfer is known as convection.</li>\n</ul>\n\n<p><strong>Radiation</strong></p>\n\n<ul>\n\t<li>In solids, generally, the heat is transferred by conduction.</li>\n\t<li>In liquids and gases the heat is transferred by convection. No medium is required for transfer of heat by radiation.</li>\n\t<li>From the sun the heat comes to us by another process known as radiation.</li>\n\t<li>The transfer of heat by radiation does not require any medium. It can take place whether a medium is present or not. </li>\n\t<li>When we sit in front of a room heater, we get heat by this process.</li>\n\t<li>A hot utensil kept away from the flame cools down as it transfers heat to the surroundings by radiation.</li>\n</ul>\n\n<p><u><strong>Explanation:</strong></u></p>\n\n<p>Here, <span style=\"\">The heat from the burning of wood in a room spreads to corner of the room, the methods of spreading heat in the room is through -</span></p>\n\n<ul>\n\t<li><span style=\"\"><strong>Radiation </strong>- Heat is transferred on the other side of the room through radiation (without touching)</span></li>\n\t<li><strong>Convection</strong> - The air near the burning wood is heated and goes above while the nearby cold air comes in and the cycle continues. This is a way of convection method of heating in the room.</li>\n</ul>\n\n<p>So the correct answer is <u><strong><span style=\"\">Convection and Radiation.</span></strong></u></p>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "62e215e8d6512818e8220936",
+  "q": "On increasing the temperature of a semiconductor, its resistivity :",
+  "o": [
+   "Increases",
+   "Decreases",
+   "Remains constant",
+   "First increases, then decreases"
+  ],
+  "a": 1,
+  "s": "<p>The correct option is <u><strong>Decreases</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The resistivity of semiconductors is<strong> inversely proportional</strong> to <strong>temperature</strong> due to their negative temperature coefficient.</li>\n\t<li>If we <strong>increase the temperature </strong>the<strong> resistivity decrease</strong> and vice versa.</li>\n\t<li><span style=\"font-weight: 700;\">Resistivity: </span>It is the property of a material that measures how strongly it resists the electric current.</li>\n\t<li><strong>Resistivity</strong> is equal to the <strong>resistance of a material R</strong>, multiplied by its <strong>cross-section area A</strong>, and divided by its <strong>length l</strong>. Denoted by letter <strong>rho, &rho;</strong>.</li>\n\t<li><strong>SI unit</strong> of resistivity is <strong>ohm-meter (&Omega;m)</strong>.</li>\n\t<li><b>The formula</b> of resistivity,<strong> <span class=\"math-tex\">\\(ρ = {RA \\over I}\\)</span>.</strong></li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>The <strong>resistivity</strong> of the <strong>metal</strong> is <strong>directly proportional</strong> to<strong> temperature</strong> because its temperature coefficient is positive. If we<strong> increase the temperature</strong> the <strong>resistivity increases </strong>and vice-versa.</li>\n\t<li><strong>Semiconductor:</strong> It is a <strong>crystalline solid </strong>showing the property of the conductor and insulator. Used in the making of electronic devices like <strong>transistors, integrated circuits</strong> <strong>(IC)</strong>, etc.</li>\n\t<li><strong>Resistance:</strong> This opposes the flow of current through any conducting material known as resistance. The <strong>SI unit</strong> of resistance is the <strong>ohm (&Omega;)</strong>.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "6371ff0fa4974318264180ca",
+  "q": "What is the heat energy produced in a resistance of 10 &Omega; when 5 A current flows through it for 5 minutes?",
+  "o": [
+   "7.5 &times; 10<sup>3</sup> J",
+   "7.5 &times; 10<sup>6</sup> J",
+   "7.5 &times; 10<sup>4</sup> J",
+   "7.5 &times; 10<sup>5</sup> J"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <strong><u><span style=\"\">7.5 &times; 10</span><span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">4</span><span style=\"\"> J.</span></u></strong></p>\n\n<p><strong><u><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span> </span></u></strong></p>\n\n<p><strong><span style=\"\">Given:</span></strong></p>\n\n<p><span style=\"\"><span class=\"math-tex\">\\(I=5A\\)</span></span></p>\n\n<p><span class=\"math-tex\">\\(R=10Ω\\)</span></p>\n\n<p><span class=\"math-tex\">\\(t=5min=5*60=300sec\\)</span></p>\n\n<p><strong>Formula:</strong></p>\n\n<p><span class=\"math-tex\">\\(H=I^2Rt\\)</span></p>\n\n<p><b>Calculations:</b></p>\n\n<p><b><span class=\"math-tex\">\\(H=5^2*10*300\\)</span></b></p>\n\n<p><b><span class=\"math-tex\">\\(H=75000J=7.5*10^4J\\)</span></b></p>\n\n<p>Therefore, the heat transferred is <span style=\"font-weight: 700; \">7.5 &times; 10<span style=\"line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">4</span> J.</span></p>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "637f21958a4dbfa75f9a150a",
+  "q": "The heat released at the time of condensation is called as_____________.",
+  "o": [
+   "Humidity",
+   "Evaporation",
+   " Latent heat",
+   "Sublimation"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><span style=\"\"> <strong>Latent heat</strong></span></u></p>\n\n<p><u><strong><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></strong></u></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Latent heat of vaporization: </span>It is the heat energy required to change 1 kg of the material in its liquid state at its boiling point to 1 kg of the material in its gaseous state.\n\n\t<ul>\n\t\t<li>It is also the amount of heat energy released when 1 kg of vapour changes into 1 kg of liquid.</li>\n\t\t<li>For water at its normal boiling point or condensation temperature (100&deg; C ), the latent heat of vaporization (the latent heat of steam)</li>\n\t</ul>\n\t</li>\n\t<li><span style=\"font-weight: 700;\">Latent heat of fusion</span>: It is the heat energy required to change 1 kg of the material in its solid state at its melting point to 1 kg of the material in its liquid state.\n\t<ul>\n\t\t<li>It is also the amount of heat energy released when at melting point 1 kg of liquid changes to 1 kg of solid.</li>\n\t\t<li>For water at its normal freezing temperatu or melting point (0&deg; C), the latent heat of fusion (or latent heat of ice) is</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p style=\"\"><span style=\"font-weight: 700;\"><u>EXPLANATION:</u></span></p>\n\n<ul style=\"\">\n\t<li>The <span style=\"font-weight: 700;\">latent heat of vaporization is more than the latent heat of fusion</span>.</li>\n\t<li>This is because when a substance gets converted from liquid to vapor, there is a large increase in volume.</li>\n\t<li>Hence more amount of heat is required But when a solid gets converted to a liquid, then the increase in volume is negligible.</li>\n\t<li>Hence a very less amount of heat is required. So,<span style=\"font-weight: 700;\"> the latent heat of vaporisation is more than the latent heat of fusion</span>.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "60794b9f22bfaaa0d0a53de2",
+  "q": "The coil of wire used in electric heaters is called a/an________.",
+  "o": [
+   "Filament",
+   "Cell",
+   "Battery",
+   "Element"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Element</strong></u>.</p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li>An electric room heater or an electric heater used for cooking contains a coil of wire.</li>\n\t<li>The <strong>coil of wire used in electric heaters</strong> is called a <strong>heating element</strong>.</li>\n\t<li>The heating coil of the electric room heater transfers the <strong>electric energy into heat energy.</strong></li>\n\t<li>The elements become red hot and give out heat after connecting to the electric supply.</li>\n\t<li>The amount of heat produced in a wire depends on its <strong>material used</strong>, <strong>length, and thickness</strong>.</li>\n\t<li>The <strong>coil of the electric heater</strong> is made up of <strong>nichrome.</strong></li>\n\t<li><strong>Nichrome</strong> consists of <strong>80% nickel</strong>, <strong>20% chromium</strong>.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>The <strong>filament </strong>is usually made of very thin tungsten wire.\n\n\t<ul>\n\t\t<li>In an incandescent bulb, an electric current is passed through a metal filament.</li>\n\t</ul>\n\t</li>\n\t<li>A <strong>cell </strong>is a single unit device that converts chemical energy into electric energy.\n\t<ul>\n\t\t<li>It produces electricity <span data-darkreader-inline-color=\"\" style=\"color:  (0, 0, 0); --darkreader-inline-color: #e8e6e3;\">capable to run smaller appliances.</span></li>\n\t</ul>\n\t</li>\n\t<li>A <strong>battery</strong> usually consists of a group of cells.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/mistake-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Mistake Points</u></span></strong></span></p>\n\n<ul>\n\t<li>A <strong>filament </strong>is a fine resistance wire the purpose of which is to <strong>emit white light</strong>. </li>\n\t<li>An <strong>element</strong> is a resistive wire the sole purpose of which is to <strong>produce heat</strong>.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "6087b1ce69de239f77d5d240",
+  "q": "The solar cooker is always covered by a glass plate to ______.",
+  "o": [
+   "reflect light",
+   "prevent heat radiation inside the containers",
+   "look attractive",
+   "focus light"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <strong><u>prevent heat radiation inside the containers</u>.</strong></p>\n\n<p><u><strong>Concept -.</strong></u></p>\n\n<p><strong>SOLAR COOKER : </strong></p>\n\n<ul>\n\t<li>We cook our food in a solar cooker, but instead of using gas or electricity, we use <strong>sunlight</strong>.</li>\n\t<li>The term \"solar cooker\" thus,  refers to a device that <strong>cooks with solar energy.</strong></li>\n\t<li>It works on the principle of <strong>converting light energy to heat energy. </strong></li>\n\t<li>The trapped light energy is not allowed to escape and hence it gets concentrated producing appropriate heat levels to cook the food. </li>\n</ul>\n\n<p><strong>COMPONENTS OF SOLAR COOKER : </strong></p>\n\n<p>The box-style solar cooker is the most popular type of solar cooker. Its components are - </p>\n\n<ul>\n\t<li><strong>BLACK BOX</strong> - The box is made of insulated metal or wood and is black on the inside to absorb more heat. It acts as a <strong>black body</strong>. </li>\n\t<li><strong>GLASS PLATE - </strong>The glass plate performs two functions -\n\t<ul>\n\t\t<li>The sunlight passes through this glass plate as it acts as a road for ample sun rays to enter the solar cooker. </li>\n\t\t<li>The sunlight coming in through the glass plate is <strong>trapped inside </strong>by it. It prevents the sunlight to <strong>escape </strong>from the cooker. It provides more <strong>heat radiation within the cooker</strong> and thus prevents the <strong>radiation to escape. </strong></li>\n\t</ul>\n\t</li>\n\t<li><strong>PLANE MIRROR REFLECTOR</strong> - It is used to direct sunlight to fall on the glass plate. </li>\n\t<li><strong>COOKING CONTAINERS</strong> - Generally aluminum container to aid in cooking. </li>\n</ul>\n\n<p><strong>WORKING: </strong></p>\n\n<ul>\n\t<li>The solar cooker is set up in the sun with a plane mirror reflector so that a powerful beam of sunlight reaches the box through the glass plate and stays within it.</li>\n\t<li>The heat emitted by the sun light's radiation absorbed by the blackened metal surfaces in the box increases the temperature of a blackened metal surface to around 100&deg;C.</li>\n\t<li>The food is then cooked appropriately. </li>\n</ul>\n\n<p> </p>\n\n<p><img src=\"https://storage.googleapis.com/tb-img/production/20/07/F1_P.Y_Madhu_15.07.20_D1.png\" style=\"height: 249px; width: 400px;\" /></p>\n\n<p><u><strong>Explanation - </strong></u></p>\n\n<ul>\n\t<li>The function of the glass plate is to allow an ample amount of sunlight to pass through it and enter the cooker. Also, it functions to prevent the heat formed by the entering sunlight from escaping. </li>\n\t<li>Thus, the glass plate <strong>prevents the heat radiation from escaping</strong> and allows it to <strong>remain within the container. </strong></li>\n</ul>\n\n<p>The correct option for this question is hence - <strong>prevent heat radiation inside the containers</strong></p>\n"
+ },
+ {
+  "paper": "[Day 48] CT 8: Physics (Heat)",
+  "year": "2026",
+  "qid": "5fa91b601dba73379b754190",
+  "q": "<p>Transfer of heat by convection can take place in?</p>\n",
+  "o": [
+   "In solid and liquid",
+   "In solid and vacuum",
+   "In gas and liquid",
+   "In vacuum and gas"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>In gas and liquid</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Convection</strong> is the process of <strong>heat transfer</strong> by the movement of molecules <strong>in</strong> <strong>fluids like gas and liquid</strong>.</li>\n\t<li>Convection <strong>can't take place in solids and vacuum</strong>.</li>\n</ul>\n\n<p>​<img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/20/12/convection.png\" style=\"width: 280px; height: 171px;\" />​</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Three</strong> heat transfer <strong>methods</strong> are conduction, convection, and radiation.\n\n\t<ul>\n\t\t<li><strong>Conduction </strong>- heat transfer by direct contact.</li>\n\t\t<li><strong>Convection </strong>- heat transfer by the movement of fluids.</li>\n\t\t<li><strong>Radiation </strong>- heat transfer through electromagnetic waves.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "6606901701985213b1d6e47c",
+  "q": "Which of the following physical quantity measures the rate of work done?",
+  "o": [
+   "Force",
+   "Energy",
+   "Power",
+   "Momentum"
+  ],
+  "a": 2,
+  "s": "<p><u><strong>CONCEPT</strong></u>:</p>\n\n<ul>\n\t<li><strong>Power (P)</strong>: The rate of work done is called power.</li>\n\t<li><strong>Work done</strong> is measured as the force on a body times the distance through which that force is applied.</li>\n</ul>\n\n<p>Work done (W) =  Force (F) x Distance (s).</p>\n\n<p><strong>Power (P) = work done (W)/ Time taken.</strong></p>\n\n<p>Energy (E) = power (P) x time (t).</p>\n\n<p>Momentum (p) = mass (m) x velocity (v).</p>\n\n<p><u><strong>EXPLANATION</strong></u>:</p>\n\n<ol>\n\t<li>The <strong>force</strong> is an interaction that changes the state of the rest of the state of motion of a body.</li>\n\t<li>The capacity of doing work is called <strong>energy</strong>.</li>\n\t<li><strong>The rate of work done is power.</strong> So option 1 is correct.</li>\n\t<li>The product of mass and velocity is called <strong>momentum</strong>.</li>\n</ol>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "65cb5d8999301b1d758dd922",
+  "q": "One horse power is equals to",
+  "o": [
+   "786 Watts ",
+   "746 Watts",
+   "764 Watts",
+   "735 Watts"
+  ],
+  "a": 1,
+  "s": "<p><strong><u>Explanation:</u></strong></p>\n\n<p><span style=\"font-weight: 700;\">Power</span> of a machine is the rate of doing work or rate at which it can perform work.</p>\n\n<p><span class=\"math-tex\">\\({\\rm{Power = }}\\frac{{{\\rm{Work}}\\,{\\rm{Done}}}}{{{\\rm{Time(sec)}}}}\\)</span></p>\n\n<p>The absolute unit of power is <strong>Watt (W).</strong></p>\n\n<p><strong>1 Watt = 1J/s</strong></p>\n\n<p>The practical unit of power is the <strong>Horse Power (H.P)</strong>. One Horse power is the amount of work a standard horse can do in one second.</p>\n\n<ul>\n\t<li><span style=\"font-weight: 700;\">1 Metric H.P = 735.5 Watts</span></li>\n\t<li><span style=\"font-weight: 700;\">1 British H.P = 746 Watts</span></li>\n</ul>\n\n<p>Horsepower is defined by Scottish engineer James Watt in the eighteenth century.</p>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "63beb73fe3dfb13558ad8df3",
+  "q": "If the directions of force and the displacement are perpendicular to each other, the work done by the force on the object is ?",
+  "o": [
+   "-5.7 kJ  ",
+   "0 (zero)",
+   "0.693 J",
+   "-1728.4 J  "
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>0 (Zero)</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>If the directions of force and the displacement are perpendicular to each other, the <strong>work done by the force on the object is zero</strong>.</li>\n\t<li>For example, when we push hard against a wall, the force we are exerting on the wall does no work, because in this case, the displacement of the wall is d = 0.</li>\n\t<li>However, in this process, our muscles are using our internal energy and as a result we get tired.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "6502e07685ef08c2875905c3",
+  "q": "When a ball is thrown upwards, then at what position will its potential energy be maximum? ",
+  "o": [
+   "At time of throwing",
+   "At the ground",
+   "Just before striking ground",
+   "At topmost position"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>At topmost position</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul dir=\"ltr\">\n\t<li>When an object (ball) is thrown upwards its<strong> velocity will decrease</strong> as it goes upward due to deceleration by gravity.</li>\n\t<li>So its kinetic energy will decrease as it moves upward. But its potential energy will increase as it moves upward.</li>\n\t<li><strong>Kinetic energy</strong> is zero and <strong>potential energy is maximum</strong> when the object reaches the topmost point.</li>\n\t<li>Kinetic energy is maximum just before striking the ground.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "63bcfc729fe643ebd546f725",
+  "q": "<span style=\"\">When an object falls freely towards the earth, then its total energy-</span>",
+  "o": [
+   "<span style=\"\">decrease</span>",
+   "<span style=\"\">first increases then </span><span style=\"\">decreases</span>",
+   "<span style=\"\">remains constant</span>",
+   "<span style=\"\">increases </span>"
+  ],
+  "a": 2,
+  "s": "<p style=\"\">The correct answer is <u><span style=\"font-weight: 700;\">Remains </span><strong><span style=\"\">constant.</span></strong></u><span style=\"display: flex; gap: 6px; align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><span style=\"font-weight: 700;\"><span style=\"vertical-align: middle; \"><u>Key Points</u></span></span></span></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Law Of Conservation Of Energy</span>:\n\n\t<ul>\n\t\t<li>According to the law, <span style=\"font-weight: 700;\">energy can neither be created nor destroyed</span>.</li>\n\t\t<li>The energy can only be <span style=\"font-weight: 700;\">transformed</span> from one form to another.</li>\n\t\t<li>The total energy of an isolated (closed) system, thus <span style=\"font-weight: 700;\">remains constant</span>.</li>\n\t\t<li>Since the total energy always remains constant, the total energy when a body falls freely towards the earth remains the same.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Freefall</span> :\n\n\t<ul>\n\t\t<li>A situation where a body is moving <span style=\"font-weight: 700;\">only under the influence of the earth's gravity</span> is known as a free fall of a body.</li>\n\t\t<li>The motion of the body is <span style=\"font-weight: 700;\">accelerated</span> (acceleration due to gravity 'g') due to the external gravitational force.</li>\n\t\t<li>Practically, this situation is only possible in the <span style=\"font-weight: 700;\">vacuum condition</span>.</li>\n\t\t<li>The formula of height and velocity of a body under free fall can be deduced using the equations of motion and replacing acceleration with 'g' and taking initial velocity as zero:</li>\n\t\t<li> Height &rArr; <span style=\"font-weight: 700;\">h = &frac12; gt<span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">2</span></span></li>\n\t\t<li> Velocity &rArr; <span style=\"font-weight: 700;\">v = gt, v<span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">2</span> = 2gh</span></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "637680c9c73be73924b215fa",
+  "q": "<span style=\"\">If a body is whirled in a circle, then the work done on it _______.</span>",
+  "o": [
+   "<span style=\"\">cannot be determined</span>",
+   "<span style=\"\">is negative</span>",
+   "<span style=\"\">is zero</span>",
+   "<span style=\"\">is positive </span>"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>Zero.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>When an object rotates in a circle the <strong>work done is zero</strong> because, in a circular motion, the displacement is always perpendicular to the applied force.</li>\n\t<li>Also, when a body moves along a circle, the centripetal force acts along the radius of the circle and is perpendicular to the motion of the body.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Work done:</strong>\n\n\t<ul>\n\t\t<li>work done is defined as the multiplication of the magnitude of the displacement d and the component of the force in the direction of the displacement.</li>\n\t\t<li>Work done through<strong> force (F) is equal to a change in kinetic energy.</strong></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "6379e6a5d3a09931fd06aa60",
+  "q": "<span style=\"\">Kinetic energy is equal to:</span>",
+  "o": [
+   "<span style=\"\">Ma</span>",
+   "<span class=\"math-tex\">\\(\\frac{1}{2} m v^2\\)</span>",
+   "<span style=\"\">mv</span>",
+   "<span style=\"\">mgh</span>"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <span class=\"math-tex\">\\({1\\over 2}mv^2\\)</span></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul style=\"\">\n\t<li><font color=\"#444444\"><span style=\"font-weight: 700;\">​Kinetic energy</span> is the energy poss</font>essed by a moving object. </li>\n\t<li style=\"\">Mathematically, <span style=\"font-weight: 700;\">kinetic energy (KE)</span> is expressed as:\n\t<ul>\n\t\t<li style=\"\"><font color=\"#444444\"><font color=\"#444444\"><span style=\"font-weight: 700;\"><span class=\"math-tex\">\\(\\Rightarrow KE=\\frac{1}{2} mv^2\\)</span></span></font></font></li>\n\t</ul>\n\t</li>\n\t<li style=\"\">Where m is the mass of the object and v is the velocity of the object.</li>\n\t<li>Dimension of mass = [M<span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">1</span>]</li>\n\t<li>Dimension of velocity = [L<span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">1</span>T<span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">-1</span>]</li>\n\t<li>Thus, dimensions of kinetic energy = [M<span style=\"position: relative; line-height: 0; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">1</span>][L<span style=\"position: relative; line-height: 0; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">1</span>T<span style=\"position: relative; line-height: 0; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">-1</span>]<span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">2</span> =<span style=\"font-weight: 700;\"> [M<span style=\"position: relative; line-height: 0; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">1</span>L<span style=\"position: relative; line-height: 0; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">2</span>T<span style=\"position: relative; line-height: 0; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">-2</span>]</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "630f8830762654d8e1d63fa5",
+  "q": "An electric generator converts :",
+  "o": [
+   "electrical energy into chemical energy",
+   "chemical energy into electrical energy",
+   "electrical energy into mechanical energy",
+   "mechanical energy into electrical energy"
+  ],
+  "a": 3,
+  "s": "<p style=\"\">The correct option is<u><strong><span style=\"font-weight: 700;\"> </span><span style=\"\">mechanical energy into electrical energy.</span></strong><br />\n<span style=\"font-weight: 700;\">CONCEPT:</span></u></p>\n\n<ul style=\"\">\n\t<li>An <span style=\"font-weight: 700;\">e</span><span style=\"font-weight: 700;\">lectric generator</span> is a device that is used to convert mechanical energy into electric energy.</li>\n\t<li>It is also known as a <span style=\"font-weight: 700;\">dynamo</span>.</li>\n\t<li>An electric generator works on the<span style=\"font-weight: 700;\"> Electromagnetic Induction Principle.</span></li>\n\t<li>The <span style=\"font-weight: 700;\">Principle of Electromagnetic Induction</span> states that when a conductor is connected with a changing flux, it will induce an emf across it. The value of induced emf across the conductor depends on the rate of change of flux connected with the conductor. </li>\n</ul>\n\n<p style=\"\"><span style=\"font-weight: 700;\"><u>EXPLANATION:</u></span></p>\n\n<ul style=\"\">\n\t<li>An electric generator is generated by rotating a coil inside a magnetic field.</li>\n</ul>\n\n<p style=\"\"><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/20/04/F1_P.Y_Madhu_20.04.20_D2.png\" style=\"width: 282px; height: 251px;\" /></p>\n\n<ul style=\"\">\n\t<li>When <span style=\"font-weight: 700;\">A coil is rotated in a magnetic field by magnetic energy</span>, magnetic flux is changed through the coil.</li>\n\t<li>And so, <span style=\"font-weight: 700;\">EMF is induced</span> in the coil that produces current. So, Electric energy is generated.</li>\n\t<li>So, The answer is<strong> 4</strong><span style=\"font-weight: 700;\"> </span>i.e. <span style=\"font-weight: 700;\">mechanical energy into electric energy.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "62d4d99bfd7e050833e93bc9",
+  "q": "In SI unit system, which of the following does 1 Watt hour represent?",
+  "o": [
+   "1 Newton",
+   "1 Horse Power",
+   "1 Joule",
+   "3600 Joules"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong><span style=\"\">3600 Joule.</span></strong></u></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">Power: Rate of doing work.</span></span>\n\n\t<ul>\n\t\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">​ie. P = <span class=\"math-tex\">\\(w\\over t\\)</span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">The SI units of:</span></span>\n\t\t<ul>\n\t\t\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">Power (P) is Watt</span></span></li>\n\t\t\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">Work done (W) is Joule</span></span></li>\n\t\t\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">Time (t) is second</span></span></li>\n\t\t</ul>\n\t\t</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><u><strong><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">Calculation</span></span></strong></u></p>\n\n<ol>\n\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">Hence, 1 Watt = 1Joule per second</span></span></li>\n\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">Or, 1 Watt second = 1 Joule</span></span></li>\n\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">But, 1 Watt-hour = 1 Watt * 3600 seconds (1 hour has 3600 seconds)</span></span></li>\n\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">Hence, 1 Watt-hour = 3600 Watt seconds.</span></span></li>\n\t<li><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">or,  1 Watt-hour  = 3600 Joules </span></span></li>\n</ol>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\">Hence 3600 Joule is the correct answer.</span></span></span></span></p>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "63be72df1b3a4367fa64838d",
+  "q": "A particle is thrown upward with some kinetic energy. What happens to its kinetic energy when the body reaches the highest point or maximum height?",
+  "o": [
+   "Its whole kinetic energy is absorbed by the air",
+   "Its kinetic energy remains constant ",
+   "Its kinetic energy is lost ",
+   "Its kinetic energy gets converted into potential energy"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong><span style=\"\">Its kinetic energy gets converted into potential energy</span></strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><span style=\"\"><strong>As the particle goes upward</strong>, its velocity decreases and height increases. </span>\n\n\t<ul>\n\t\t<li><span style=\"\"><u><strong>Therefore kinetic energy diminishes as it goes up and gets converted into potential energy</strong></u>.</span></li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<ul>\n\t<li>When a body is thrown vertically <strong>upwards</strong>, at the highest point the <strong>velocity is zero because the acceleration due to gravitational force is acting downward continuously </strong>and that is the reason for velocity being zero at the highest point, hence velocity is zero because of the acceleration.\n\n\t<ul>\n\t\t<li>At the starting of throwing off the body's initial velocity is zero and its <strong>Potential energy is minimum</strong>.</li>\n\t\t<li>After throwing the body vertically upward its kinetic energy goes on <span style=\"\">decreasing </span>while potential energy <span style=\"\">increases</span>.</li>\n\t\t<li>At the highest point, kinetic energy becomes zero and potential energy is maximum and again the same cycle repeats.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "5cc829fefdb8bb709de00073",
+  "q": "An object having a mass 'm' moving with a velocity 'v' possesses a kinetic energy 'K'. if its velocity is doubled, its kinetic energy will become:",
+  "o": [
+   "K/2",
+   "2K",
+   "4K",
+   "K/4"
+  ],
+  "a": 3,
+  "s": "<p>An object having a mass 'm' moving with a velocity 'v' possesses a kinetic energy 'K'. if its velocity is doubled, its kinetic energy will become 4K.</p>\n\n<p style=\"margin-left:28.35pt;\">Kinetic energy K= 1/2mv<sup>2</sup></p>\n\n<p style=\"margin-left:28.35pt;\">M = mass of the body</p>\n\n<p style=\"margin-left:28.35pt;\">V = velocity</p>\n\n<p style=\"margin-left:28.35pt;\">If v= 2v</p>\n\n<p style=\"margin-left:28.35pt;\">K=1/2 x m x 2v x 2v</p>\n\n<p style=\"margin-left:28.35pt;\">K = 4 (1/2 mv<sup>2</sup>)</p>\n\n<p style=\"margin-left:28.35pt;\">Therefore, Kinetic energy = 4K</p>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "5cca9bc7fdb8bb2b975a5e03",
+  "q": "A 5 kg object is raised through a height of 4 m. The Work done by the force of gravity acting on the object is (take g = 10 m/s<sup>2</sup>):",
+  "o": [
+   "200 J",
+   "&ndash;200 J",
+   "20 J",
+   "-20 J"
+  ],
+  "a": 0,
+  "s": "<ul style=\"list-style-type: disc;\">\n\t<li>Mass of the object (m) = 5kg.</li>\n\t<li>Height raised against gravity = 4m.</li>\n\t<li>Gravity acting upon the object (g) = 10 m/s<sup>2</sup>.</li>\n\t<li>Now we know that work is done against gravity hence we take 'g' as '-g'.</li>\n\t<li>Total work is done against gravity G = -mgh</li>\n\t<li>Now we are substituting values in above equation we get</li>\n</ul>\n\n<p>          G = - (5)(4)(10)</p>\n\n<p>          G = -200 Joule</p>\n\n<ul style=\"list-style-type: disc;\">\n\t<li>Work done by force acting on object is -200 j.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 43] CT 3: Physics (Work, Power and Energy)",
+  "year": "2026",
+  "qid": "5cc03114fdb8bb0e782b5ab2",
+  "q": "In a hydroelectric power station ultimately which energy is converted into electrical energy?",
+  "o": [
+   "Mechanical energy",
+   "Potential energy",
+   "Heat energy",
+   "Kinetic energy"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is<b> <u>Kinetic Energy</u></b></p>\n\n<p><b><span style=\"display: flex;gap: 6px;align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></b></p>\n\n<ul>\n\t<li>Water stored in a reservoir at a high elevation has gravitational potential energy due to its height above the ground. When water is released, this potential energy is converted into kinetic energy as the water flows down through the penstocks (large pipelines).</li>\n\t<li>As water flows down, its potential energy is converted into kinetic energy&mdash;the energy of motion. This fast-moving water strikes the blades of a turbine, causing the turbine to spin.</li>\n\t<li>The turbine is connected to a generator. As the turbine spins, it turns the rotor of the generator, converting into electrical energy through electromagnetic induction.</li>\n</ul>\n\n<p>So, the correct answer to the question is: <strong>4) Kinetic energy</strong></p>\n\n<p><strong>Note: - We have provided this answer as per the official answer key - <a href=\"https://cdn.testbook.com/pdfs/2022/November/25/RRB%20ALP%20CBT%20I%2029%20Aug%202018%20Shift%201%20Official%20Paper_English_1669378388.pdf\">Click Here</a> (Question No. 52)</strong></p>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/22/02/F1_Nakshatra_Madhuri_11.02.2022_D1.png\" style=\"color: rgb(33, 37, 41); height: 176px; width: 350px;\" /></p>\n"
+ }
+]

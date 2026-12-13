@@ -1,0 +1,380 @@
+[
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "634f9a48ec83eae6c6db0682",
+  "q": "One degree of the circumference of the Earth measures?",
+  "o": [
+   "<span style=\"\">100 </span>",
+   "<span style=\"\">111 </span>",
+   "<span style=\"\">151 </span>",
+   "<span style=\"\">175</span>"
+  ],
+  "a": 1,
+  "s": "<p style=\"\">The correct answer is <u><span style=\"font-weight: 700;\">111.</span></u></p>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span> </span></p>\n\n<p style=\"\"><span style=\"font-weight: 700;\">Earth's circumference:</span></p>\n\n<ul style=\"\">\n\t<li><strong>Earth's circumference is the distance around Earth.</strong></li>\n\t<li>Measured around the Equator, it is <strong>40,075.017 km (24,901.461 mi).</strong></li>\n\t<li>Measured around the poles, the circumference is <strong>40,007.863 km (24,859.734 mi).</strong></li>\n</ul>\n\n<p style=\"\"><span style=\"font-weight: 700;\">​Latitudes:</span></p>\n\n<div>\n<ul style=\"\">\n\t<li>Latitude is the <strong>angular distance of a point on the earth's surface</strong>, <strong>measured in degrees from the centre of the earth.</strong></li>\n\t<li>As the <strong>earth is slightly flattened at the poles</strong>, the linear distance of a degree of latitude at the pole is a little longer than that at the equator.</li>\n\t<li><strong>For example at the equator (0&deg;) it is 68.704 miles</strong>, at 45&deg; it is 69.054 miles and at the poles, it is 69.407 miles.</li>\n\t<li><strong>The average is taken as 69 miles (111km).</strong></li>\n\t<li><strong>1 mile = 1.607 km.</strong></li>\n\t<li><strong>​The distance between two parallel latitudes is 111km. This is the distance of 1 degree of the latitudes. Hence, option 2 is correct.</strong></li>\n\t<li>All the latitudes are parallel to the Equator.</li>\n</ul>\n\n<p><img alt=\"అక్షాంశం మరియు రేఖాంశం యొక్క వృత్తాలు | భూమధ్యరేఖ పటం, ట్రాపిక్ ఆఫ్ మకరం, పటం\" src=\"//storage.googleapis.com/tb-img/production/21/10/F1_Shraddha_Neha%20Shaw_26.10.2021_D1.png\" style=\"color: rgb(33, 37, 41); height: 250px; width: 350px;\" /></p>\n\n<p> </p>\n</div>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "63afdf43a6b45ecae553bf05",
+  "q": "<span style=\"\">The length of 1&deg; of latitude (one-degree arc of a meridian) is  </span>",
+  "o": [
+   "<span style=\"\">Comparatively less at the poles </span>",
+   "<span style=\"\">Comparatively less at the equator </span>",
+   "<span style=\"\">Constant throughout the globe  </span>",
+   "<span style=\"\">Comparatively higher at the subtropical zone</span>"
+  ],
+  "a": 1,
+  "s": "<p><strong>The correct answer is 'Comparatively less at the equator.'</strong></p>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></p>\n\n<ul>\n\t<li><strong>Length of 1&deg; of Latitude:</strong>\n\n\t<ul>\n\t\t<li>The Earth is an oblate spheroid, meaning it is slightly flattened at the poles and bulging at the equator.</li>\n\t\t<li>As a result, the length of 1&deg; of latitude is not constant but varies slightly from the equator to the poles.</li>\n\t\t<li>At the equator, 1&deg; of latitude is approximately 110.6 kilometers.</li>\n\t\t<li>At the poles, 1&deg; of latitude increases to around 111.7 kilometers.</li>\n\t\t<li>This variation is due to the shape of the Earth; the radius is larger at the equator and smaller at the poles.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Other Options Explained:</strong>\n\n\t<ul>\n\t\t<li><strong>Comparatively less at the poles:</strong>\n\n\t\t<ul>\n\t\t\t<li>This option is incorrect because the length of 1&deg; of latitude is actually greater at the poles due to the Earth's shape.</li>\n\t\t</ul>\n\t\t</li>\n\t\t<li><strong>Constant throughout the globe:</strong>\n\t\t<ul>\n\t\t\t<li>While lines of latitude are spaced equally on a map, the actual distance they cover varies slightly due to the Earth's oblate spheroid shape.</li>\n\t\t</ul>\n\t\t</li>\n\t\t<li><strong>Comparatively higher at the subtropical zone:</strong>\n\t\t<ul>\n\t\t\t<li>This option is incorrect as well because the length of 1&deg; of latitude does not reach its maximum in the subtropical zones but rather consistently increases from the equator to the poles.</li>\n\t\t</ul>\n\t\t</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "63a4a80345584e38793234a8",
+  "q": "Which of the following country has the maximum number of time zones?",
+  "o": [
+   "Russia",
+   "France",
+   "USA",
+   "Australia "
+  ],
+  "a": 1,
+  "s": "<p style=\"\">The correct answer is <u><span style=\"font-weight: 700;\">France</span></u>.</p>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul style=\"\">\n\t<li>Countries are sorted by the total time zones in their region.</li>\n\t<li>The time zones of a country include dependent territories (except for Antarctic claims).</li>\n\t<li><span style=\"font-weight: 700;\">France, including its overseas territories, has the most time zones with 12 (13 including its claim in Antarctica)</span>.</li>\n\t<li>Many countries have daylight saving time, an hour added during the local summer, but this list does not include that information.</li>\n\t<li>The UTC offset in the list is not valid in practice during daylight saving time.</li>\n</ul>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></span></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">List of time zones by country:</span>\n\n\t<ul>\n\t\t<li>Russia<span style=\"white-space: pre;\"> - </span>11</li>\n\t\t<li>United States<span style=\"white-space: pre;\"> - </span>11</li>\n\t\t<li>Antarctica<span style=\"white-space: pre;\"> - </span>9</li>\n\t\t<li>Australia - 9</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><span style=\"font-weight: 700; \">The Indian Standard Time (IST) :</span>\n\n\t<ul>\n\t\t<li>The Indian Standard Time is calculated from <span style=\"font-weight: 700;\">82&deg;30'E meridian </span>passing through <span style=\"font-weight: 700;\">Mirzapur.</span></li>\n\t\t<li>It does not take into account <span style=\"font-weight: 700;\">daylight saving time</span> along with other seasonal factors. India has only one-time zone.</li>\n\t\t<li>Indian Standard Time is <span style=\"font-weight: 700;\"><u>+5.30 Hours</u></span> ahead of Greenwich Mean Time. </li>\n\t\t<li><span style=\"font-weight: 700;\">Indian Standard Time (IST) is the time zone observed throughout India. </span></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "638830ef857ad2df372151bb",
+  "q": "Which of the following divides the earth into Northern and Southern hemisphere? ",
+  "o": [
+   "Tropic of Cancer ",
+   "Axis ",
+   "Equator ",
+   "Tropic of Capricorn "
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>Equator</strong></u>.<span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The <strong>Equator </strong>is the imaginary line that divides the earth into the <strong>Northern and Southern hemispheres</strong>.</li>\n\t<li>It lies on the <strong>0&deg; latitude </strong>in the center of the Earth.</li>\n\t<li>The region on the upper side of it is called the <strong>Northern hemisphere </strong>and the one on the <strong>Lower side </strong>is called <strong>Southern Hemisphere</strong>.</li>\n\t<li>The distance around Earth at the Equator,<strong> its circumference, is 40,075 kilometers (24,901 miles).</strong></li>\n</ul>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></strong></p>\n\n<ul>\n\t<li>Earth's diameter is also wider at the Equator, creating a phenomenon called an <strong>equatorial bulge</strong>.</li>\n\t<li><strong>Countries, towns, and cities </strong>located around the equator experience <strong>hot weather with rain </strong>throughout the year.</li>\n\t<li><strong>Tropic of Cancer </strong>is a line of latitude approximately <strong>23&deg;27&prime; (23.5</strong><span style=\"font-weight: 700; \">&deg;</span><strong>)north of Earth's Equator</strong>.</li>\n\t<li>The tropic of cancer passes through the <strong>8 states of India including Gujarat, Rajasthan, Madya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram</strong>.</li>\n\t<li><strong>Tropic of Capricorn </strong>- The <strong>Tropic of Capricorn lies at 23d 26' 22\" (23.4394 degrees) south </strong>of the <strong>Equator </strong>and marks the most <strong>southerly latitude </strong>at which the sun can appear directly overhead at noon.</li>\n\t<li>Axis- The axis of the <strong>Earth is an imaginary line joining the North Pole with the South Pole </strong>and earth rotates on it. It makes an angle of <strong>66.5&deg;</strong> with its orbital plane</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "625854ef3a4684d1344e155d",
+  "q": "Longitudes divides earth into how many time zones?",
+  "o": [
+   "3 time zones",
+   "15 <span style=\"\">time zones</span>",
+   "24 <span style=\"\">time zones</span>",
+   "360 <span style=\"\">time zones</span>"
+  ],
+  "a": 2,
+  "s": "<p>The <strong>earth has been divided into 24 zones</strong> (Because there are 24 hours in a day) depending upon the longitudes. </p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>In 1878, Sir Sandford Fleming (1827? 1915) developed the system of worldwide time zones that we still use today.</li>\n\t<li>He proposed that the world be divided into 24 time zones, each spaced 15 (fifteen degrees) of longitude apart (like 24 sections of an orange)</li>\n\t<li><strong>The earth has been divided into 24 zones (Because there are 24 hours in a day) depending upon the longitudes.</strong></li>\n\t<li>Each time zone differs from the next by 1 hour. Each zone is 15&deg; wide. The time zones have been named from 0 to 23.</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/04/F1_Lalita%20V_Anil_28.04.21__D1.png\" style=\"height: 233px; width: 350px;\" /></p>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "622489263435a834ca68d691",
+  "q": "On which days do the equinox happen in India?",
+  "o": [
+   "21<sup>st</sup> March and 22<sup>nd </sup>December",
+   "21<sup>st</sup> June and 23<sup>rd</sup> September",
+   "21<sup>st </sup>June and 22<sup>nd</sup> December",
+   "21<sup>st</sup> March and 23<sup>rd</sup> September"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <strong>21st March and 23rd September.</strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Equinox</strong> is either of the two moments in the year when the Sun is exactly above the equator and day and night are of equal length.</li>\n\t<li>It is the moment at which the centre of the visible Sun is directly above the equator. </li>\n\t<li><strong>The vernal equinox happens on 21st March</strong> which marks the start of Spring.</li>\n\t<li><strong>Autumnal Equinox takes place on 23rd September</strong>, marking the start of the autumn season. </li>\n</ul>\n\n<p> Thus, we can say that <strong>Equinox in India happen on 21st March and 23rd September.</strong></p>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "619610c1aeb2a05e472b7c12",
+  "q": "Imaginary line joins both the poles are known as",
+  "o": [
+   "parallels",
+   "longitudes",
+   "latitudes",
+   "all of the above"
+  ],
+  "a": 2,
+  "s": "<p>The latitudes and longitudes are commonly referred to as geographical coordinates as they provide a systematic network of lines upon which the position of various surface features of the earth, can be represented.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span><u><span style=\"font-weight: 700;\">Characteristics of Longitude:</span></u></p>\n\n<ul>\n\t<li>The line of <span style=\"font-weight: 700;\">reference running</span> from the <span style=\"font-weight: 700;\">North Pole to the South Pole.</span></li>\n\t<li>These<span style=\"font-weight: 700;\"> lines of references are called the meridians</span> of longitude,</li>\n\t<li>The <span style=\"font-weight: 700;\">distances between them are measured in 'degrees of longitude.'</span></li>\n\t<li>Each degree is further divided into minutes, and minutes into seconds.</li>\n\t<li>They are semi-circles and the distance between them<span style=\"font-weight: 700;\"> decreases steadily polewards </span>until it becomes zero at the poles, where all the meridians meet.</li>\n\t<li>Unlike parallels of latitude, all meridians are of <span style=\"font-weight: 700;\">equal length.</span></li>\n\t<li>This meridian has a 0&deg; longitude value is called the Prime Meridian.</li>\n\t<li>It passes through Greenwich, where the British Royal Observatory is located.</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/08/F1_Uma_Ravi_02.08.21_D6.png\" style=\"width: 317px; height: 280px;\" /></p>\n\n<p><em><span style=\"font-weight: 700;\">Hence, it is clear the angular distance of a point on the earth's surface east or west of central Meridian is called longitude.</span></em></p>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "617bf746703b654002b17c66",
+  "q": "What is the time difference between Longitude?",
+  "o": [
+   "5 Minutes",
+   "5 Minutes, 20 Seconds",
+   "4 Minutes",
+   "4 Minutes, 20 Seconds"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <span style=\"font-weight: 700;\"><u>4 minutes</u></span>.</p>\n\n<p><span style=\"display: flex; gap: 6px; align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><span style=\"font-weight: 700;\"><span style=\"vertical-align: middle; \"><u>Key Points</u></span></span></span></p>\n\n<ul>\n\t<li>The time difference between any two longitudes is <span style=\"font-weight: 700;\">4 minutes. </span></li>\n\t<li>The places located in the <span style=\"font-weight: 700;\">East of the Prime Meridian</span> are <span style=\"font-weight: 700;\">ahead </span>in time of the places located in the <span style=\"font-weight: 700;\">Western Hemisphere.</span></li>\n\t<li>So if it is 12 noon at Greenwich (0 degrees), it would be 12:04 pm at 1-degree meridian, and so on. In India, the standard meridian is 82-and-half degrees.</li>\n\t<li><span style=\"font-weight: 700;\">The prime meridian</span>, which passes near the <span style=\"font-weight: 700;\">Royal Observatory, Greenwich, England, is defined as 0&deg; longitude by convention</span>.</li>\n\t<li>Positive longitudes are <span style=\"font-weight: 700;\">east of the</span> <span style=\"font-weight: 700;\">prime meridian, and negative ones are to the west.</span></li>\n</ul>\n\n<p><br />\n<span style=\"display: flex; gap: 6px; align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><span style=\"font-weight: 700;\"><span style=\"vertical-align: middle; \"><u>Additional Information</u></span></span></span></p>\n\n<ul>\n\t<li><span style=\"font-weight: 700;\">Some important longitudes</span>:\n\n\t<ul>\n\t\t<li><span style=\"font-weight: 700;\">0<span style=\"position: relative;  line-height: 0; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">o</span> -</span> Prime Meridian line, Greenwich mean time (GMT), Universal Time co-ordinate.</li>\n\t\t<li><span style=\"font-weight: 700;\">180<span style=\"position: relative;  line-height: 0; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">o</span> -</span> International Date Line (IDL).</li>\n\t</ul>\n\t</li>\n\t<li>1<span style=\"position: relative;  line-height: 0; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">o</span> Longitude is equalled to <span style=\"font-weight: 700;\">111.3 km (at the equator).</span></li>\n\t<li>The crossing point of GMT and the equator is called<span style=\"font-weight: 700;\"> the zero point.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "6141ba531f6d1874160dd563",
+  "q": "Horse latitudes lie within the atmospheric pressure belts of _______.",
+  "o": [
+   "Polar high",
+   "Equatorial low",
+   "Sub-tropical high",
+   "Sub-polar low"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>Subtropical high</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Sub-Tropical High-Pressure Belt or Horse Latitudes</strong>\n\n\t<ul>\n\t\t<li><strong>The sub-tropical highs extend from near the tropics to about 35&deg;N and S.</strong></li>\n\t\t<li>After saturation (complete loss of moisture) at the ITCZ, the air moving away from the equatorial low-pressure belt in the upper troposphere becomes dry and cold.</li>\n\t\t<li><strong>This dry and cold wind subsides at 30&deg;N and S.</strong></li>\n\t\t<li>So the high pressure along this belt is due to the subsidence of air coming from the equatorial region which descends after becoming heavy.</li>\n\t\t<li>The high pressure is also due to the blocking effect of air at upper levels because of the Coriolis force.</li>\n\t\t<li>The subsiding air is warm and dry, therefore, most of the deserts are present along this belt, in both hemispheres.</li>\n\t\t<li>A calm condition (anticyclonic) with feeble winds is created in this high-pressure belt.</li>\n\t\t<li>The descending air currents feed the winds blowing towards adjoining low-pressure belts.</li>\n\t\t<li>This belt is frequently invaded by tropical and extra-tropical disturbances.</li>\n\t\t<li><strong>The corresponding latitudes of the subtropical high-pressure belt are called horse latitudes. Hence, Option 3 is correct.</strong></li>\n\t\t<li>In the early days, the sailing vessels with a cargo of horses found it difficult to sail under the calm conditions of this high-pressure belt.</li>\n\t\t<li>They used to throw horses into the sea when fodder ran out. Hence the name horse latitudes.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><img alt=\"Atmospheric Pressure Belts and Wind Systems\" src=\"//cdn.testbook.com/resources/lms_creative_elements/pressure-belts-equatorial-low-sub-tropical-high-sub-polar-low.jpg\" style=\"height: 398px; width: 400px;\" /></p>"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "611dc70321e151d55245fe80",
+  "q": "What are the imaginary lines encircling the Earth horizontally called?",
+  "o": [
+   "Latitude",
+   "Longitude",
+   "Isobars",
+   "None of these"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Latitude.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Latitude is measured along the meridian of that place at an angle from the<strong> center of the earth.</strong></li>\n\t<li>Lines joining places with the same latitudes are called parallels.</li>\n\t<li>The line is drawn midway between the North Pole and the South Pole that is<strong> 0&deg; latitude is called the equator.</strong></li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Longitude:</strong>\n\n\t<ul>\n\t\t<li><strong>​</strong>Longitude is the angular distance of a place from the <strong>Prime Meridian.</strong></li>\n\t\t<li>They are the imaginary vertical lines running from the North Pole to the South Pole.</li>\n\t\t<li>The lines of longitudes are also known as<strong> Meridians.</strong></li>\n\t\t<li><strong>1 degree</strong> of longitude is equal to<strong> 4 minutes. </strong></li>\n\t\t<li><strong>15-degree</strong> longitude is <strong>1 hour.</strong></li>\n\t\t<li>One degree of latitude is <strong>111 km on Earth's surface.</strong></li>\n\t</ul>\n\t</li>\n\t<li><strong>Isobars:</strong>\n\t<ul>\n\t\t<li><strong>​</strong>If two different elements have the<strong> same mass number</strong> but have a<strong> different atomic number</strong> is known as<strong> isobars. </strong></li>\n\t\t<li><strong>Example: </strong>Argon, Potassium.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "6569e8a35bfb04d7e953134a",
+  "q": "<p>Which of the following is correct matching of the longitudes and latitudes?</p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"height:100px;width:250px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><span style=\"\">A. </span></td>\n\t\t\t<td><span style=\"text-align: center; \">Indian Standard meridian</span></td>\n\t\t\t<td><span style=\"text-align: center; \">(i) </span></td>\n\t\t\t<td>0&deg;</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">B. </span></td>\n\t\t\t<td><span style=\"text-align: center; \">Greenwich Meridian</span></td>\n\t\t\t<td><span style=\"text-align: center; \">(ii) </span></td>\n\t\t\t<td><span class=\"math-tex\">\\(66 \\frac{1}{2}^{\\circ} \\)</span> S</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">C.</span></td>\n\t\t\t<td><span style=\"text-align: center; \">Antarctic Circle</span></td>\n\t\t\t<td><span style=\"text-align: center; \">(iii)</span></td>\n\t\t\t<td><span style=\"\"> <span class=\"math-tex\">\\(23 \\frac{1}{2} \\circ\\)</span></span> N</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">D. </span></td>\n\t\t\t<td><span style=\"text-align: center; \">Tropic of Cancer</span></td>\n\t\t\t<td><span style=\"text-align: center; \">(iv)</span></td>\n\t\t\t<td><span style=\"\"> <span class=\"math-tex\">\\(82 \\frac{1}{2}{ }^{\\circ} \\)</span></span> E</td>\n\t\t</tr>\n\t</tbody>\n</table>\n",
+  "o": [
+   "<span style=\"\">A - (i), B - (ii), C - (iii), D - (iv)</span>",
+   "<span style=\"\">A - (ii), B - (iii), C - (iv), D - (i)</span>",
+   "<span style=\"\">A - (iv), B - (i), C - (ii), D - (iii)</span>",
+   "<span style=\"\">A - (iii), B - (iv), C - (i), D - (ii)</span>"
+  ],
+  "a": 2,
+  "s": "<p>The correct matching of the given longitudes and latitudes is <span style=\"\">A - (iv), B - (i), C - (ii), D - (iii)</span></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span style=\"\"><strong>Latitudes</strong> </span><span style=\"color: (68, 68, 68); text-align: justify; \">are <strong>parallel circles </strong>from the <strong>equator up to the poles</strong>.</span></li>\n\t<li><span style=\"color: (68, 68, 68); text-align: justify; \">The important parallels of latitudes are:</span>\n\t<ul>\n <li>Equator - <strong>0<sup>0</sup></strong></li>\n <li>Tropic of Cancer - <strong>23<span style=\"font-weight: 700; \">&frac12;&deg; N</span></strong></li>\n <li><span style=\"\">Tropic of Capricorn -<strong> 23</strong></span><strong><span style=\" font-weight: 700;\">&frac12;&deg; S</span></strong></li>\n <li><span style=\"\">Arctic Circle - <strong>66</strong></span><span style=\" font-weight: 700;\"><strong>&frac12;</strong>&deg; N</span></li>\n <li><span style=\"\">Antarctic Circle - <strong>66</strong></span><span style=\" font-weight: 700;\"><strong>&frac12;&deg;</strong> S</span></li>\n\t</ul>\n\t</li>\n\t<li><span style=\"\">​</span><strong>Longitudes </strong>are the semi-circles running from <strong>North Pole to South Pole.</strong></li>\n\t<li>The important meridians of longitudes are:\n\t<ul>\n <li>Prime Meridian -<strong> 0<sup>0</sup></strong></li>\n <li>180th Meridian (<strong>International Date Line</strong>)</li>\n\t</ul>\n\t</li>\n\t<li>\n\t<p>In <strong>India</strong>, the <strong>longitude of 82&frac12;&deg; E (82&deg; 30'E)</strong> is treated as the standard meridian and known as the <strong>Indian <span style=\"text-align: center; \">Standard meridian.</span></strong></p>\n\t</li>\n</ul>\n\n<p><span style=\"text-align: center; \">From the above explanation, we can conclude that the correct answer is<strong> </strong></span><strong><span style=\"\">A - (iv), B - (i), C - (ii), D - (iii)</span></strong></p>"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "60fa674c3b030b1fafccefac",
+  "q": "Contours are the lines which are drawn joining places having",
+  "o": [
+   "Equal temperature",
+   "Equal height from mean sea level",
+   "Equal rainfall",
+   "Equal air pressure"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>Equal height from mean sea level</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Contours are imaginary lines joining places having the same elevation above mean sea level.</li>\n\t<li>A map showing the landform of an area by contours is called a contour map.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Contour lines never cross each other and never joins at one location except Vertical Cliff or overhang.</li>\n\t<li>All contours on the earth's surface are always closed contours.</li>\n\t<li>Contours of small spacing indicate steel slope and contour of large spacing indicate mild or gentle slope.</li>\n\t<li>If some contours are found in a small map or small area then it indicates a pond or hill in that area.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (Geography) Latitude Longitude & Parallel Meridians",
+  "year": "2026",
+  "qid": "60805ec682c8ea750e8568e2",
+  "q": "The invisible line joins the North pole to the South Pole is called",
+  "o": [
+   "Meridian",
+   "Latitude",
+   "Equator",
+   "Axial plane"
+  ],
+  "a": 1,
+  "s": "<p>Both <strong>longitude and latitude are angles</strong> measured with the center of the earth as an origin. <strong>Longitude is an angle from the prime meridian</strong>, measured to the east (longitudes to the west are negative). <strong>Latitudes measure</strong> an angle up from the <strong>equator </strong>(latitudes to the south are negative).</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>The line joining the north and south pole is called Prime Meridian. </strong></li>\n\t<li>A (geographic) meridian (or line of longitude) is half of an imaginary great circle on the Earth's surface.</li>\n\t<li>It is a <strong>coordinate line terminated by the North Pole and the South Pole</strong>, connecting points of equal longitude, as measured in angular degrees east or west of the Prime Meridian.</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/23/02/F1_Vinanti_Teaching_24.02.23_D1.png\" style=\"width: 423px; height: 410px;\" /></p>\n\n<p><strong>The above picture is showing the meridians are the lines that are stretched between the poles. </strong></p>\n\n<p><strong>Hence, option 1 is the correct option.</strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ol>\n\t<li><strong>Axial plane:</strong> This term is closely related to the folds. But, in the case of Earth, the axis is perpendicular to the ornital plane.</li>\n\t<li><strong>The equator </strong>is the Great circle exactly divided the earth into two equal halves.</li>\n</ol>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "63bf00227f29976bd8c0499b",
+  "q": "Which Mahajanapada was a confederation of 8 republican clans?",
+  "o": [
+   "Vajji",
+   "Vatsa",
+   "Magadha",
+   "Malla"
+  ],
+  "a": 0,
+  "s": "<p><span style=\"\"><u><strong>Vajji</strong></u> Mahajanapada was a confederation of 8 republican clans.</span></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<div><u><strong>Vajji:</strong></u></div>\n\n<ul>\n\t<li>\n\t<div>The principality of the Vajji (Vrijji) was in eastern India, north of the Ganga, extending up to the Nepal hills.</div>\n\t</li>\n\t<li>\n\t<div>Historians consider the Vajji a confederacy of <strong>eight clans.</strong></div>\n\t</li>\n\t<li>This is based on a reference in Buddhaghosha's <strong>Sumangala Vilasini</strong>.</li>\n\t<li>The most important members of the confederacy were the <strong>Vajjis, Lichchhavis, Videhas, and Nayas/Jnatrikas</strong>.</li>\n\t<li>Historians know little about other affiliated clans such as the <strong>Ugras, Bhogas, Kauravas, and Aikshvakas.</strong></li>\n\t<li>\n\t<p><strong>Vaishali</strong> was both the capital of the Lichchhavis and of the Vajji confederacy.</p>\n\t</li>\n</ul>\n\n<div><u><strong>Vatsa:</strong></u></div>\n\n<ul>\n\t<li>\n\t<div>Vatsa or Vamsa, south of the Ganga, was noted for its fine<strong> cotton textiles.</strong></div>\n\t</li>\n\t<li>\n\t<div>Its capital was <strong>Kaushambi.</strong></div>\n\t</li>\n\t<li>\n\t<p>The famous king of this kingdom was <strong>Udayana.</strong></p>\n\t</li>\n</ul>\n\n<div><u><strong>Magadha:</strong></u></div>\n\n<ul>\n\t<li>The kingdom of Magadha roughly covered the modern <strong>Patna and Gaya </strong>districts of Bihar.</li>\n\t<li>It was bounded by the Ganga, Son, and Champa rivers on the north, west, and east respectively and the Vindhyan spurs on the south.</li>\n\t<li>Its capital was initially <strong>Girivraja or Rajagriha</strong>, near modern Rajgir.</li>\n\t<li>\n\t<p>The <strong>Puranas</strong> give lists of Magadhan kings, starting with <strong>Brihadratha</strong>.</p>\n\t</li>\n</ul>\n\n<div><u><strong>Malla:</strong></u></div>\n\n<ul>\n\t<li>\n\t<div>The Malla principality was located to the west of the Vajjis and consisted of a confederacy of <strong>nine clans</strong>.</div>\n\t</li>\n\t<li>There were two political centres at <strong>Kusinara and Pava</strong>.</li>\n\t<li><strong>Kusinara</strong> has been identified with <strong>Kasia</strong> and <strong>Pava with Padaraona </strong>village.</li>\n\t<li>\n\t<p>The Mallas are said to have<strong> originally</strong> been a <strong>monarchy.</strong></p>\n\t</li>\n</ul>\n\n<p><strong>​</strong>Hence<strong>, </strong>we can conclude that <strong>Vajji</strong><span style=\"\"><strong> Mahajanapada was a confederation of 8 republican clans</strong>.</span></p>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "64f9df2ca2c6e47d5c8346d9",
+  "q": "Taxila is the centre of education. It was the capital of which Mahajanapda?",
+  "o": [
+   "Patliputra",
+   "Gandhar",
+   "Vajji",
+   "Kashi"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <strong>Gandhar.</strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Taxila is the centre of education with world -famous teachers.</strong></li>\n\t<li><strong>It was the capital of Gandhar.</strong></li>\n\t<li>Gandhar was a mahajanpada.</li>\n\t<li>Taxila was situated on the eastern shore of the Indus river- the pivotal junction of the Indian subcontinent and Central Asia.</li>\n\t<li>Mahajanpadas were the sixteen kingdoms that existed in ancient India from the sixth to fourth centuries BCE.</li>\n\t<li>Most mahajanpadas had a capital city, many of which were fortified.</li>\n\t<li>These signify the tribes that came together to form different groups and later gave rise to a permanent area of settlements called 'janapadas'.</li>\n</ul>\n\n<p> Thus, we can say that<strong> Taxila was the capital of Gandhar and the centre of education.</strong></p>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "64f9d580490a632612486a1d",
+  "q": "<p>Arrange the following dynasties chronologically which ruled in the Magadha region:</p>\n\n<p>1. Mauryas</p>\n\n<p>2. Sisunagas</p>\n\n<p>3. Nandas</p>\n\n<p>4. Haryankas</p>\n\n<p>Select the correct answer using the code given below.</p>\n",
+  "o": [
+   "2-4-1-3",
+   "4-3-1-2",
+   "4-2-3-1",
+   "More than one of the above"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>4-2-3-1</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Magadha was one of the 16 Mahajanapadas of ancient India.</li>\n\t<li>It rose to prominence under the rule of <strong>Bimbisara who belonged to Haryanka dynasty (from around the mid-6th century BCE to around 413 BCE).</strong></li>\n\t<li>Sisunaga succeeded Nagadasaka, the last ruler of the Haryanka dynasty<strong>. Sisunagas' rule (from around 413 BCE to around 345 BCE) </strong>was famous for their destruction of Avanti and hence the long-drawn rivalry between Magadha and Avanti.</li>\n\t<li><strong>Nanda dynasty (from around mid-4th century BCE to around 322 BCE) </strong>was the first non-Kshatriya dynasty, founded by Mahapadma Nanda. He usurped the throne of Kalasoka</li>\n\t<li>He conquered Koshala and Kalinga, from the latter he brought an image of Jina as a trophy of victory.</li>\n\t<li>The later Nandas were overthrown by Chandragupta Maurya along with Chanakya, which led to the foundations of the Maurya Empire in Magadha.</li>\n\t<li>The <strong>Mauryan Empire </strong>was a geographically extensive Iron Age historical power based in Magadha and dominated the Indian subcontinent between 322 and 185 BCE.</li>\n\t<li>Asoka's policy of Dhamma put an end to the policy of aggression followed by most Magadhan rulers prior to him</li>\n\t<li><strong>Hence option 3 is the correct answer.</strong></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "64803353575789e8ee223954",
+  "q": "The doctrine of Ahimsa (non-violence) was propounded by Mahavira, who was born in which Mahajanapada?",
+  "o": [
+   "Kashi",
+   "Kosala",
+   "Vajji",
+   " Anga"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong><span style=\";\">Vajji</span></strong></u></p>\n\n<p><span style=\";\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span> </p>\n\n<ul>\n\t<li>Vajji was a republican mahajanapada in modern Bihar. Its capital was Vaishali and it was run by ganas or sanghas (assemblies).</li>\n\t<li>Vajji or Vrijji was a confederacy of neighboring clans including the Licchavis and one of the principal mahajanapadas of ancient India.</li>\n\t<li>Kingdoms that rose to fame from the 6th Century BC onward were called Mahajanapdas.</li>\n\t<li>The Mahajanapadas signify the tribes that came together to form different groups and later gave rise to a permanent area of settlements called 'states' or 'Janapadas.'</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>Mahajanapada</td>\n\t\t\t<td>Capital</td>\n\t\t\t<td>Present Location</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Kasi</td>\n\t\t\t<td>Varanasi</td>\n\t\t\t<td>Varanasi</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Kosala </td>\n\t\t\t<td>Sravasti</td>\n\t\t\t<td>Uttar Pradesh East</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Anga</td>\n\t\t\t<td>Champa</td>\n\t\t\t<td>Bhagalpur and Munger</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Magadha</td>\n\t\t\t<td>Rajagriha</td>\n\t\t\t<td>Gaya and Patna</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Vajji</td>\n\t\t\t<td>Vaishali</td>\n\t\t\t<td>Bihar</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Malla</td>\n\t\t\t<td>Kusinara</td>\n\t\t\t<td>Deoria and Uttar Pradesh</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Chedi</td>\n\t\t\t<td>Sothivati</td>\n\t\t\t<td>Bundelkhand</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Vatsa</td>\n\t\t\t<td>Kusambi</td>\n\t\t\t<td>Prayagraj</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Kuru</td>\n\t\t\t<td>Indraprastha</td>\n\t\t\t<td>Meerut and Haryana</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Panchala</td>\n\t\t\t<td>Kampliya</td>\n\t\t\t<td>Uttar Pradesh West</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Matsya</td>\n\t\t\t<td>Viratnagar</td>\n\t\t\t<td> Bairat, </td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Surasena</td>\n\t\t\t<td>Mathura</td>\n\t\t\t<td>Uttar Pradesh West</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Assaka</td>\n\t\t\t<td>Paithan</td>\n\t\t\t<td>Bank of Godavari</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Avanti</td>\n\t\t\t<td>Ujjaini</td>\n\t\t\t<td>Madhya Pradesh/Malwa</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Gandhara</td>\n\t\t\t<td>Taxila</td>\n\t\t\t<td>Rawalpindi</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Kamboja</td>\n\t\t\t<td>Pooncha</td>\n\t\t\t<td>Kashmir and Hindukush</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "649b172350d4e02375d9004f",
+  "q": "The Jaina Uttaradhyayana Sutra refers to a Kuru king named",
+  "o": [
+   "Isukara",
+   "Koravya",
+   "Yuddhitthila",
+   "None of the above/More than One"
+  ],
+  "a": 0,
+  "s": "<p>The Jaina Uttaradhyayana Sutra refers to a <u><strong>Kuru king named <span data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); \">Isukara.</span></strong></u><span data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); \"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">The Jaina <strong>Uttaradhyayana Sutra</strong>, which was composed around the 2nd century BCE, refers to a Kuru king named <strong>Isukara. </strong></span></li>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">The sutra states that Isukara was a just and benevolent ruler who promoted <strong>peace and non-violence. </strong></span></li>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">He is also said to have been a follower of <strong>Jainism.</strong></span></li>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">The sutra does not provide much detail about Isukara's reign, but it does mention that he was the father of a son named <strong>Nemichandra. </strong></span></li>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">Nemichandra was also a Jaina follower, and he eventually became the <strong>21st Tirthankara</strong>, or spiritual teacher, of Jainism.</span></li>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">The mention of Isukara in the Uttaradhyayana Sutra is significant because it provides one of the earliest references to a Kuru king in Jaina literature. </span></li>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">The Kurus were a powerful clan in ancient India, and they are mentioned in a number of other Hindu and Buddhist texts. </span></li>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">However, the Uttaradhyayana Sutra is the only Jaina text that mentions Isukara, so his reign is not well-documented.</span></li>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">Despite the lack of information, Isukara is an important figure in Jaina's history. </span></li>\n\t<li>\n\t<p><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">He is seen as a model ruler who promoted peace and non-violence, and his reign is often cited as an example of how Jainism can be used to create a just and prosperous society.</span></p>\n\t</li>\n</ul>\n\n<p><span data-darkreader-inline-color=\"\" style=\"color: (31, 31, 31); white-space-collapse: preserve; \">​Therefore the correct answer is </span><strong><span data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); \">Isukara.</span></strong></p>"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "64803277bd146e94b82a5c03",
+  "q": "The first ruler of the Magadha Mahajanapada, known to have a significant impact on its expansion, was:",
+  "o": [
+   "Bimbisara",
+   "<span style=\"color: rgb(33, 37, 41);\">Ajatashatru</span>",
+   "<span style=\"color: rgb(33, 37, 41);\">Udayin</span>",
+   "<span style=\"color: rgb(33, 37, 41);\"> Ashoka</span>"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is Bimbisara</p>\n\n<ul>\n\t<li> Bimbisara was the first ruler of the Haryanka dynasty of Magadha and is known for expanding the kingdom through matrimonial alliances and conquest. His son, Ajatashatru, continued this expansion.</li>\n\t<li>Bimbisara was the ruler of Magadha .</li>\n\t<li>Bimbisara was the founder of the Haryanka dynasty.</li>\n\t<li>Bimbisara ruled for 52 years from 544 B.C. to 492 B.C.</li>\n\t<li>He was imprisoned by his son Ajatshatru (492- 460 B.C.) and murdered. </li>\n\t<li>It is only from Bimbisara's reign that the historicity of different Indian kings can be verified with any certainty.</li>\n\t<li>Before the Haryanka Dynasty, the accounts of various Indian kings are mythical and cannot be verified with any archaeological evidence.</li>\n\t<li>Bimbisara ruled at a time when Gautama Buddha (c. 563 BCE - c. 483 BCE) and Mahavira Vardhamana the respective founders of Buddhism and Jainism, both started their teachings.</li>\n\t<li>Bimbisara has been given much importance in the early Buddhist and Jaina sources because he probably endorsed both these religions equally.</li>\n\t<li>He ruled from a place called Girivraja which was also known as Rajagriha and is identified with modern Rajgir in the state of Bihar today.</li>\n\t<li>It is said that the city of Rajagriha was built by Bimbisara himself.</li>\n\t<li>The city was covered on all sides by five hills creating a natural fortification, and later on Bimbisara's son, Ajatashatru covered the gaps with stone walls.</li>\n\t<li>\n\t<p> </p>\n\n\t<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\">\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>Ancient dynasty</td>\n\t\t\t\t<td>Founder</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Nanda dynasty</td>\n\t\t\t\t<td>\n\t\t\t\t<ul>\n\t\t\t\t\t<li>Mahapadmananda was the first ruler and founder of the Nanda Dynasty. </li>\n\t\t\t\t\t<li>The Nandas were the first Non-Kshatriya rulers in the history of India.</li>\n\t\t\t\t\t<li>They were also the first Empire Builders in the recorded history of India.</li>\n\t\t\t\t\t<li>Estimates say that the army of Nandas was consisting of 200,000 infantry, 20,000 (or 80,000) cavalry, 2,000 (or 8,000) war chariots and 3,000 (or 6,000) war elephants.</li>\n\t\t\t\t\t<li>Nanda ruled almost all parts of India for 100 years.</li>\n\t\t\t\t\t<li>The last ruler was Dhana Nanda who was overthrown by Chandra Gupta Maurya thus founding the Mauryan Empire in 321 BC.</li>\n\t\t\t\t</ul>\n\t\t\t\t</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Maurya dynasty</td>\n\t\t\t\t<td>\n\t\t\t\t<ul>\n\t\t\t\t\t<li>Chandra Gupta Maurya (322 BC -289 BC) was the founder of the Maurya dynasty and also the founder of the first historical Empire in India.</li>\n\t\t\t\t\t<li> With the help of his wise and able tutor (afterward Minister)&mdash;Kautilya or Chanakya&mdash; he drove the Greeks out of Punjab and conquered Magadha.</li>\n\t\t\t\t\t<li>He also defeated Seleucus in 305 BC Megasthenes, the Greek Ambassador sent by Seleucus came to his court and wrote the book \"Indica\" which gives valuable information about that period.</li>\n\t\t\t\t</ul>\n\t\t\t\t</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Gupta dynasty</td>\n\t\t\t\t<td>\n\t\t\t\t<ul>\n\t\t\t\t\t<li>The Gupta dynasty was started by Sri Gupta, who ruled from 240 -280 AD.</li>\n\t\t\t\t\t<li>Sri Gupta is also known as the founder of the Gupta Dynasty.</li>\n\t\t\t\t\t<li>His son Ghatoksha (280- 319 AD) was the next successor of this Empire and further his son named Chandragupta (I) ruled between (319-335 AD).</li>\n\t\t\t\t</ul>\n\t\t\t\t</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "64119385a2addce0431f7a71",
+  "q": "Girivraj and Vaishali were the two capitals of Magadh during the reign of which of the following ruler?",
+  "o": [
+   "Bimbisara",
+   "Shishunaga",
+   "Kalashoka",
+   "Ajatshatru"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is<strong> </strong><u><strong>Shishunaga.</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li><strong>Shishunaga</strong>:\n\n\t<ul>\n\t\t<li>He was the founder of the Shishunaga dynasty (413 BC - 345 BC).</li>\n\t\t<li><strong>He established his capital at Girivaraja and Vaishali, later Vaishali became the only capital.</strong></li>\n\t\t<li>Avanti became a part of the Magadha empire during his reign.</li>\n\t\t<li><strong>Hence, option 2 is correct</strong>.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Kalashoka</strong> belonged to the Shishunaga dynasty.\n\n\t<ul>\n\t\t<li>He shifted the capital to Pataliputra.</li>\n\t\t<li><strong>He conducted the Second Buddhist Council at Vaishali.</strong></li>\n\t</ul>\n\t</li>\n\t<li><strong>Bimbisara</strong> (558 BC &ndash; 491 BC):\n\t<ul>\n\t\t<li>He belonged to the Haranyaka dynasty.</li>\n\t\t<li><strong>He was a contemporary of Buddha and admirer of Mahavira.</strong></li>\n\t\t<li>He had his capital at Girivraja/Rajagriha.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Ajatasatru</strong> (492 BC &ndash; 460 BC):\n\t<ul>\n\t\t<li>He embraced Buddhism.</li>\n\t\t<li><strong>He convened the First Buddhist Council at Rajagriha just after the death of Buddha in 483 BCE.</strong></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "63fa367e5afe2608486485c9",
+  "q": "In ancient times the area to the south of the_____ river was known as Magadha.",
+  "o": [
+   "Ganga",
+   "Tapti",
+   "Yamuna",
+   "Narmada"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Ganga</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Magadha</strong>:-\n\n\t<ul>\n\t\t<li><strong>It was a powerful kingdom in ancient India, located in what is now the state of Bihar.</strong></li>\n\t\t<li>It was the birthplace of Buddhism and Jainism, and it played an important role in the development of Indian culture and civilization.</li>\n\t\t<li><strong>Magadha was known for its fertile soil, its strategic location on the Ganges River, and its rich mineral resources. </strong></li>\n\t\t<li>These factors contributed to its rise as a major power in ancient India. </li>\n\t\t<li><strong>Magadha reached its peak under the Mauryan dynasty (322-184 BCE), which ruled over most of the Indian subcontinent.</strong></li>\n\t\t<li>The Mauryan Empire was one of the largest and most powerful empires in the ancient world.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Ganga:-</strong>\n\n\t<ul>\n\t\t<li><strong>It is the largest and most sacred river in India. </strong></li>\n\t\t<li>It flows for over 2,500 km through the states of Uttarakhand, Uttar Pradesh, Bihar, Jharkhand, West Bengal, and Odisha.</li>\n\t\t<li>The Ganga is revered by Hindus and is considered to be a holy river.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Yamuna:-</strong>\n\t<ul>\n\t\t<li>The Yamuna River is the <strong>largest tributary of the Ganga.</strong></li>\n\t\t<li>It flows for approximately 1,376 km through <strong>Uttarakhand, Himachal Pradesh, Haryana, Delhi, Uttar Pradesh, and Rajasthan.</strong></li>\n\t\t<li>The Yamuna is a major water source for drinking and irrigation, particularly in northern India.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Tapti:-</strong>\n\t<ul>\n\t\t<li><strong>It is a river that flows for over 700 km through the states of Madhya Pradesh, Maharashtra, Gujarat, and Dadra and Nagar Haveli. </strong></li>\n\t\t<li>The Tapti is a major source of water for drinking and irrigation, and it is also used for navigation.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Narmada:-</strong>\n\t<ul>\n\t\t<li><strong>It is a river that flows for over 1,300 km through the states of Madhya Pradesh, Gujarat, and Maharashtra. </strong></li>\n\t\t<li>The Narmada is a major source of water for drinking and irrigation, and it is also used for navigation.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "63beffe7611c08b510a40aa6",
+  "q": "Which of the following Mahajanapada is the southernmost Mahajanapada?",
+  "o": [
+   "Asmaka",
+   "Awanti",
+   "Chedi",
+   "Matshya"
+  ],
+  "a": 0,
+  "s": "<p><span style=\"\">The southernmost Mahajanapada was <strong>Asmaka.</strong></span></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li>The <strong>Mahjanapadas </strong>were<strong> oligarchic republics or kingdoms</strong> that existed in ancient India from the <strong>sixth to the fourth century BCE.</strong></li>\n\t<li><strong>Angutara Nikaya,</strong> a Buddhist scripture talks of <strong>16 Mahajanapadas. </strong></li>\n\t<li>Most of them flourished in the<strong> northern or central part</strong> of the Indian subcontinent. </li>\n\t<li>Among them, <strong>Asmaka or Assaka</strong> was the only Mahajanapada in <strong>Dakshinapatha</strong> to be found <strong>south of the Vindhya Range.</strong></li>\n\t<li>It was situated on the <strong>banks of the Godavari</strong> in <strong>present-day Telangana and Maharashtra. </strong></li>\n\t<li>\n\t<p>Its capital is variously called <strong>Potali or Podana</strong>, and is identified as present-day<strong> Bodhan in Telangana.</strong></p>\n\t</li>\n</ul>\n\n<p>Thus, t<span style=\"\">he southernmost Mahajanapada was <strong>Asmaka</strong>.</span></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<div> The other <strong>Mahajanapadas</strong> were-</div>\n\n<ul>\n\t<li>\n\t<div>Kasi</div>\n\t</li>\n\t<li>\n\t<div>Kosala</div>\n\t</li>\n\t<li>\n\t<div>Anga</div>\n\t</li>\n\t<li>\n\t<div>Magadha</div>\n\t</li>\n\t<li>\n\t<div>Vajji</div>\n\t</li>\n\t<li>\n\t<div>Malla</div>\n\t</li>\n\t<li>\n\t<div>Chedi</div>\n\t</li>\n\t<li>\n\t<div>Vatsa</div>\n\t</li>\n\t<li>\n\t<div>Kuru</div>\n\t</li>\n\t<li>\n\t<div>Panchala</div>\n\t</li>\n\t<li>\n\t<div>Matsya</div>\n\t</li>\n\t<li>\n\t<div>Surasena</div>\n\t</li>\n\t<li>\n\t<div>Avanti</div>\n\t</li>\n\t<li>\n\t<div>Gandhara</div>\n\t</li>\n\t<li>\n\t<div>Kamboj</div>\n\t</li>\n</ul>\n\n<div><img alt=\"16 Mahajanapadas Of Ancient India - Origin, Types, Facts &amp; More\" src=\"https://blogmedia.testbook.com/blog/wp-content/uploads/2022/11/mahajanapadas-1-e098adf0.png\" style=\"height: 364px; width: 400px;\" /></div>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "63bac7eeb21431424a900559",
+  "q": "Who defeated the last king of Avanti and annexed it with the state of Magadha?",
+  "o": [
+   "<span style=\"\">Shishunaga </span>",
+   "<span style=\"\">Bindusara </span>",
+   "<span style=\"\">Udayabhadra </span>",
+   "<span style=\"\">Danananda </span>"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <strong>Shisunaga.</strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Shisunaga was the founder, was of obscure origin, and may have initially served as Magadhan viceroy at Kashi (Varanasi). </strong></li>\n\t<li>He conquered Avanti Kingdom by defeating <strong>Nandivardhana or Avantivardhana</strong>, the last king of Pradyota dynasty.</li>\n\t<li>Gradually he came to be associated with the early Magadhan capital Girivraja, or Rajgir and reestablished the city of <strong>Vaishali in north Bihar</strong>.</li>\n\t<li>Shishunaga's reign, like that of his Magadhan predecessors, represents a stage in the history of the fast expansion of the Magadhan empire.</li>\n\t<li><strong>He successfully fought against Avantivardhana and annexed the Avanti kingdom to his empire.</strong> <span style=\"font-weight: 700; \">Hence, option 1 is the correct answer.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "63babe7aa52b4d9dc4432d5a",
+  "q": "Bimbisara, under whom Magadha emerged as a major territorial power in the sixth century BC, belonged to: ",
+  "o": [
+   "<span style=\"\">Haryanka dynasty </span>",
+   "<span style=\"\">Kanva dynasty </span>",
+   "<span style=\"\">Sena dynasty </span>",
+   "<span style=\"\">Maurya dvnastv</span>"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Haryanka dynasty</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span><strong><u>Haryanka Dynasty (543BCE-412BCE)</u>:</strong></p>\n\n<ul>\n\t<li>There were three important kings in Haryanaka Dynasty- <strong>Bimbisara, Ajatashatru and Udayin.</strong></li>\n\t<li>Giriviraja was the earliest capital of Magdha and later shifted to Rajagriha by Ajatashatru.</li>\n\t<li><strong>Ajatashatru</strong> convened the <strong>1st Buddhist Council at Rajagriha</strong> soon after the death of Buddha.</li>\n</ul>\n\n<p><strong><u>Bimbisara (543BCE-491BCE)</u>:</strong></p>\n\n<ul>\n\t<li>Bimbisara was <strong>also known as Sreniya or Soeniya.</strong></li>\n\t<li>He was the first king to have standing army started matrimonial alliances to strengthen its position as a king after defeating <span style=\"color: rgb(88, 89, 91);   \">the Kingdom of Anga</span><span style=\"color: rgb(88, 89, 91);   \">.</span></li>\n\t<li>He was <strong>contemporary to the Buddha.</strong></li>\n\t<li><strong>Pukkusati</strong> came into his court who was<strong> the ambassador of the Gandhara</strong> ruler of Taxila.</li>\n\t<li>He sent his personal <strong>physician Jivak</strong>, to his rival Chandapradyota Mahasena of Ujjain to cure him.</li>\n\t<li>\n\t<p><strong>Ajatashatru </strong>was the son of<strong> Bimbisara and Chellana</strong> who occupied throne by after Bimbisara.</p>\n\t</li>\n</ul>\n\n<p>Thus, we can conclude that <span style=\"\">Bimbisara, under whom Magadha emerged as a major territorial power in the sixth century BC, belonged to <u><strong>Haryanka dynasty</strong></u>.</span></p>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "63b676ba4c143750411ef5ea",
+  "q": "With reference to the ancient history of India, which among the following states received a royal physician of <span style=\"\">the </span>Magadh empire when his king was ill?",
+  "o": [
+   "Anga",
+   "Vanga",
+   "Ashmaka",
+   "Avanti"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Option 4.</strong></u><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span><strong>Avanti:</strong></p>\n\n<ul>\n\t<li>Avanti's kingdom was located in <strong>central Malwa</strong> and parts of Madhya Pradesh.</li>\n\t<li>It was divided into two halves:\n\t<ul>\n\t\t<li><strong>Ujjain</strong> was the northern capital.</li>\n\t\t<li><strong>Mahishmati</strong> was the southern capital.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Avanti</strong>, with its capital in <strong>Ujjain</strong>, was <strong>Magadha's most significant opponent</strong>.</li>\n\t<li>Its ruler, Chanda Pradyota Mahasena, attacked Bimbisara but later became friends.</li>\n\t<li>When <strong>Pradyota became ill with jaundice</strong>, Bimbisara dispatched his <strong>royal physician Jivika to Ujjain. <em>Hence, option 4 is correct.</em></strong></li>\n\t<li>Around <strong>500 BCE</strong>, the kingdom of<strong> Avanti forged and began smelting iron</strong> in Ujjain. </li>\n\t<li><strong>Udayin</strong> was replaced by the <strong>Sisunagas dynasty,</strong> which temporarily relocated the capital to <strong>Vaishali</strong>.</li>\n\t<li>The greatest achievement was the destruction of the power of Avanti.</li>\n\t<li>It brought a <strong>100-year-old rivalry </strong>between<strong> Magadha and Avanti </strong>to an end.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span><strong>Reasons for Magadha's Success:</strong></p>\n\n<ul>\n\t<li>Magadha benefited from a<strong> favourable geographical location because the richest iron supply</strong> was close to Rajgir.</li>\n\t<li>Because of the <strong>availability of iron</strong>, they were able to arm themselves with <strong>effective weapons.</strong></li>\n\t<li>Magadha benefited from having t<strong>wo capitals, Rajgir and Pataliputra,</strong> both of which were strategically located.</li>\n\t<li>Pataliputra was<strong> rendered impregnable since it was surrounded by rivers</strong> on practically all sides.</li>\n\t<li><strong>Poonpun</strong> encircled it from the south and east, while <strong>Ganga and Son </strong>ringed it from the west and north.</li>\n\t<li>Magadha was located<strong> in the heart of the Gangetic plains</strong>, which were extremely fertile.</li>\n\t<li>The <strong>emergence of towns and the usage of coinage</strong> benefited the Magadh.</li>\n\t<li><strong>Trade and tolls </strong>on commodity sales, aided in the <strong>accumulation of riches</strong> and the maintenance of an army.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "62953086d56b0628ce40b326",
+  "q": "During the Mahajanapada age, _______ was known as Bhaga.",
+  "o": [
+   "the tax on agricultural products",
+   "the tax on trading products",
+   "the barter system",
+   "custom duty"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>the tax on agricultural products</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul dir=\"ltr\">\n\t<li><strong>One-sixth of the farm produce was collected as tax during the Mahajanapada age. </strong></li>\n\t<li><strong>This was known as the<u> Bhaga or share.</u></strong></li>\n\t<li><strong>As the rulers of the Mahajanapadas were,</strong>\n\t<ul>\n\t\t<li><strong>Building huge forts,</strong></li>\n\t\t<li><strong>Maintaining big armies, they needed more resources.</strong></li>\n\t</ul>\n\t</li>\n\t<li>They needed officials to collect these. So, instead of depending on occasional gifts brought by people, as in the case of the raja of the <strong>Janapadas</strong>, they started collecting regular taxes.</li>\n</ul>\n\n<div>\n<ul dir=\"ltr\">\n\t<li><strong>Bali was a religious tribute. </strong></li>\n</ul>\n</div>\n"
+ },
+ {
+  "paper": "[Day 3] CT 3: (History) Mahajanapada Period",
+  "year": "2026",
+  "qid": "61d2a12421175fd6144138ac",
+  "q": "Udayin shifted the capital of Magadha from ___________ to Patliputra.",
+  "o": [
+   "Sarnath",
+   "Rajagrih",
+   "Kaushambi",
+   "Taxila"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <span style=\"\"><u><strong>Rajagaha</strong></u>.</span></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><strong>The city of Pataliputra was founded by Udayin</strong> at the confluence of two rivers, the Son and the Ganges.</li>\n\t<li>Because of Patliputra's pivotal location in the empire, he moved his capital from Rajgriha to Patliputra. It was named <strong>Rajagaha </strong>in the <strong>Pali language.</strong></li>\n\t<li>Udayin (c. 460-444 BCE) was a monarch of Magadha in ancient India, also known as Udayabhadra. He was the son and heir of Haryanka king Ajatashatru, according to Buddhist and Jain sources.</li>\n\t<li>Udayin was Ajatashatru's favourite son, according to Buddhist tradition, and lived during the reign of his grandfather Bimbisara.</li>\n\t<li>He was a young prince when Ajatashatru met Gautama Buddha.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><span style=\"font-size:22px;\"><strong><u>Important Points </u></strong></span></span></p>\n\n<ul>\n\t<li><strong>The old capital city of the Magadha Kingdom</strong> was <strong>Rajagaha (modern-day Rajgir)</strong> in the 7th century BCE.</li>\n\t<li>It was one of the most populous cities in the world during King Bimbisara's reign.</li>\n\t<li>King Bimbisara was an excellent administrator as well as a generous and spiritual man.</li>\n</ul>\n"
+ }
+]

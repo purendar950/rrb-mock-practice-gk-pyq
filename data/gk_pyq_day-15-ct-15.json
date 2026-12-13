@@ -1,0 +1,408 @@
+[
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "648c14f53262e80e6d4d2535",
+  "q": "<p>Which of the following pairs of 'Country &ndash; Capital' is correct?</p>\n\n<p>I. France &ndash; Madrid</p>\n\n<p>II. Australia &ndash; Sydney</p>\n",
+  "o": [
+   "Neither I nor II ",
+   "Only II",
+   "Both I and II",
+   "Only I"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Neither I or II</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>I. France &ndash; Madrid:</strong>\n\n\t<ul>\n\t\t<li>The capital of France is <strong>Paris, not Madrid.</strong></li>\n\t\t<li>Madrid is the <strong>capital of Spain, another European country.</strong></li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><em><strong>Hence the statement I is incorrect.</strong></em></p>\n\n<ul>\n\t<li><strong>II. Australia &ndash; Sydney: </strong>\n\n\t<ul>\n\t\t<li>While <strong>Sydney is the most populous city in Australia and is often mistakenly thought of as the capital, the actual capital of Australia is Canberra.</strong></li>\n\t\t<li><strong>Canberra </strong>was specifically chosen as the <strong>capital in the early 20th century as a compromise between Sydney and Melbourne, which are the two largest cities in Australia.</strong></li>\n\t</ul>\n\t</li>\n</ul>\n\n<p style=\"color: (33, 37, 41);\"><em><span style=\"font-weight: bolder;\">Hence the statement II is incorrect.</span></em></p>\n\n<div><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></div>\n\n<table border=\"1\" style=\"font-family:var(--bs-body-font-family);font-size:var(--bs-body-font-size);font-weight:var(--bs-body-font-weight);text-align:var(--bs-body-text-align);width:350px;\">\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Continent</th>\n\t\t\t<th>Country</th>\n\t\t\t<th>Capital</th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>Asia</td>\n\t\t\t<td>China</td>\n\t\t\t<td>Beijing</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Asia</td>\n\t\t\t<td>India</td>\n\t\t\t<td>New Delhi</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Asia</td>\n\t\t\t<td>Japan</td>\n\t\t\t<td>Tokyo</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Europe</td>\n\t\t\t<td>Germany</td>\n\t\t\t<td>Berlin</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Europe</td>\n\t\t\t<td>France</td>\n\t\t\t<td>Paris</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Europe</td>\n\t\t\t<td>United Kingdom</td>\n\t\t\t<td>London</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Africa</td>\n\t\t\t<td>Nigeria</td>\n\t\t\t<td>Abuja</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Africa</td>\n\t\t\t<td>Egypt</td>\n\t\t\t<td>Cairo</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Africa</td>\n\t\t\t<td>South Africa</td>\n\t\t\t<td>Pretoria (executive), Bloemfontein (judicial), Cape Town (legislative)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>North America</td>\n\t\t\t<td>United States</td>\n\t\t\t<td>Washington, D.C.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>North America</td>\n\t\t\t<td>Canada</td>\n\t\t\t<td>Ottawa</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>North America</td>\n\t\t\t<td>Mexico</td>\n\t\t\t<td>Mexico City</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>South America</td>\n\t\t\t<td>Brazil</td>\n\t\t\t<td>Bras&iacute;lia</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>South America</td>\n\t\t\t<td>Argentina</td>\n\t\t\t<td>Buenos Aires</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Oceania</td>\n\t\t\t<td>Australia</td>\n\t\t\t<td>Canberra</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "64820e46dc4340284eeeab4c",
+  "q": "With reference to the currencies of the world which of the following pairs is correctly matched?",
+  "o": [
+   "China - Ruble",
+   "Bhutan - Peso",
+   "United Arab Emirates - Dirham",
+   "Russia - Yen"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is option 3, i.e. <u><strong>United Arab Emirates - Dirham</strong></u><u><strong>.</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:300px;\">\n\t<thead>\n\t\t<tr>\n\t\t\t<th scope=\"row\"><strong>Countries</strong></th>\n\t\t\t<th scope=\"col\"><strong>Capital</strong></th>\n\t\t\t<th scope=\"col\"><strong>Currencies</strong></th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n\t\t<tr>\n\t\t\t<th scope=\"row\">China</th>\n\t\t\t<td>Beijing</td>\n\t\t\t<td>Renminbi (Yuan)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th scope=\"row\">Bhutan</th>\n\t\t\t<td>Thimphu</td>\n\t\t\t<td>Bhutanese Ngultrum</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th scope=\"row\">Myanmar</th>\n\t\t\t<td>Naypyitaw</td>\n\t\t\t<td>Burmese Kyat</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th scope=\"row\">Russia</th>\n\t\t\t<td>Moscow</td>\n\t\t\t<td>Russian Ruble</td>\n\t\t\t<td> </td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th scope=\"row\"><strong>UAE</strong></th>\n\t\t\t<td><strong>Abu Dhabi</strong></td>\n\t\t\t<td><strong>Dirham</strong></td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/mistake-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Mistake Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The <strong>Chinese Yuan is the official currency </strong>of People's Republic of China.</li>\n\t<li><strong>'Renminbi' is the official term used to refer the China's currency </strong>and it literally translates to 'the People's Currency'.</li>\n\t<li>The Yuan currency code is CNY and is represented using the symbol &yen;.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "6439282f0e1ab3f5572b4720",
+  "q": "Azerbaijan's capital is which of the following? ",
+  "o": [
+   "Baku",
+   "Stockholm",
+   "Tirana",
+   "Accra"
+  ],
+  "a": 0,
+  "s": "<ul>\n\t<li>The capital of Azerbaijan is<u><strong> Baku.</strong></u></li>\n\t<li><strong>Manat </strong>is the currency of Azerbaijan.</li>\n\t<li><strong>Ilham Aliyev</strong> is the current president of Azerbaijan.</li>\n</ul>\n\n<p><strong>Some other Important Countries:</strong></p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width: 300px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><strong>Country</strong></td>\n\t\t\t<td><strong>Capital</strong></td>\n\t\t\t<td><strong>Currency</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Sweden</td>\n\t\t\t<td>Stockholm</td>\n\t\t\t<td>Swedish krona</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Albania</td>\n\t\t\t<td>Tirane</td>\n\t\t\t<td>Lek</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Australia</td>\n\t\t\t<td>Canberra</td>\n\t\t\t<td>Australian dollar</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>The Bahamas</td>\n\t\t\t<td>Nassau</td>\n\t\t\t<td>Bahamian dollar</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "63f8e494a67a11f196a99d7e",
+  "q": "What is the capital of Poland?",
+  "o": [
+   "Warsaw",
+   "Maputo",
+   "Wellington",
+   "Kinshasa"
+  ],
+  "a": 0,
+  "s": "<p style=\"\">The correct answer is <u><strong>Warsaw</strong></u>.<span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Zloty</span> is the <span style=\"font-weight: 700;\">currency </span>of <span style=\"font-weight: 700;\">Poland</span>.</li>\n\t<li><span style=\"font-weight: 700;\">Poland </span>is a <span style=\"font-weight: 700;\">country </span>in <span style=\"font-weight: 700;\">Central Europe.</span></li>\n\t<li>The<span style=\"font-weight: 700;\"> capital </span>and <span style=\"font-weight: 700;\">largest city</span> of <span style=\"font-weight: 700;\">Poland </span>is <span style=\"font-weight: 700;\">Warsaw</span>.</li>\n\t<li>The <span style=\"font-weight: 700;\">official language</span> of Poland is <span style=\"font-weight: 700;\">Polish</span>.</li>\n\t<li>Poland shares a <span style=\"font-weight: 700;\">coastline </span>on the <span style=\"font-weight: 700;\">Baltic Sea</span> in the <span style=\"font-weight: 700;\">North</span>.</li>\n\t<li>Poland is a <span style=\"font-weight: 700;\">semi-presidential parliamentary republic</span>.</li>\n\t<li><span style=\"font-weight: 700;\">President </span>of Poland:<span style=\"font-weight: 700;\"> Andrzej Sebastian Duda</span>.</li>\n</ul>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\" width: 350px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>Mozambique</td>\n\t\t\t<td>\n\t\t\t<ul>\n\t\t\t\t<li>Capital: Maputo</li>\n\t\t\t\t<li>Currency: Metical</li>\n\t\t\t\t<li>President: Filipe Jacinto Nyusi</li>\n\t\t\t</ul>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>New Zealand</td>\n\t\t\t<td>\n\t\t\t<ul>\n\t\t\t\t<li>Capital: Wellington</li>\n\t\t\t\t<li>Currency: New Zealand dollar </li>\n\t\t\t\t<li>Prime Minister: Jacinda Ardern</li>\n\t\t\t</ul>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Zaire</td>\n\t\t\t<td>\n\t\t\t<ul>\n\t\t\t\t<li>Capital: Kinshasa</li>\n\t\t\t\t<li>Currency: Zaire</li>\n\t\t\t\t<li>President: Felix Tshisekedi</li>\n\t\t\t</ul>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "6393600c9a4a73ba2a3619f9",
+  "q": "The colour of the Rs 500 Mahatma Gandhi (New) series note is ________.",
+  "o": [
+   "Greenish yellow",
+   "Stone gray",
+   "Bright yellow",
+   "Lavender"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>stone gray</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li> \n\t<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\" width: 350px;\">\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td style=\"text-align: center;\"><span style=\"font-weight: 700;\">Denomination</span></td>\n\t\t\t\t<td style=\"text-align: center;\"><span style=\"font-weight: 700;\">Image on note</span></td>\n\t\t\t\t<td style=\"text-align: center;\"><span style=\"font-weight: 700;\">Color</span></td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td style=\"text-align: center;\">INR 5</td>\n\t\t\t\t<td style=\"text-align: center;\">Tractor</td>\n\t\t\t\t<td style=\"text-align: center;\">Green-Orange</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td style=\"text-align: center;\">INR 10</td>\n\t\t\t\t<td style=\"text-align: center;\">Sun Temple, Konark</td>\n\t\t\t\t<td style=\"text-align: center;\">Chocolate Brown</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td style=\"text-align: center;\">INR 20</td>\n\t\t\t\t<td style=\"text-align: center;\">Ellora Caves</td>\n\t\t\t\t<td style=\"text-align: center;\">Greenish Yellow</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td style=\"text-align: center;\">INR 50</td>\n\t\t\t\t<td style=\"text-align: center;\">Hampi</td>\n\t\t\t\t<td style=\"text-align: center;\">Fluorescent blue</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td style=\"text-align: center;\">INR 100</td>\n\t\t\t\t<td style=\"text-align: center;\">Rani ki Vav</td>\n\t\t\t\t<td style=\"text-align: center;\">Lavendar</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td style=\"text-align: center;\">INR 200</td>\n\t\t\t\t<td style=\"text-align: center;\">Sanchi Stupa</td>\n\t\t\t\t<td style=\"text-align: center;\">Bright Yellow</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td style=\"text-align: center;\"><strong>INR 500</strong></td>\n\t\t\t\t<td style=\"text-align: center;\"><strong>Red Fort</strong></td>\n\t\t\t\t<td style=\"text-align: center;\"><strong>Stone Grey</strong></td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td style=\"text-align: center;\">INR 2000</td>\n\t\t\t\t<td style=\"text-align: center;\">Mangalyaan</td>\n\t\t\t\t<td style=\"text-align: center;\">Magenta</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "6384706b746f4b87cc9a6085",
+  "q": "Which of the following country's official currency name is hryvnia?",
+  "o": [
+   "Ukraine",
+   "Azerbaijan",
+   "Barbados",
+   "Cyprus"
+  ],
+  "a": 0,
+  "s": "<p style=\"\">The correct answer is <u><strong>Ukraine​.</strong></u><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Kyiv </span>is the capital of Ukraine.</li>\n\t<li>​<span style=\"font-weight: 700;\">Currency</span>: hryvnia</li>\n\t<li><span style=\"font-weight: 700;\">President</span>: Volodymyr Zelenskyy.</li>\n\t<li><span style=\"font-weight: 700;\">Prime minister:</span> Denys Shmyhal</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span> </strong></span></p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:350px;\">\n\t<thead>\n\t\t<tr>\n\t\t\t<th scope=\"row\" style=\"text-align: center;\">Country</th>\n\t\t\t<th scope=\"col\" style=\"text-align: center;\">Capital</th>\n\t\t\t<th scope=\"col\" style=\"text-align: center;\">Currency</th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n\t\t<tr>\n\t\t\t<th scope=\"row\" style=\"text-align: center;\">Azerbaijan</th>\n\t\t\t<td style=\"text-align: center;\">Baku</td>\n\t\t\t<td style=\"text-align: center;\">Manat</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th scope=\"row\" style=\"text-align: center;\">Barbados</th>\n\t\t\t<td style=\"text-align: center;\">Bridgetown</td>\n\t\t\t<td style=\"text-align: center;\">Barbados dollar</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th scope=\"row\" style=\"text-align: center;\">Cyprus</th>\n\t\t\t<td style=\"text-align: center;\">Nicosia</td>\n\t\t\t<td style=\"text-align: center;\">Euro</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "637946a80972eec3fdea5a2f",
+  "q": "The latest issued banknotes in the denomination of Rs. 50 by RBI have what motif on their reverse side?",
+  "o": [
+   "Red Fort",
+   "Sanchi Stupa",
+   "Mangalyaan",
+   "Stone chariot of Hampi"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong><span style=\"\">Stone chariot of Hampi</span></strong></u></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><strong><span style=\"\">The Reserve Bank of India (RBI) was established in 1935 under the Reserve Bank of India Act, of 1934.</span></strong>\n\n\t<ul>\n\t\t<li><span style=\"\">Its Headquarters moved to Mumbai in 1937.</span></li>\n\t</ul>\n\t</li>\n\t<li>​<strong>The new 50/- currency has the motif of \"Hampi with chariot\" which depicts the nation's cultural heritage. Hence option 4 is correct.</strong></li>\n\t<li>The new 50/- notes were introduced in 2017 after the demonetisation of old 500/- and 1000/- notes in 2016. </li>\n\t<li><strong>Hampi is an ancient town in Karnataka which was ruled by the Vijayanagara Empire and is on the banks of the Tungabadra river that is a tributary of the Krishna river.</strong></li>\n</ul>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span style=\"\">RBI prints currency from four government-owned presses, Nashik (west), Dewas (Central), Mysore (South) and Salboni (East).</span>\n\n\t<ul>\n\t\t<li><span style=\"\">​It mints coins in Mumbai, Hyderabad, Calcutta and Noida.</span></li>\n\t</ul>\n\t</li>\n\t<li><strong>The new 100/- currency, which was introduced in 2018, has the motif of Rani ka Vav.</strong>\n\t<ul>\n\t\t<li>It is a stepwell built by Rani Udayamati on the bank of the Saraswati river in Gujarat.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Red fort, located in New Delhi, is the motif of the new 500/- notes.</strong></li>\n\t<li><strong><span style=\"\">Sanchi Stupa, located in Madhya Pradesh,</span><span style=\"\"> is the motif of the new 200/- notes.</span></strong></li>\n\t<li><strong><span style=\"\">Mangalyaan or Mars Orbiter Mission is a space probe launched in 2013 and</span><span style=\"\"> is the motif of the new 2000/- notes.</span></strong></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "636c22b4105e842c0b808640",
+  "q": "The \"Taka\" is an official national currency and used in which of the following countries?",
+  "o": [
+   "Indonesia",
+   "Sri Lanka",
+   "Malaysia",
+   "Bangladesh"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is<u><strong> <span style=\"\">Bangladesh.</span></strong></u><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>​The Taka was adopted as <strong>Bangladesh's national currency</strong> in <strong>1972.</strong></li>\n\t<li>The following<strong> coin denominations </strong>were introduced in <strong>1973: 50, 25, 10, and 5 poisha.</strong></li>\n\t<li>From <strong>1972 through 1989</strong>, <strong>Treasury Taka notes</strong> were printed.</li>\n\t<li>The first <strong>1,000 Taka note</strong> was released by the <strong>Bangladeshi government in 2008.</strong></li>\n\t<li>Prime minister: <strong>Sheikh Hasina (As of Nov 2022)</strong></li>\n\t<li>President: <strong>Mohammed Shahabuddin</strong></li>\n\t<li>Capital: <strong>Dhaka<strong>​</strong></strong></li>\n</ul>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></strong></p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:330px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><strong>Country</strong></td>\n\t\t\t<td><strong>Currency</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">Indonesia</span></td>\n\t\t\t<td>Rupiah</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">Sri Lanka</span></td>\n\t\t\t<td>Sri Lanka Rupee</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">Malaysia</span></td>\n\t\t\t<td>Malaysian ringgit<span style=\"font-weight: bold;  \"> </span></td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "62a456d7bf82f5de01a58401",
+  "q": "Number of states and Union Territories in India:",
+  "o": [
+   "27 States and 9 Union Territories",
+   "<span style=\"\">29 States and 7 Union Territories</span>",
+   "<span style=\"\">28 States and 8 Union Territories</span>",
+   "<span style=\"\">28 States and 9 Union Territories</span>"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>28 States and 8 Union Territories</strong></u>.</p>\n\n<ul>\n\t<li><span style=\"\"><u><strong>There are 28 states and 8 union territories in the country</strong></u>. </span>\n\n\t<ul>\n\t\t<li><span style=\"\">Union Territories are administered by the President through an administrator appointed by President. </span></li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span style=\"\"><strong>According to the Jammu and Kashmir Reorganization Act, 2019,</strong> the appointed day for the two Union Territories of Jammu and Kashmir and Ladakh was <strong>31st October</strong>.</span>\n\n\t<ul>\n\t\t<li><span style=\"\">This is the first time that a state has been bifurcated into two union territories. </span></li>\n\t\t<li><span style=\"\">The total number of states in the country will now be 28, with effect from <strong>26 January 2020 there are 8 union</strong> territories in India.</span></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "62328f720ac70a0bdb200530",
+  "q": "What is the capital of Manipur?",
+  "o": [
+   "Imphal",
+   "Itanagar",
+   "Kohima",
+   "Dispur"
+  ],
+  "a": 0,
+  "s": "<p style=\"\">The correct answer is <span style=\"font-weight: 700;\"><u>Imphal</u></span>.</p>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Manipur </span>\n\n\t<ul>\n\t\t<li><span style=\"font-weight: 700;\">Statehood Day:</span> 21 January 1972</li>\n\t\t<li><span style=\"font-weight: 700;\">Capital: Imphal</span></li>\n\t\t<li><strong>Chief Minister:</strong> N.Biren Singh</li>\n\t\t<li><strong>Governor:</strong> lakshman acharya</li>\n\t\t<li><strong>Festivals:</strong> Yaoshang Festival, Gang Ngai Festival, Lui Ngai Ni Festival, Cheiraoba Festival</li>\n\t\t<li>The official language of Manipur is <span style=\"font-weight: 700;\">Manipuri.</span></li>\n\t\t<li><strong>State animal: </strong>Sangai.</li>\n\t\t<li><strong>State bird: </strong>Mrs Hume's pheasant.</li>\n\t\t<li><strong>State tree: </strong>Toon.</li>\n\t\t<li><strong>State flower:</strong> Shirui lily.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span> </span></p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width: 400px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><strong>State</strong></td>\n\t\t\t<td style=\"text-align: center;\"><strong>Capital</strong></td>\n\t\t\t<td style=\"text-align: center;\"><strong>Chief Minister</strong></td>\n\t\t\t<td style=\"text-align: center;\"><strong>Governor</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">Mizoram</td>\n\t\t\t<td style=\"text-align: center;\">Aizwal</td>\n\t\t\t<td style=\"text-align: center;\">Pu Lalduhoma</td>\n\t\t\t<td style=\"text-align: center;\">Kambhampati Haribabu</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">Meghalaya</td>\n\t\t\t<td style=\"text-align: center;\">Shillong</td>\n\t\t\t<td style=\"text-align: center;\">Conrad Kongkal Sangma</td>\n\t\t\t<td style=\"text-align: center;\">C.H.Vijayasankar</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">Nagaland</td>\n\t\t\t<td style=\"text-align: center;\">Kohima</td>\n\t\t\t<td style=\"text-align: center;\">NeNeiphiu Rioiphiu Rio</td>\n\t\t\t<td style=\"text-align: center;\">La.Ganesan</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "619c9c73ecc1b27849975d4b",
+  "q": "The capital of Uttarakhand is ____________.",
+  "o": [
+   "Masoorie",
+   "Nainital",
+   "Dehradun",
+   "None of these"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <strong><u>Dehradun</u>.</strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Uttarakhand</strong>\n\n\t<ul>\n\t\t<li><strong>Capital </strong>&ndash; Dehradun (winter) &amp; <strong>Gairsain (summer)</strong></li>\n\t\t<li><strong>Official Language</strong> &ndash; Hindi and Sanskrit</li>\n\t\t<li><strong>Governor </strong>&ndash; Lt Gen Gurmeet Singh (March 2022)</li>\n\t\t<li><strong>Chief Minister</strong> &ndash; Pushkar Singh Dhami <span style=\"\">(March 2022)</span></li>\n\t\t<li>Famous Temple &amp; Spiritual Site &ndash; <strong>Badrinath, Kedarnath, Gangotri, Yamunotri, Rishikesh, and Haridwar</strong></li>\n\t\t<li>Famous Tourist Place &ndash; <strong>Mussoorie, Nainital, Almora,</strong> etc.</li>\n\t\t<li>The High Court of Uttarakhand is located in <strong>Nainital.</strong></li>\n\t\t<li>Jim Corbett National Park (Old name- Hailey National Park &amp; New name &ndash; <strong>Ramganga National Park</strong>) is located here.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "6177d23a69d751802902e88f",
+  "q": "Capital of Lakshadweep is -",
+  "o": [
+   "Daman",
+   "Blair",
+   "Kavaratti",
+   "Aminidivi"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>Kavaratti</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><span style=\"font-weight: 700;\">Kavaratti</span> is the<strong> capital city of Lakshadweep</strong>, Union Territory in India.</li>\n\t<li>It is a census town and the name of the atoll that the town sits upon.</li>\n\t<li>It is <span style=\"font-weight: 700;\">situated 404 km (251 mi)</span> <span style=\"font-weight: 700;\">west of Kochi city</span>.</li>\n\t<li>The city is one of the hundred Indian cities vying for the funds<span style=\"font-weight: 700;\"> under PM Narendra Modi's flagship Smart Cities Project in national-level competition.</span></li>\n\t<li>Based on India's 2011 census, the 2011 population for Kavaratti was 11,210.</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/11/6177d23a69d751802902e88f_16357941779101.png\" style=\"height: 264px; width: 350px;\" /></p>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "615ec4df896fa68c4b38ae9c",
+  "q": "What is behind the 2000 rupee note of Mahatma Gandhi (New) Series?",
+  "o": [
+   "Mangalyaan",
+   "Red Fort",
+   "Hampi with Chariot",
+   "Sanchi Stupa"
+  ],
+  "a": 0,
+  "s": "<p><span style=\"display: flex;gap: 6px;align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span> </span></p>\n\n<ul>\n\t<li>The <span style=\"font-weight: 700;\">motif of the Mangalyaan on the reverse of Rs 2000</span> note depicts the country's first venture into the interplanetary space.</li>\n\t<li>It was propelled from Satish Dhawan Space Centre on <strong>5th November 2013</strong> by the Indian Space Research Organisation (ISRO), making the boldest statement till date about India's foray into the next generation of space technology.</li>\n\t<li>The mission took off from <strong>Sriharikota in Andhra Pradesh.</strong></li>\n</ul>\n\n<p><strong><u>​Thus, Mangalyaan is behind the 2000 rupee note of the Mahatma Gandhi (New) Series.</u></strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:350px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p><strong>Denomination           </strong></p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p><strong>Reverse</strong></p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p><strong>Colour</strong></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>INR 5</td>\n\t\t\t<td>Tractor</td>\n\t\t\t<td>Green-orange</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>INR 10</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Sun Temple, Konark</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Chocolate brown</p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>INR 20</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Ellora Caves</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Greenish Yellow</p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>INR 50</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Hampi</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Fluorescent blue</p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>INR 100</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Rani ki Vav</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Lavender</p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>INR 200</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Sanchi Stupa</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Bright yellow</p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>INR 500</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Red Fort</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Stone Grey</p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>\n\t\t\t<p>INR 2000</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Mangalyaan</p>\n\t\t\t</td>\n\t\t\t<td>\n\t\t\t<p>Magenta</p>\n\t\t\t</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "61517f35a70ecf5ffcb5886e",
+  "q": "What is the Capital of Andaman and Nicobar Islands?",
+  "o": [
+   "Car Nicobar",
+   "Little Andaman",
+   " shreevijyapuram",
+   "Great Nicobar"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is<u><strong> </strong></u><span style=\"margin: 0px; padding: 0px;\"><u><strong>Shreevijyapuram</strong></u></span><strong>.</strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Shreevijyapuram</strong>\n\n\t<ul>\n\t\t<li><span style=\"font-weight: 700;\">It is the capital of the Andaman Nicobar Islands.</span></li>\n\t\t<li>The Andaman and the Nicobar Islands with capital Port Blair lie to the southeast of the Indian mainland in the Bay of Bengal.</li>\n\t\t<li>India's final point namely Indira point is located on this Island.</li>\n\t\t<li><strong>Famous for the popular cellular jail.</strong></li>\n\t\t<li>Port Blair has a tropical monsoon climate</li>\n\t\t<li>The most common religion is Hinduism followed by Christianity and Islam</li>\n\t\t<li><strong>Bengali is the most common language.</strong></li>\n\t\t<li>Hindi, Tamil, and Telugu are other languages spoken by the people</li>\n\t\t<li>Tourism is the main leading economy.</li>\n\t\t<li>The southernmost part of India is the Indira Point is located on the island of Andaman and Nicobar.</li>\n\t\t<li>It is a village on the Nicobar island and the exact location of the point is in the great Nicobar Tehsil.</li>\n\t\t<li>The place was named Indira point after the Indian prime minister Indira Gandhi. The point was earlier known as Pygmalion Point and Parsons Point.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/09/61517f35a70ecf5ffcb5886e_16327574784661.png\" style=\"width: 250px; height: 604px;\" /></p>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15:Capital and Currencies",
+  "year": "2026",
+  "qid": "60fe9c8fb0aa57f0666baa14",
+  "q": "Which of the following is not correctly matched",
+  "o": [
+   "Himachal Pradesh - Shillong",
+   "Andhra Pradesh - Amravati",
+   "Uttar Pradesh - Lucknow",
+   "Arunachal Pradesh - Itanagar"
+  ],
+  "a": 0,
+  "s": "<p>The incorrect answer is <u><strong>Himachal Pradesh - Shillong</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Capital of Himachal Pradesh <strong>Shimla</strong> (Summer) <strong>Dharamshala</strong> (Winter).</li>\n\t<li>Capital of Andhra Pradesh <strong>Amravati</strong>.</li>\n\t<li>Capital of Uttar Pradesh <strong>Lucknow</strong>.</li>\n\t<li>Capital of Arunachal Pradesh <strong>Itanagar</strong>.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "648861733ee4b13fcbaf33e4",
+  "q": "Who was the founder of the Vijayanagara Empire?",
+  "o": [
+   "Deva Raya I",
+   "Krishnadeva Raya",
+   "Harihara-Bukka",
+   "Vira Narasimha Raya"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>Harihara-Bukka.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul style=\"\">\n\t<li><strong>The Vijayanagara Empire was founded in 1336 AD by Harihara and Bukka</strong>.</li>\n\t<li>He started the rule of the Sangam dynasty in Vijayanagara with the inspiration of his Guru Vidyaranya and made Hampi his capital.</li>\n\t<li>Harihar was the first ruler of this dynasty.</li>\n\t<li>The Vijayanagara Empire existed until 1649 AD.</li>\n\t<li>During this time four dynasties ruled, which are as follows\n\t<ul>\n\t\t<li>Sangam (1336-1485 AD)</li>\n\t\t<li>Suluva (1485-1505 AD)</li>\n\t\t<li>Tuluva (1505&ndash;1570 AD)</li>\n\t\t<li>Aravidu (1570&ndash;1649 AD)</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "648323b4e7f23b0f4bfe1f9d",
+  "q": "Afonso de Albuquerque, a viceroy of the Portuguese sent his ambassador to which of the following rulers court?",
+  "o": [
+   "Rama Raya",
+   "Sri Ranga III",
+   "Krishna Deva Raya",
+   "Prataparudra"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <strong>​<u>Krishna Deva Raya</u></strong>.</p>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></p>\n\n<ul>\n\t<li>The greatest of the <strong>Vijayanagara </strong>rulers <strong>Krishnadevaraya </strong>belonged to the <strong>Tuluva dynasty.</strong></li>\n\t<li>He possessed the great military ability.</li>\n\t<li>His imposing personality was accompanied by high intellectual quality.</li>\n\t<li>His Orissa campaign was successful.</li>\n\t<li>He defeated the Gajapathi ruler <strong>Prataparudra </strong>and conquered the whole of Telangana.</li>\n\t<li><strong>He maintained friendly relations with the Portuguese. </strong>\n\t<ul>\n\t\t<li><strong>Alfonso De Albuquerque has sent his Ambassador to krishnadevaraya's court.</strong></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "647308e058a4c1d7d9f06f23",
+  "q": "Who among the following rulers of the Vijayanagara Empire constructed a large dam across the Tungabhadra River and a canal-cum-aqueduct several kilometers long from the river to the capital city? ",
+  "o": [
+   "Devaraya I",
+   "Mallikarjuna",
+   "Vira Vijaya",
+   "Virupaksha"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Option 1.</strong></u></p>\n\n<p><span data-darkreader-inline-color=\"\" style=\"color: rgb(33, 37, 41); --darkreader-inline-color: #d1cdc7;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span><strong>Devaraya I (1406&ndash;1422):</strong></p>\n\n<ul>\n\t<li><strong>Water Management:</strong>\n\n\t<ul>\n\t\t<li>Devaraya I is renowned for his contributions to infrastructure, particularly in water management.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Dam Construction:</strong>\n\t<ul>\n\t\t<li>He constructed <strong>a large dam across the Tungabhadra River.</strong></li>\n\t\t<li>This dam was crucial for regulating water supply to the capital city.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Canal-cum-Aqueduct:</strong>\n\t<ul>\n\t\t<li>Devaraya I built a <strong>long canal-cum-aqueduct from the Tungabhadra River to the capital city of Vijayanagara.</strong></li>\n\t\t<li>This system ensured a steady water supply for both the city's population and the surrounding agricultural lands.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Infrastructure Improvements:</strong>\n\t<ul>\n\t\t<li><strong>​</strong>His reign is marked by significant enhancements in the capital's infrastructure, reflecting the technical and administrative capabilities of the Vijayanagara Empire.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><strong>Other Rulers:</strong></p>\n\n<ul>\n\t<li><strong>Mallikarjuna, Vira Vijaya, and Virupaksha:</strong> These rulers also made contributions to the empire's prosperity, but the large dam and canal-cum-aqueduct across the Tungabhadra River are specifically attributed to Devaraya I.</li>\n\t<li><em><strong>De<span id=\"cke_bm_61711S\" style=\"display: none;\"> </span>varaya I was responsible for constructing the dam and canal-cum-aqueduct from the Tungabhadra River to the capital city.</strong></em>\n\t<ul>\n\t\t<li><em><strong>Hence, Optio<span id=\"cke_bm_61711E\" style=\"display: none;\"> </span>n 1: Devaraya I is the correct answer.</strong></em></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "63d390018efc20a63adff102",
+  "q": "Which of the following sequence correctly describes the rule of the dynasties of the Vijayanagara Empire.",
+  "o": [
+   "Saluva Dynasty, Aravidu Dynasty, Tuluva Dynasty, Sangama Dynasty",
+   "<span style=\"\">Sangama Dynasty, </span>​Saluva Dynasty, Aravidu Dynasty, Tuluva Dynasty",
+   "<span style=\"\">Sangama Dynasty, ​Tuluva Dynasty, Saluva Dynasty, Aravidu Dynasty</span>",
+   "<span style=\"\">Sangama Dynasty, Saluva Dynasty, ​</span><span style=\"\">Tuluva Dynasty, </span><span style=\"\">Aravidu Dynasty</span>"
+  ],
+  "a": 3,
+  "s": "<p style=\"\">The correct answer is <u><strong>Option 4</strong><span style=\"font-weight: 700;\">.</span></u><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p style=\"\"><span style=\"font-weight: 700;\"> Vijayanagara Empire:- </span> </p>\n\n<ul>\n\t<li><span style=\"font-weight: 700;\">Founded in 1336 </span>in the wake of the rebellions against Tughluq rule in the Deccan, the Vijayanagar empire <span style=\"font-weight: 700;\">lasted for more than two centuries</span> as the <span style=\"font-weight: 700;\">dominant power in south India.</span></li>\n\t<li>The kingdom of Vijayanagar was <span style=\"font-weight: 700;\">founded by Harihara and Bukka</span>, two of five brothers who had <span style=\"font-weight: 700;\">served in the administrations of both Kakatiya and Kampili </span>before those kingdoms were conquered by the armies of the Delhi sultanate in the 1320s.</li>\n\t<li>Then they went to Kampili where they were<span style=\"font-weight: 700;\"> imprisoned and converted to Islam.</span></li>\n\t<li>Later, they returned to the Hindu fold at the initiative of the <span style=\"font-weight: 700;\">saint Vidyaranya.</span></li>\n\t<li>They also proclaimed their independence and <span style=\"font-weight: 700;\">founded a new city on the south bank of the Tungabhadra river</span>. It was<span style=\"font-weight: 700;\"> called Vijayanagar</span> meaning<span style=\"font-weight: 700;\"> city of victory. </span></li>\n\t<li>Krishna Deva Raya was the<span style=\"font-weight: 700;\"> greatest King of the Vijayanagar kingdom.</span></li>\n\t<li>This <span style=\"font-weight: 700;\">Battle of Talaikotta in 1565</span> was generally considered to mark the end of the Vijayanagar Empire.</li>\n\t<li>The last ruler of the Vijayanagar kingdom was <span style=\"font-weight: 700;\">Sri Ranga III.</span></li>\n</ul>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span> </span></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Dynasties of the Vijayanagara Empire -</span>\n\n\t<ul>\n\t\t<li><span style=\"font-weight: 700;\">Sangama Dynasty -</span> \n\n\t\t<ul>\n\t\t\t<li>It was the first dynasty to rule over the Vijaynagar empire.</li>\n\t\t\t<li>The founders of the empire, Harihar I and Bukka belonged to this dynasty.</li>\n\t\t\t<li>It ruled from<span style=\"font-weight: 700;\"> 1336 AD to 1485 AD.</span></li>\n\t\t</ul>\n\t\t</li>\n\t\t<li><span style=\"font-weight: 700;\">Saluva Dynasty -</span> \n\t\t<ul>\n\t\t\t<li>Saluva dynasty was founded by <span style=\"font-weight: 700;\">Saluva Narasimha</span></li>\n\t\t\t<li>It reigned only for a brief period (<span style=\"font-weight: 700;\">1486-1505</span>).</li>\n\t\t</ul>\n\t\t</li>\n\t\t<li><span style=\"font-weight: 700;\">Tuluva Dynasty - </span>\n\t\t<ul>\n\t\t\t<li>The Tuluva dynasty was founded by<span style=\"font-weight: 700;\"> Vira Narasimha.</span></li>\n\t\t\t<li>The greatest of the Vijayanagar rulers, <span style=\"font-weight: 700;\">Krishna Deva Raya belonged to the Tuluva dynasty.</span></li>\n\t\t\t<li>It ruled from<span style=\"font-weight: 700;\"> 1505 AD to 1570 AD</span>.</li>\n\t\t</ul>\n\t\t</li>\n\t\t<li><span style=\"font-weight: 700;\">Aravidu Dynasty - </span>\n\t\t<ul>\n\t\t\t<li>It was the <span style=\"font-weight: 700;\">last dynasty</span> of the Vijayanagara Empire.</li>\n\t\t\t<li>Its rule lasted <span style=\"font-weight: 700;\">about a century.</span></li>\n\t\t</ul>\n\t\t</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "63c7b6a6ba0c113cb4342c01",
+  "q": "<span style=\"\">Which of the following r</span><span style=\"\">ulers of the Vijayanagara</span><span style=\"\"> Empire </span><span style=\"\">competed with contemporary </span><span style=\"\">Gajapati rulers of</span><br style=\"\" />\n<span style=\"\">Orissa</span><span style=\"\"> for the control of the fertile river valleys and </span><span style=\"\">the resources?</span>",
+  "o": [
+   "Harihar and Bukka",
+   "Saluva Narsimha",
+   "Krishna Deva Raya",
+   "Tirumala Raya"
+  ],
+  "a": 2,
+  "s": "<div>The Correct answer is <u><strong>Krishna Deva Raya</strong></u><u><strong>.</strong></u></div>\n\n<div><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></div>\n\n<div><strong>Vijayanagara Empire-</strong></div>\n\n<ul>\n\t<li>Vijayanagara kingdom and the city were founded by <strong>Harihar and Bukka (sons of Sangama)</strong> who were <strong>feudatories of kakatiyas </strong>and later became a minister in the court of Kampili. </li>\n\t<li>Vijayanagara kingdom <strong>lay in the Deccan, to the south of the Bahamani Kingdom</strong>.</li>\n\t<li>Vijayanagara period can be divided into <strong>four distinct dynasties Sangama, Saluva, Tuluva and Aravidu</strong>.</li>\n</ul>\n\n<div> </div>\n\n<div><strong>Sangama Dynasty (1336-1485 AD)-</strong></div>\n\n<ul>\n\t<li><strong>Harihara-1 and Bukka-1 (1336-1356) laid the foundation of Vijayanagara</strong>.</li>\n\t<li>The Vijayanagara-Bahamani conflict began with the foundations of Kingdoms. Clash of interests in three areas Raichur Doab (between Krishna and Tungabhadra), Krishna-Godavari delta and Marathwada.</li>\n</ul>\n\n<ol>\n\t<li>\n\t<div><strong>Bukka-1 (1356-1379)- </strong></div>\n\t</li>\n</ol>\n\n<ul style=\"margin-left: 40px;\">\n\t<li>He strengthened the city<strong> of Vidyanagar and renamed it Vijayanagara</strong>.</li>\n\t<li>He restored harmony between the warring Vaishnavas and the Jains. The Rais of Malabar, Ceylon and other countries kept ambassadors at his court.</li>\n</ul>\n\n<div><strong>       </strong>2.<strong> Deva Raya-2 (1406-1422)</strong>-</div>\n\n<ul style=\"margin-left: 40px;\">\n\t<li>He was the grandson of Deva Raya-1. Ahmad Shah-1 of Bahamani invaded Vijayanagara and exacted a war indemnity.<strong> </strong></li>\n\t<li>He began the<strong> practice of employing Muslim cavalrymen and archers </strong>in the army on large scale (their induction had begun during Deva Raya-1).</li>\n\t<li>He was called Praudh Deva Raya. In his inscription has the title of <strong>Gajabetekara (the elephant hunter)</strong>.</li>\n\t<li>Sri Lanka paid regular tribute to him. He had devotee of Vira Shaivism, yet he respected other religions.</li>\n\t<li><strong>Abdur Razzak </strong>the envoy of Shah Rukh visited Vijayanagara during his reign.</li>\n</ul>\n\n<div> </div>\n\n<div><strong>The Saluva Dyanasty (1486-1505 AD)-</strong></div>\n\n<ol>\n\t<li>\n\t<div><strong>Saluva Narsimha (1486-1491)</strong>- He founded the Saluva dyanasty.</div>\n\t</li>\n\t<li>\n\t<div><strong>Tirumal (1491) and Immadi Narasimha (1491-1505)</strong>-</div>\n\t</li>\n</ol>\n\n<ul style=\"margin-left: 40px;\">\n\t<li>Both were minors during the regency of <strong>Narsa Nayaka</strong> <strong>Vasco Da Gama landed in Calicut during his reign in 1498</strong>.</li>\n</ul>\n\n<div> </div>\n\n<div><strong>The Tuluva Dynasty (1505-1570 AD)-</strong></div>\n\n<ol>\n\t<li><strong>Vira Narasimha (1505-1509 AD)- </strong></li>\n</ol>\n\n<ul style=\"margin-left: 40px;\">\n\t<li>He was the son of Narsa Nayaka, became the king after the assassination of Immadi Narsimha, the last Saluva ruler.</li>\n</ul>\n\n<div><strong>      </strong>2.<strong>  Krishna Deva Raya (1509-1529 AD)- </strong></div>\n\n<ul style=\"margin-left: 40px;\">\n\t<li>Saluva Timma, the chief minister of Vira Narsimha,<strong> placed Krishna Deva Raya, the brother of Vira Narasimha, on the throne</strong>.</li>\n\t<li>Krishna Deva Raya maintained friendly relations with Albuquerque, the Portuguese governor, whose ambassador Friar Luis resided in Vijayanagara.</li>\n\t<li>He won<strong> Orissa (gajapati Kingdom) </strong>for Vijayanagara and Vijayanagara emerged strongest during his reign. <em><strong>Hence option 3 is correct.</strong></em></li>\n\t<li>He built the<strong> </strong>Vijaya Mahal (House of Victory), the Hazara Rama Temple and Vithal Swami temple.</li>\n\t<li>He took the titles of Yavanaraja Sthapnacharya (restorer of the Yavana kingdom i.e. Bidar kingdom) and <strong>Abhinava Bhoja</strong>.</li>\n\t<li>He is also known as Andhra Bhoj and Andhra Pitamaha.</li>\n\t<li>He was a <strong>gifted scholar in both Telugu and Sanskrit</strong>, of which only two works are extant.</li>\n\t<li>The<strong> Telugu </strong>work on Polity<strong> \"Amuktamalyada\" </strong>and<strong> </strong><strong>Sanskrit</strong> drama<strong> \"Jambavati Kalyanam\"</strong>. </li>\n</ul>\n\n<div><strong>​</strong></div>\n\n<div><strong>The Aravidu Dynasty (1570-1650 AD)-</strong></div>\n\n<ul>\n\t<li><strong>Tirumala Raya, the brother of Rama Raja ruled in the name of Sadasiva Raya</strong>.</li>\n\t<li>On his failure to repopulate Vijayanagara, <strong>he shifted the capital to Penugonda</strong>.</li>\n\t<li>He divided his empire into three practically linguistic sections. The empire slowly shrunk and the Aravidu dynasty ended in 1646.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "63bab3e8abb877bb36c9dac8",
+  "q": "Krishnadeva Raja was the ruler of Vijayanagar empire between: ",
+  "o": [
+   "<span style=\"\">A. D. 1509 and 1529</span>",
+   "<span style=\"\">A. D. 1533 and 1545</span>",
+   "<span style=\"\">A. D. 1485 and 1502</span>",
+   "<span style=\"\">A. D. 1550 and 1565</span>"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><span style=\"font-weight: 700;\"> A. D. 1509-1529.</span></u></p>\n\n<p><span style=\"font-weight: 700;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span><span style=\"font-weight: 700;\"> Krishnadevaraya</span> was an emperor of the <span title=\"Vijayanagara Empire\">Vijayanagara Empire</span>, who reigned between 1509 to 1529.</p>\n\n<ul>\n\t<li>He was the<span style=\"font-weight: 700;\"> ruler of the <span title=\"Tuluva dynasty\">Tuluva dynasty</span></span>. He reigned the <span style=\"font-weight: 700;\">largest empire in India after the decline of the <span title=\"Delhi Sultanate\">Delhi Sultanate</span></span>. Presiding over the empire at its zenith, he is regarded as an <span style=\"font-weight: 700;\">icon by many Indians</span></li>\n\t<li><span style=\"font-weight: 700;\">Krishnadevaraya</span> was a talented <span style=\"font-weight: 700;\">general and diplomat as well as architect and city planne</span>r. He embraced <span title=\"Hinduism\">Hinduism</span> and constructed the magnificent city of <span style=\"font-weight: 700;\">Vijayanagaram as a holy site for the worship of the Hindu gods</span> as well as the administrative center of his vast empire.</li>\n\t<li>His kingdom had <span style=\"font-weight: 700;\">fabulous wealth, much of that going into an ambitious building program</span>. Most part of the  of the empire's wealth came from tributes paid by kingdoms he conquered, including<span style=\"font-weight: 700;\"> <span title=\"Andhra Pradesh\">Andhra Pradesh</span>, the Gijapati kings of Orissa, Raichur Doab, and the <span title=\"Deccan sultanates\">Deccan sultanates</span></span>.</li>\n\t<li>He used much <span style=\"font-weight: 700;\">wealth for the promotion of scholarship</span>.Due to which Krishnadevaraya  have left his greatest mark and attained his greatest fame. He ushered in the Golden Era of Telugu Literature, <span style=\"font-weight: 700;\">writing Amuktamalyada, a narrative poem describing the pangs of sorrow suffered by Godadev</span>i when absent from her husband <span title=\"Vishnu\">Vishnu</span></li>\n</ul>\n\n<p><span title=\"Vishnu\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span> </span></span></p>\n\n<ul>\n\t<li>The king, of medium height, had a <span style=\"font-weight: 700;\">cheerful disposition, respectful to foreign visitors, ruthless in maintaining the law and prone to fits of anger.</span> He maintained himself at a high level of <span style=\"font-weight: 700;\">physical fitness by daily physical exercise</span>.  The king was an able administrator and an excellent army general. He led from the front and even attended to the wounded.</li>\n\t<li>Krishnadevaraya had been born to <span style=\"font-weight: 700;\">parents Nagala Devi and Tuluva Narasa Nayaka</span><span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">,</span> an army commander under Saluva Narasimha Deva Raya, who later took control of the empire to prevent it from disintegration</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "63b2f4cdf0960843e1f3cfc2",
+  "q": "How many village functionaries were linked to the Ayagar grants under the Vijayanagar empire?",
+  "o": [
+   "12",
+   "10",
+   "11",
+   "13"
+  ],
+  "a": 0,
+  "s": "<p><strong>12 <span style=\"\">village functionaries were linked to the Ayagar grants under the Vijayanagar empire.</span></strong></p>\n\n<p><strong><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></strong></p>\n\n<ul>\n\t<li><strong>The Ayagar system </strong>was an important feature of the <strong>village organization in the Vijayanagar Empire.</strong></li>\n\t<li>In the Ayagar system, <strong>each village was organized as an independent unit for the operation of rural administration</strong> and <strong>12 officers was appointed for their operation</strong>, which were collectively called Ayangars.</li>\n\t<li>They were <strong>appointed by the state</strong>, but <strong>they were given tax-free land</strong> in lieu of salary and these <strong>officials were hereditary and they even had the right to sell their positions.</strong></li>\n\t<li>Without the knowledge of these village officers,<strong> transfer of property, donation of land, purchase and sale of land etc</strong>. could not be done. Karnik Iegar was an accountant.</li>\n\t<li>It was the responsibility of the Aygars to <strong>maintain law and order and peace in their jurisdiction.</strong> </li>\n\t<li>Among the other officers of the village, <strong>Talas</strong> (the village watchman) and <strong>Senateyava</strong> used to keep the account of the income and expenditure of the village. </li>\n\t<li>In fact, there was considerable autonomy in village administration during the Chola era (850-1270 AD). </li>\n\t<li>\n\t<div>In the Vijayanagara era, those village institutions were allowed to remain. </div>\n\t</li>\n\t<li>\n\t<div>But, bureaucracy and feudal system were imposed on them.</div>\n\t</li>\n</ul>\n\n<p><strong>Therefore the correct answer is 12.</strong></p>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "634c2558432105aae5c11723",
+  "q": "________ was the ruler of Vijaynagar Empire who had the title of Gajabetekara.",
+  "o": [
+   "Deva Raya I",
+   "Deva Raya II",
+   "Krishna Deva Raya",
+   "Vira Narsimha"
+  ],
+  "a": 1,
+  "s": "<p>The correct option is <u><strong>Deva Raya II</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Deva Raya II </strong>was the ruler of <strong>The Sangama Dynasty </strong>during 1423-46 AD.</li>\n\t<li>​In his inscriptions, he has the title of Gajabetekara, which means elephant hunter.</li>\n\t<li><strong>Abdur Razzak</strong>, the envoy of Shah Rukh visited Vijaynagar during his reign.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li> <strong>Deva Raya I:</strong>\n\n\t<ul>\n\t\t<li>​He was the ruler of <strong>The Sangama Dynasty.</strong></li>\n\t\t<li>His greatest achievement was his irrigation works where a dam was built across the<strong> Tungabhadra river</strong>.</li>\n\t\t<li><strong>Nicolo de Conti </strong>visited Vijaynagar during his reign.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Krishna Deva Raya:</strong>\n\t<ul>\n\t\t<li>He was the ruler of<strong> the Tuluva Dynasty</strong>.</li>\n\t\t<li>He built the <strong>Vijaya Mahal,  Vithal Swami Temple</strong>.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Vira Narasimha:</strong>\n\t<ul>\n\t\t<li>He was the founder of the <strong>Tuluva Dynasty</strong>.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "634beb4db23b7e935854cbad",
+  "q": "<p>Which of the following statement is/are correct?</p>\n\n<p> 1. The ruins of the Vijaynagar empire were brought to light by Colin Mackenzie.</p>\n\n<p> 2. A new style of architecture called ' Mandapa ' was produced during the Vijaynagar empire.</p>\n",
+  "o": [
+   "Only 1",
+   "Only 2",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "a": 0,
+  "s": "<p>The correct option is <u><strong>Only 1.</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li>An engineer and antiquarian named <strong>Colonel Colin Mackenzie</strong> 1800 brought the ruins of Hampi to light.\n\n\t<ul>\n\t\t<li>He was an employee of East India Company and prepared the<strong> first survey map of Vijaynagar.</strong></li>\n\t\t<li><strong>Hence, statement 1 is correct.</strong></li>\n\t</ul>\n\t</li>\n\t<li>The Vijaynagar ruler produced a new style of architecture called <strong>Provida</strong>. </li>\n\t<li><strong>The horse </strong>was the most common symbol on the pillar of this architecture.</li>\n\t<li>While <strong>Mandapa</strong> was an open pavilion with a raised platform, meant for seating deities.\n\t<ul>\n\t\t<li><strong>Hence, statement 2 is incorrect</strong>.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/22/10/mandapa.png\" style=\"width: 300px; height: 203px;\" /></p>\n\n<p> </p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>Vijaynagar Empire was founded by <strong>Harihar and Bakka in 1336 AD</strong>.</li>\n\t<li><strong>Hampi</strong> was the capital of the empire</li>\n\t<li>There were four dynasties which ruled the empire till <strong>1565 AD.</strong></li>\n</ul>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width: 350px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><strong>Sangama Dynasty</strong></td>\n\t\t\t<td style=\"text-align: center;\">1336-1485 AD</td>\n\t\t\t<td style=\"text-align: center;\">Harihara and Bukka (<strong>Founder</strong>)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><strong>Saluva Dynasty</strong></td>\n\t\t\t<td style=\"text-align: center;\">1485-1505 AD</td>\n\t\t\t<td style=\"text-align: center;\">Saluva Narsimha (<strong>Founder</strong>)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><strong>Tuluva Dynasty</strong></td>\n\t\t\t<td style=\"text-align: center;\">1505-1570 AD</td>\n\t\t\t<td style=\"text-align: center;\">Veer Narsimha (<strong>Founder</strong>)</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><strong>Aravidu Dynasty</strong></td>\n\t\t\t<td style=\"text-align: center;\">1570-1650 AD</td>\n\t\t\t<td style=\"text-align: center;\">Tirumala ( <strong>Founder</strong>)</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "6310dd5fa6b67cf6c05ec6a1",
+  "q": "Hampi is the ruins of which empire in South India?",
+  "o": [
+   "Pallava",
+   "Rashtrakuta",
+   "Kakatiya",
+   "Vijayanagar"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <span style=\"\"><u><strong>Vijayanagar</strong></u>.<span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span style=\"\"><u><strong>Hampi was the last capital of the Vijayanagara Empire</strong></u>, one of the most important in southern India. </span>\n\n\t<ul>\n\t\t<li><span style=\"\">Its wealthy kings built exquisite temples and palaces that won the admiration of travellers in the 14th and 16th centuries.</span></li>\n\t\t<li><span style=\"\"><strong>Harihara and Bukka</strong> founded the Vijayanagara Empire in 1336.</span></li>\n\t\t<li>It extended from the Krishna River in the north to the extreme south of the peninsula.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span style=\"\"><strong>Hampi was designated a UNESCO World Heritage Site in 1986</strong>.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "6258210dfad218274ce00ef3",
+  "q": "Which South Indian dance tradition was firstly developed during the time of Vijaynagar ?",
+  "o": [
+   "Mohiniattam",
+   "Yakshagaan",
+   "Krishnaattam",
+   "Bharatanatyam"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <strong><u><span style=\"\">Yakshagaan.</span></u></strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p><u><span style=\"font-weight: 700;\">Yakshagaana</span></u></p>\n\n<ul style=\"\">\n\t<li>In the 17th century, the dance form was conceived by <span style=\"font-weight: 700;\">Siddhendra Yogi.</span></li>\n\t<li>It was<span style=\"font-weight: 700;\"> patronized by Vijayanagar and Golconda rulers.</span></li>\n\t<li>The<span style=\"font-weight: 700;\"> stories of Bhagavat Purana</span> became a <span style=\"font-weight: 700;\">central theme</span> of the recitals.</li>\n\t<li>It is performed as a dance drama. It means it is<span style=\"font-weight: 700;\"> performed not only in groups but also as solo ones.</span></li>\n\t<li><span style=\"font-weight: 700;\">Costumes, ornaments, and jewellery</span> have an important place in this particular dance form.</li>\n\t<li><span style=\"font-weight: 700;\">It is accompanied by Carnatic music.</span></li>\n</ul>\n\n<p><span style=\"font-weight: 700;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span data-darkreader-inline-color=\"\" style=\"color: rgb(77, 81, 86); --darkreader-inline-color:#968b7a;\">Yakshagana is a traditional theatre, developed in Dakshina Kannada, Udupi, Uttara Kannada, Shimoga and western parts of Chikmagalur districts, in the state of Karnataka and in Kasaragod district in Kerala that combines dance, music, dialogue, costume, make-up, and stage techniques with a unique style and form.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "5eaa7f2ef60d5d099bebf9dc",
+  "q": "Which of following dynasties does not belong to the Vijayanagara Empire?",
+  "o": [
+   "Sangama dynasty",
+   "Saluvas dynasty",
+   "Tuluvas dynasty",
+   "Mamluk dynasty"
+  ],
+  "a": 3,
+  "s": "<p><strong><u>Mamluk Dynasty</u> </strong>is NOT correct.</p>\n\n<ul>\n\t<li><strong><u>Mamluk dynasty does not belong to the Vijayanagara empire</u></strong>.</li>\n\t<li>The Mamluk Dynasty ruled Northern India from 1206 to 1290.</li>\n\t<li>It was the <strong>first of five dynasties</strong> to rule as the <strong>Delhi Sultanate</strong> till 1526.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The <strong>first dynasty to rule Vijayanagara</strong> was the <strong>Sangama dynasty</strong> which exercised control till 1485 from its foundation.</li>\n\t<li>They were supplanted by the Saluvas, military commanders, who remained in power till 1503.</li>\n\t<li>Sulavas were replaced by the Tuluvas. Krishnadeva Raya belonged to the Tuluva dynasty.</li>\n\t<li>By 1542 control at the centre had shifted to another ruling lineage Aravidu, which remained in power till the end of the seventeenth century.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "5db98c5bf60d5d02d83d1b73",
+  "q": "Which of the following terms was used to describe a \"district\" in the Vijayanagara Empire?",
+  "o": [
+   "Mandalam",
+   "Nadu",
+   "Sthalas",
+   "Pargana"
+  ],
+  "a": 1,
+  "s": "<p>2) <strong>Nadu</strong></p>\n\n<ul>\n\t<li><strong>Nayankara System </strong>was the special feature of provincial administration.</li>\n</ul>\n\n<p> </p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:350px;\">\n\t<thead>\n\t\t<tr>\n\t\t\t<th scope=\"col\">Administrative Unit</th>\n\t\t\t<th scope=\"col\"> Head</th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>Mandalam ( Province)</td>\n\t\t\t<td> Mandaleshwar</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Nadu (District)</td>\n\t\t\t<td>Naduprabhu</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Gram (Village)</td>\n\t\t\t<td>Gauda</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<p> </p>\n\n<ul>\n\t<li><strong>Ayngar System</strong> was the special feature Administrative unit Head of village administration. A body of 12 functionaries, known as ayngars, conducted village affairs.</li>\n</ul>\n\n<p><strong>Vijayanagar Empire</strong></p>\n\n<ul>\n\t<li>Vijayanagar kingdom and the city was <strong>founded by Harihar and Bukka</strong> (sons of Sangama) who were of Kakatiyas dynasty. <u>Vijayanagar kingdom lay in the Deccan, to the south of the Bahmani kingdom</u></li>\n\t<li>Vijayanagara Period can be divided into four distinct dynasties and they are<strong> Sangama, Saluva, Tuluva and Aravidu.</strong></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 15] CT 15: (History) Vijayanagar & other Kingdoms",
+  "year": "2026",
+  "qid": "5d4ad20efdb8bb4cf6d68493",
+  "q": "<p>The class of Amar Nayakas in Vijayanagara is a reference to which of the following?</p>\n",
+  "o": [
+   "Village Chieftains",
+   "Senior Civil Servants",
+   "Tributary Chiefs",
+   "Military Commanders"
+  ],
+  "a": 3,
+  "s": "<p><strong>Amar Nayakas</strong> were <u><strong>military commanders</strong></u> in the Vijayanagara empire.</p>\n\n<ul>\n\t<li>They were <strong>given territories</strong> to govern by the <strong>Raya/King</strong>.</li>\n\t<li><strong>Taxes </strong>and <strong>dues</strong> were collected from the <strong>peasants</strong>,<strong> traders</strong>, and <strong>craftspersons</strong> of the area.</li>\n\t<li>A part of the revenue was used for personal use, and to maintain a <strong>fixed contingent of elephants and horses</strong>.</li>\n\t<li>The contingent of elephants and horses helped the Raya with effective offensive capabilities in a war-like situation.</li>\n\t<li>Some of the revenue collected was also used to <strong>maintain the irrigation infrastructure</strong> and <strong>maintenance of temples</strong>.</li>\n\t<li>They also offered gifts and precious tributes to the King personally.</li>\n\t<li>Lands were called <strong>amaram</strong>.</li>\n</ul>\n"
+ }
+]

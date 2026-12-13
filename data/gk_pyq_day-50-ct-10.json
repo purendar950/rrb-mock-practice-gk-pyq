@@ -1,0 +1,198 @@
+[
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "637357d0b962d7b72a2bd2cc",
+  "q": "A 12 V battery is connected across an unknown resistor. If a current of 2 mA is flowing through the circuit, the value of the resistance is _________ .",
+  "o": [
+   "600 ohm",
+   "6 ohm",
+   "6000 ohm",
+   "60 ohm"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <strong>option 3)6000 ohm</strong></p>\n\n<p><strong>Given:</strong></p>\n\n<p><span class=\"math-tex\">\\(V=12V,I=2mA=0.002A\\)</span></p>\n\n<p><strong>To find:</strong></p>\n\n<p>Resistance (R)</p>\n\n<p><strong>Formula used:</strong></p>\n\n<p>Ohm's law: <span class=\"math-tex\">\\(V=IR\\)</span></p>\n\n<p><strong>Calculations:</strong></p>\n\n<p>As,</p>\n\n<p><span class=\"math-tex\">\\(V=IR\\)</span></p>\n\n<p><strong><span class=\"math-tex\">\\(R={V\\over I}\\)</span></strong></p>\n\n<p><span class=\"math-tex\">\\(R={12\\over 0.002}=6000 ohm\\)</span></p>\n\n<p>Therefore, the value of Resistance is <strong>6000ohm.</strong></p>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "62619f8405bae79cd8d2d447",
+  "q": "Thin wires of which of the following metal is used for making the filament of electric bulbs?",
+  "o": [
+   "Tungsten",
+   "Silver",
+   "Nichrome",
+   "Copper"
+  ],
+  "a": 0,
+  "s": "<p><span style=\"font-weight: 700;\">Tungsten metal</span> is used for making the filament of electric bulbs.</p>\n\n<p>Tungsten is used to making an electrical bulb filament for the following reasons:</p>\n\n<ul>\n\t<li>It's a <span style=\"font-weight: 700;\">very high melting point element.</span></li>\n\t<li>It has <span style=\"font-weight: 700;\">very high resistance,</span> so it does not burn easily at room temperature.</li>\n\t<li>The lamp glows at<span style=\"font-weight: 700;\"> high temperatures.</span></li>\n\t<li>Tungsten filament does not melt even though a significant amount of heat is generated due to the passing of the current through the filament (through the heating effect of the current).</li>\n</ul>\n\n<p style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p>Tungsten has the highest melting point i.e.  3,410&deg;C.</p>\n\n<p><span style=\"font-weight: 700;\">Argon </span>is used in electric bulbs to prevent corrosion of its tungsten filament. Since it doesn't react with tungsten, it stops the filament from burning away in the presence of oxygen.</p>\n\n<p>Hence, which results in <span style=\"font-weight: 700;\">increased light bulb life.</span></p>\n\n<p>In the electric bulb, electric energy is converted into light energy.</p>\n\n<p><span style=\"font-weight: 700;\">Tungsten</span>:</p>\n\n<ul>\n\t<li>Symbol: <span style=\"font-weight: 700;\">W</span></li>\n\t<li>Atomic number: <span style=\"font-weight: 700;\">74</span></li>\n\t<li>Atomic mass: <span style=\"font-weight: 700;\">183.84 u<span style=\"font-weight: 700;\">​ </span></span></li>\n</ul>\n\n<p><span style=\"font-weight: 700;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<p><img alt=\"LED Lighting\" src=\"//storage.googleapis.com/tb-img/production/21/05/F1_Aman%20Kumar_Anil_07.05.21_D28.png\" style=\"width: 460px; height: 300px;\" /></p>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "5f0c07ca1d979b0d0967382e",
+  "q": "In Alternating Current (AC), the direction and magnitude of the current varies",
+  "o": [
+   "Randomly",
+   "Periodically",
+   "Exponentially",
+   "Do not vary"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is  <u><strong>Periodically</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p style=\"\"><span style=\"font-weight: 700;\"><u style=\"\">CONCEPT</u></span>:</p>\n\n<ul style=\"\">\n\t<li style=\"\">The <strong>electric current flows</strong> in two ways: <span style=\"font-weight: 700;\">Alternating current and Direct Current.</span>\n\n\t<ul>\n\t\t<li style=\"\">Direct current flows only in one direction.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/18/11/Basic%20Science%20and%20Engineering_34_19Q_Basic%20Electricity_Rishi_Part_1_Hindi%20-%20Final_images_Q4.PNG\" style=\"\" /></p>\n\n<ul style=\"list-style-type: disc;\">\n\t<li style=\"\"><span style=\"font-weight: 700;\">Alternating current</span>: The electric current whose direction changes periodically is called electric current.</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/18/11/Basic%20Science%20and%20Engineering_34_19Q_Basic%20Electricity_Rishi_Part_1_Hindi%20-%20Final_images_Q4a.PNG\" style=\"height: 230px; width: 260px;\" /></p>\n\n<ul style=\"margin-left: 40px;\">\n\t<li>Alternating current reverses its direction periodically.</li>\n\t<li>It also changes its magnitude periodically because of the induced electromagnetic force.</li>\n\t<li style=\"\">For Alternating current both magnitude and direction change. The frequency of the alternating current in the Indian power supply is 50 Hz. The time period is 1/50 = 20 msec.</li>\n</ul>\n\n<p><u><strong>EXPLANATION</strong></u>:</p>\n\n<ul>\n\t<li>In Alternating Current (AC), the <strong>direction and magnitude of the current vary periodically.</strong> So option 2 is correct.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "640ac31fb6a8df7376e2234a",
+  "q": "The neutral wire in a domestic electric circuit has the colour.",
+  "o": [
+   "Red",
+   "Green",
+   "Black",
+   "Yellow"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>Black</strong></u>.</p>\n\n<p><u><strong>Explanation:</strong></u></p>\n\n<ul>\n\t<li>The <strong>electric power line enters our house through three wires-namely the live wire, the neutral wire and the earth wire. </strong></li>\n\t<li>In domestic electric circuits, the <u><strong>black colour of insulation covering is typically used for the neutral wire. </strong></u></li>\n\t<li>The neutral wire is considered the <strong>negative conducting wire of the domestic electric circuit.</strong></li>\n\t<li>After the electricity has passed through the appliance, it completes the circuit by returning it to the source.</li>\n\t<li>The <strong>live wire is red</strong>, while the<strong> earth wire is green.</strong></li>\n</ul>\n\n<p><img alt=\"\" src=\"//cdn.testbook.com/images/production/quesImages/qImage640b4390efdadb3fcebaeb1a.png\" /></p>\n\n<p>Thus, <u><strong>the neutral wire in a domestic electric circuit has a black colour.</strong></u></p>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "5ff705d1b21f30cd7e7b5358",
+  "q": "To which of the following fields of science do \"Kirchhoff's Rules\" belong ?",
+  "o": [
+   "Atomic structure",
+   "Electrical circuits",
+   "Organic chemistry",
+   "Optics"
+  ],
+  "a": 1,
+  "s": "<div>The correct answer is <u><strong>Electrical circuits</strong></u>.</div>\n\n<div><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></div>\n\n<ul>\n\t<li>\n\t<div><strong>\"Kirchhoff's Rules\"</strong> belongs to<strong> electrical circuits</strong>.</div>\n\t</li>\n\t<li>\n\t<div>Kirchhoff's loop rule explains that<strong> the sum of all the electric potential differences nearby a loop is 0.</strong></div>\n\t</li>\n\t<li>\n\t<div>Sometimes, we also refer to it as Kirchhoff's voltage law or Kirchhoff's second law.</div>\n\t</li>\n\t<li>\n\t<div>In other words, it states that the energy in which the <strong>battery supplied get used up by all the other components in a loop.</strong></div>\n\t</li>\n\t<li>\n\t<div>It is so because<strong> energy cannot enter or leave a closed circuit. </strong></div>\n\t</li>\n\t<li>\n\t<div>The rule is an application of the <strong>preservation of energy </strong>in terms of the electric potential difference.</div>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "5e732a8ff60d5d38ff25dfa8",
+  "q": "What is the full form of UPS?",
+  "o": [
+   "United Power Supply",
+   "Uninterruptible Power Supply",
+   "Universal Pulse Supply",
+   "Unidirectional Power Supply"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><span style=\"font-weight: 700;\">Uninterrupted Power Supply.</span></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul dir=\"ltr\">\n\t<li style=\"line-height: 1.38; text-align: justify; margin-top: 0pt; margin-bottom: 0pt;\"><span id=\"docs-internal-guid-49b29bc5-7fff-099f-839d-9531e3ab2fdd\"><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline; white-space: pre-wrap;\">The term UPS stands for for \"<span style=\"font-weight: 700;\">Uninterruptible Power Supply</span>\". </span></span></li>\n\t<li style=\"line-height: 1.38; text-align: justify; margin-top: 0pt; margin-bottom: 0pt;\"><span id=\"docs-internal-guid-49b29bc5-7fff-099f-839d-9531e3ab2fdd\"><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline; white-space: pre-wrap;\">It is a type of power supply system that contains <span style=\"font-weight: 700;\">a battery to provide power to computers in the event of a power surge or outage. </span></span></span></li>\n\t<li style=\"line-height: 1.38; text-align: justify; margin-top: 0pt; margin-bottom: 0pt;\"><span id=\"docs-internal-guid-49b29bc5-7fff-099f-839d-9531e3ab2fdd\"><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline; white-space: pre-wrap;\">It enables us to <span style=\"font-weight: 700;\">save data in memory and shut down the computer gracefully </span>by providing power that keeps a personal computer (PC) running for several minutes after a power outage.</span></span></li>\n\t<li style=\"line-height: 1.38; text-align: justify; margin-top: 0pt; margin-bottom: 0pt;\"><span id=\"docs-internal-guid-49b29bc5-7fff-099f-839d-9531e3ab2fdd\"><span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline; white-space: pre-wrap;\">Many uninterruptible power supplies now offer a software component that <span style=\"font-weight: 700;\">enables you to automate backup and shut down procedures in case there's a power failure while you're away from the computer.</span></span></span></li>\n\t<li style=\"line-height: 1.38; text-align: justify; margin-top: 0pt; margin-bottom: 0pt;\">It provides <span style=\"font-weight: 700;\">emergency powe</span>r to a load when the input power source or mains power fails.</li>\n\t<li style=\"line-height: 1.38; text-align: justify; margin-top: 0pt; margin-bottom: 0pt;\">A UPS contains a battery that \"<span style=\"font-weight: 700;\">kicks in\"</span> when the device senses a loss of power from the primary source.</li>\n\t<li style=\"line-height: 1.38; text-align: justify; margin-top: 0pt; margin-bottom: 0pt;\">It converts <span style=\"font-weight: 700;\">incoming AC to DC</span> through a rectifier and converts it back with an inverter.</li>\n\t<li style=\"line-height: 1.38; text-align: justify; margin-top: 0pt; margin-bottom: 0pt;\"><span style=\"font-weight: 700;\">It is connected to the Central Processing Unit of the computer to give battery backup.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "62d250a9a6e4b0d665dbec4e",
+  "q": "What is the characteristics of fuse wire?",
+  "o": [
+   "High resistance high melting point",
+   "Low resistance high melting point",
+   "High resistance low melting point",
+   "Low resistance low melting point"
+  ],
+  "a": 2,
+  "s": "The correct option is <u><strong><span style=\"\">High resistance low melting point.</span></strong></u> <br />\n<span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong> </span>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Fuse:</span> A <span style=\"font-weight: 700;\">fuse</span> is an <span style=\"font-weight: 700;\">electrical</span> safety device that operates to provide overcurrent protection of an <span style=\"font-weight: 700;\">electrical</span> circuit.</li>\n\t<li>Properties of fuse: \n\t<ul>\n\t\t<li><span style=\"font-weight: 700;\">Low melting point:</span> The melting point of fuse wire should be low so that it can melt immediately when excess current flow through it</li>\n\t\t<li>It is used in a series of equipment as a <span style=\"font-weight: 700;\">safety device</span></li>\n\t\t<li>The material used for making a fuse wire is an</li>\n\t\t<li><span style=\"font-weight: 700;\">Fuse:</span> A <span style=\"font-weight: 700;\">fuse</span> is an <span style=\"font-weight: 700;\">electrical</span> safety device that operates to provide overcurrent protection of an <span style=\"font-weight: 700;\">electrical</span> circuit.</li>\n\t\t<li><span style=\"font-weight: 700;\">an alloy of lead and tin.</span></li>\n\t</ul>\n\t</li>\n\t<li><span style=\"font-weight: 700;\">Working of fuse:</span></li>\n</ul>\n\n<p style=\"\"><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/20/06/F1_J.S_Madhu_22.06.20_D11.png\" style=\"width: 282px; height: 154px;\" /></p>\n\n<p style=\"\"><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/20/06/F1_J.S_Madhu_22.06.20_D12.png\" style=\"width: 282px; height: 188px;\" /></p>\n\n<p style=\"\"><u><span style=\"font-weight: 700;\">EXPLANATION:</span></u></p>\n\n<ul style=\"\">\n\t<li>It contains a fuse wire which has a <span style=\"font-weight: 700;\">low melting point</span>, it allows normal current to pass through it safely but if there is any short circuit fuse wire that can't withstand the heat produced by that current (infinite current) so it <span style=\"font-weight: 700;\">melts and breaks the circuit</span>.</li>\n\t<li>And it must be a<span style=\"font-weight: 700;\"> conductor </span>since it is used in series with our connection which means that <span style=\"font-weight: 700;\">fuse wire must have high resistivity and a low melting point</span>.</li>\n</ul>\n\n<p style=\"\"> </p>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "639af61818f5f779dd99748e",
+  "q": "The safety device in electrical appliance is ",
+  "o": [
+   "<span style=\"\">Connecting wires</span>",
+   "<span style=\"\">Resistors </span>",
+   "<span style=\"\">Fuse </span>",
+   "<span style=\"\">Battery </span>"
+  ],
+  "a": 2,
+  "s": "<p style=\"\">The correct answer is <u><strong><span style=\"\">Fuse</span></strong></u>.</p>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Fuse is an electrical safety device </span> used to protect an electrical or electronic device from over currents.</li>\n\t<li>The electric fuse is connected to the <span style=\"font-weight: 700;\">live wire</span>.</li>\n\t<li>When the current above the rated value of the fuse flows through the fuse, the heat generated will cause the fuse wire to melt, thereby breaking the connection.\n\t<ul>\n\t\t<li><span style=\"font-weight: 700;\">An electric fuse</span> is a protective device that protects electrical equipment in the circuit by breaking the circuit when there is a short circuit.</li>\n\t\t<li>It contains a fuse wire which has a <span style=\"font-weight: 700;\">low melting point</span>, it allows normal current to pass through it safely but if there is any short circuit fuse wire can't withstand the heat produced by that current (infinite current) so it melts and breaks the circuit</li>\n\t\t<li>Hence fuse wire used to have a <span style=\"font-weight: 700;\">low melting point and high resistance</span> to avoid overload or short circuit.</li>\n\t\t<li>Whereas the fuse rating of electrical fuse is the maximum amount of current can pass through it without melting the fuse wire.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p style=\"\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span> </span></p>\n\n<ul style=\"\">\n\t<li>The material used for <span style=\"font-weight: 700;\">fuse</span> elements must be of:\n\n\t<ul>\n\t\t<li>Low melting point, low ohmic loss.</li>\n\t\t<li>High resistivity.</li>\n\t\t<li>Low cost and free from detraction.</li>\n\t\t<li>The material used for making fuse element has a low melting point such as tin, lead, or zinc.</li>\n\t\t<li>A low melting point is, however, available with a high specific resistance metal.</li>\n\t\t<li>The material mainly used for fuse elements are tin, lead, silver, copper, zinc, aluminium,  and an alloy of lead and tin.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "655f3212ca232cfeef20e528",
+  "q": "The filament of electrical bulbs is made of ",
+  "o": [
+   "Tungston",
+   "Steel",
+   "Silver",
+   "Nickel"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong><span style=\"color: rgb(33, 37, 41);\">Tungston.</span></strong></u></p>\n\n<p><span style=\"color: rgb(33, 37, 41);\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><strong>Filament of a bulb is made up of tungsten.</strong> Tungsten can <strong>become white hot and emit white light for a long time.</strong></li>\n\t<li>The filament of an electric bulb is made of tungsten <strong>because it has some amazing properties </strong>including-\n\t<ul>\n\t\t<li><strong>the highest melting point, </strong></li>\n\t\t<li><strong>lowest vapor pressure, and </strong></li>\n\t\t<li><strong>greatest tensile strength out of all the metals.</strong></li>\n\t</ul>\n\t</li>\n\t<li>Because of these, It <strong>can reach high temperature before melting.</strong></li>\n\t<li>When choosing a material for a particular application, many different properties of materials must all be considered together such as: <strong>melting point (MP), boiling point (BP), thermal conductivity, electrical resistivity, cost, etc.</strong></li>\n\t<li>Incandescent light bulbs <strong>use heat generated by the resistance of the filament</strong> to create light by something called black body radiation.</li>\n</ul>\n\n<p><strong>Applications of Tungsten-</strong></p>\n\n<ul>\n\t<li>Tungsten is an economically important metal, being <strong>widely used in light-bulb filaments, electron and television tubes, abrasives and special alloys such as steel tools.</strong></li>\n\t<li><strong>Tungsten carbide</strong> is of great importance to <strong>metal-works, in the mining and petroleum industries</strong>. Contamination from these sources is therefore possible in industrial and urban areas.</li>\n\t<li>Evidence for a significant biological role for <strong>Tungsten is sparse, in contrast to Molybdenum, which is an essential trace element</strong>, although minor concentrations in some plants suggest a specialized function perhaps substituting for Molybdenum when there is a deficiency.</li>\n\t<li>There is<strong> limited ecotoxicity data available</strong>, anything higher than trace amounts of Tungsten in solution is generally considered to be toxic.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "64896ba2a9bec99374725d68",
+  "q": "<span style=\"\">Which of the following photoelectric devices is most suitable for digital applications?</span>",
+  "o": [
+   "<span style=\"\">Photodiode</span>",
+   "<span style=\"\">Photovoltaic cell</span>",
+   "<span style=\"\">Photoemitter</span>",
+   "<span style=\"\">More than one of the above</span>"
+  ],
+  "a": 1,
+  "s": "<p><span style=\"\">The correct answer is <u><strong>Photovoltaic cell</strong></u></span>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/confusion-points-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Confusion Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Photoelectric device means which uses the photoelectric effect, in other words, which produces electricity/electric signal from light. </li>\n\t<li>A photovoltaic cell is one such device. Other devices in the option are exactly the opposite of this, in other words, they produce light on the flow of electricity.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p><span style=\"font-weight: 700;\">Photovoltaic cell:</span></p>\n\n<ul style=\"\">\n\t<li>A photovoltaic panel usually referred to as a module, is a structure made up of connected unique cells that <span style=\"font-weight: 700;\">produce an electric current </span>when <span style=\"font-weight: 700;\">exposed to sunlight</span>.</li>\n\t<li>An electric field is produced when the cells are exposed to the sun.</li>\n\t<li>Photovoltaic cells or commonly known as solar cells have vast use in digital technology.</li>\n\t<li>For example entire satellite communication depends on it since this is the main source of power for it.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<p><strong>Photodiodes:</strong></p>\n\n<ul>\n\t<li>Photodiodes are used to <strong>accurately measure light intensity</strong>.</li>\n\t<li>The photodiode works on the concept that an electric current begins to flow through it when the junction of this two-terminal semiconductor device is lit.</li>\n\t<li>Photodiodes are utilized in <strong>CD players, smoke detectors, medical equipment</strong>, and the<strong> receivers for infrared remote</strong> <strong>controls</strong> used to operate everything from <strong>air conditioners to televisions</strong>.</li>\n\t<li><span style=\"font-weight: 700;\">Photodiodes </span>all are used in photoelectric devices according to the requirements.</li>\n\t<li>Devices like <span style=\"font-weight: 700;\">cameras, medical equipment, automobiles</span>, and in many other applications.</li>\n</ul>\n\n<p><strong>Photoemitter:</strong></p>\n\n<ul>\n\t<li>A substance that <strong>emits photoemitted electrons when illuminated</strong>.</li>\n\t<li>Emitting photons, particularly from <strong>metallic surfaces</strong>.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "64f8a5837647e9f69ff60e5e",
+  "q": "What happens to the current in a short circuit?",
+  "o": [
+   "vary continuously",
+   "reduces substantially",
+   "does not change",
+   "increase heavily"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer <u><strong>increases heavily.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>When the <strong>torn plastic lining of neutral wires touches each other</strong>, then an <strong>electric short circuit happens</strong> due to this direct touching of the two wires.</li>\n\t<li><strong>The current flowing</strong> through the <strong>wires increases heavily </strong>because the <strong>resistance </strong>of the circuit formed is <strong>very small.</strong></li>\n\t<li><strong>A short circuit</strong> occurs when the <strong>current </strong>in the <strong>circuit rises rapidly </strong>and the electrical connection draws an <strong>excessive amount of current from the supply.</strong></li>\n\t<li><strong>By Ohm's Law, V=IR, Since V remains the same and R is reduced significantly, the current suddenly increases.</strong></li>\n\t<li>During this time,<strong> the current has a very large magnitude</strong>. It occurs when the<em><strong> neutral and live wires come into contact.</strong></em></li>\n\t<li><strong>The live wire carries current to the appliance at high voltage.</strong></li>\n\t<li><strong>The neutral wire</strong> completes the circuit and carries current away from the appliance.</li>\n\t<li><strong>Resistance </strong>is a measure of <em>how hard it is for the current to flow through the circuit.</em></li>\n\t<li>When <strong>live wire touches neutral wire due to defect, worn out, or damaged wiring, the resistance becomes zero, and a large current flows through it, there will be a short circuit.</strong></li>\n\t<li>If the insulation on the wires in the circuit is damaged or the appliance is defective, the live and neutral wires come into direct contact, causing current to rise in the circuit and a short circuit to arise.</li>\n\t<li>In that case, the protective device such as a circuit breaker or line fuse is supposed to operate or trip.</li>\n\t<li><strong>A short circuit means there is no voltage difference between the two points in the circuit.</strong></li>\n\t<li><strong>It is characterized by infinitely small resistance.</strong></li>\n\t<li><strong>Hence by Ohm's law large current flows through it.</strong></li>\n\t<li><strong>So, at the time of the short circuit, the current in the circuit increases heavily.</strong></li>\n</ul>\n\n<p><img alt=\"Open Circuit and Short Circuit | Ultimate Electronics Book\" src=\"https://www.circuitlab.com/circuit/3789td79s3zr/screenshot/1024x768/\" style=\"height: 203px; width: 270px;\" /></p>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "63a9def153196fcc808516a5",
+  "q": "What is the name of a substance that allows electric current or heat to flow easily?",
+  "o": [
+   "Initiator",
+   "Conductor",
+   "Current",
+   "Resistant "
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>Conductor</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><span style=\"\"><u><strong>Metals are generally very good conductors, meaning they conduct current easily</strong></u>. </span></li>\n\t<li><span style=\"\">The substances which do not allow the current to flow easily are called<strong> bad conductors</strong>. </span></li>\n\t<li><span style=\"\">Most <strong>non-metallic</strong> materials such as plastics, wood, and rubber are poor conductors.</span></li>\n</ul>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span style=\"\">​Those substances which do not conduct electricity perfectly are called <strong>poor</strong> <strong>conductors</strong>. </span>\n\n\t<ul>\n\t\t<li><span style=\"\">They do not conduct electricity even for a maximum value of potential difference. </span></li>\n\t</ul>\n\t</li>\n\t<li><span style=\"\">The substances which do not conduct electricity easily but when there is a large potential difference are called <strong>semiconductors</strong>.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "65715849f4bbab04a7ca6c47",
+  "q": "What is S.I unit of electric charge?",
+  "o": [
+   "Volt",
+   "Ohm",
+   "Ampere",
+   "Coulomb"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <strong><span style=\"color:  (33, 37, 41);\"><u>Coulomb</u>.</span></strong></p>\n\n<p><u><strong>Explanation:</strong></u></p>\n\n<ul>\n\t<li><strong>Electric charge</strong> is a <strong>fundamental property of matter</strong>, and it is associated with particles such as electrons and protons. </li>\n\t<li>The concept of electric charge arises from the fact that<strong> certain particles carry a property that can either attract or repel other charged particles. </strong></li>\n\t<li>There are<strong> two types of electric charge: positive and negative.</strong></li>\n\t<li>The <u><strong>SI (International System of Units) unit of electric charge is the coulomb</strong></u>, and its symbol is <strong>\"C.\" </strong></li>\n\t<li>One coulomb is equivalent to the charge transported by a constant current of one ampere in one second i.e. <strong>1coulomb = (1 ampere) (1 second).</strong></li>\n</ul>\n\n<p>Thus, <u><strong>S.I unit of electric charge is Coulomb.</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></strong></u><strong><span style=\"color:  (33, 37, 41);\">Volt</span></strong></p>\n\n<ul>\n\t<li>The volt (V) is the <strong>unit of electric potential, electric potential difference (voltage), and electromotive force.</strong></li>\n</ul>\n\n<p><strong><span style=\"color:  (33, 37, 41);\">Ohm</span></strong></p>\n\n<ul>\n\t<li>Ohm (&Omega;) is the <strong>standard unit of Resistance.</strong></li>\n</ul>\n\n<p><strong><span style=\"color:  (33, 37, 41);\">Ampere</span></strong></p>\n\n<ul>\n\t<li>The ampere (A) is the <strong>SI unit of electric current.</strong></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 50] CT 10: Physics (Electricity)",
+  "year": "2026",
+  "qid": "63be7048e3dfb13558a50ef4",
+  "q": "The breaking stress of a wire depends on the _____________.  ",
+  "o": [
+   "shape of the cross-section ",
+   "length of the wire  ",
+   "radius of the wire  ",
+   "material of the wire"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>material of the wire</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><span style=\"\"><u><strong>The value of Young's Modulus depends upon the nature of the material of the body and the manner in which the body is deformed</strong></u>.</span>\n\n\t<ul>\n\t\t<li><span style=\"\">Its value depends upon the temperature of the body.</span></li>\n\t\t<li><span style=\"\">Its value is independent of the dimensions (length, radius, volume, etc.) of the body.</span></li>\n\t\t<li><span style=\"\">As we know young's modulus of elasticity is a material's property. </span><span style=\"\">Therefore, Young's modulus does not depend upon the length of the radius of the wire. It is constant for the material.</span></li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<ul>\n\t<li><strong>Young's modulus </strong>is a modulus of elasticity, applicable to the stretching of wire, etc., equal to the ratio of the applied load per unit area of the cross-section to the increase in length per unit length.\n\n\t<ul>\n\t\t<li>It is denoted as E or Y.</li>\n\t\t<li>The unit of Young's modulus is N m<sup>-2</sup>.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ }
+]

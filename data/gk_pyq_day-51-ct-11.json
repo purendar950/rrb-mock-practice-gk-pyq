@@ -1,0 +1,184 @@
+[
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "61110d9a4d5b1c8488384e80",
+  "q": "What does the forefinger indicate in the Fleming's right hand rule? ",
+  "o": [
+   "Direction of motion of conductor",
+   "Direction of induced current ",
+   "Direction of motion of coil",
+   "Direction of the magnetic field "
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is the <u><strong>Direction of the magnetic field</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p><strong>Fleming's Right-Hand Rule:</strong></p>\n\n<ul>\n\t<li>Thumb: It is along the direction of motion of the conductor.</li>\n\t<li>Middle Finger: Indicates the direction of the induced current.</li>\n\t<li>Index Finger(forefinger):  Indicates the direction of the magnetic field.</li>\n</ul>\n\n<p><strong>Image: </strong><span style=\"font-weight: 700;\">Fleming's Right-Hand Rule</span></p>\n\n<p><strong> <img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/09/OnPaste.20210903-174740.png\" style=\"height: 173px; width: 250px;\" /></strong></p>\n\n<p><span style=\"font-weight: 700;\">Fleming's Left-Hand Rule:</span></p>\n\n<ul>\n\t<li>Thumb: It points towards the direction of motion (force)</li>\n\t<li>Middle Finger: It represents the direction of the induced current</li>\n\t<li>Index Finger:  It represents the direction of the magnetic field.   </li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span> </span></p>\n\n<ul>\n\t<li>Fleming's left-hand rule is used for electric motors.</li>\n\t<li>Fleming's Right-Hand Rule is used for electric generators</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "5fbb59e8fcb542fcab44c112",
+  "q": "When an electric current passes through a solenoid, it acts as a/an_______.",
+  "o": [
+   "electric bell",
+   "bar magnet",
+   "resistor",
+   "insulator"
+  ],
+  "a": 1,
+  "s": "<p>The Correct Answer is <u><strong>bar magnet.</strong></u><br />\n<span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>The solenoid </strong>is a long coil containing a large number of close turns of insulated copper wire.</li>\n\t<li>When electricity is passed through the solenoid, it acts as an <strong>electromagnet</strong>.</li>\n\t<li>The magnetic field produced by a current-carrying solenoid is similar to the magnetic field produced by a bar magnet.</li>\n\t<li>The magnetic field lines inside the solenoid are in the form of parallel straight lines.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "5e5a06d6f60d5d78c4875bef",
+  "q": "Magnetic Field inside a solenoid is ________.",
+  "o": [
+   "increases from one end to another",
+   "uniform",
+   "varies from point to point",
+   "None of the above"
+  ],
+  "a": 1,
+  "s": "<p style=\"\"><span style=\"font-weight: 700;\"><u style=\"\">CONCEPT</u>:</span></p>\n\n<ul>\n\t<li style=\"\"><strong>Solenoid</strong>: A cylindrical coil of many tightly wound turns of insulated wire with a general diameter of the coil smaller than its length is called a solenoid.</li>\n</ul>\n\n<p style=\"\"><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/20/04/F1_P.Y_Madhu_14.04.20_D%203.png\" style=\"width: 413px; height: 136px;\" /></p>\n\n<ul style=\"margin-left: 40px;\">\n\t<li>A magnetic field is produced around and within the solenoid.</li>\n\t<li style=\"\">The <span style=\"font-weight: 700;\">magnetic field within the solenoid </span>is <span style=\"font-weight: 700;\">uniform and parallel to the axis of the solenoid</span>.</li>\n</ul>\n\n<p>The strength of the <span style=\"font-weight: 700;\">magnetic field in a solenoid </span>is given by:-</p>\n\n<p style=\"\"><span class=\"math-tex\">\\(B=\\frac{{{\\mu }_{0}}NI}{l}\\)</span></p>\n\n<p style=\"\">Where, N = number of turns, <em style=\"\">l </em>= length of the solenoid,  l = current in the solenoid and &mu;<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;\">o</span> = absolute permeability of air or vacuum.</p>\n\n<p style=\"\"><span style=\"font-weight: 700;\"><u style=\"\">EXPLANATION</u>:</span>​</p>\n\n<ul>\n\t<li>The <strong>magnetic field inside a solenoid is uniform.</strong> So option 2 is correct.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "60ed98f26100cd500de953bb",
+  "q": "Which instruments are dependent of magnetic power of electricity?",
+  "o": [
+   "Fan",
+   "Telephone receiver",
+   "Dynamo",
+   "All of the above"
+  ],
+  "a": 0,
+  "s": "<p><strong><u>Explanation:</u></strong></p>\n\n<p><strong>Fan</strong>: It is a type of electric motor.</p>\n\n<ul>\n\t<li style=\"text-align: justify;\">A device that converts electrical energy into mechanical energy is termed an <span style=\"font-weight: 700;\">electrical motor.</span></li>\n\t<li style=\"text-align: justify;\">The working principle of an electric motor depends on the magnetic and electric field interaction.</li>\n</ul>\n\n<p style=\"text-align: justify;\"><strong>Telephone receiver</strong>: </p>\n\n<ul>\n\t<li style=\"text-align: justify;\">The system receives the <span style=\"text-align: justify;\">electrical signals and convert them</span> into a <span style=\"text-align: justify;\">sound wave. </span></li>\n\t<li style=\"text-align: justify;\">The electric signal is applied to a fixed magnetic field that produces audible sound. </li>\n\t<li style=\"text-align: justify;\">This system is known as a telephone receiver.</li>\n</ul>\n\n<p style=\"text-align: justify;\"><strong>Dynamo</strong>:</p>\n\n<ul>\n\t<li style=\"text-align: justify;\">A device that converts mechanical energy into electrical energy known as a dynamo.</li>\n\t<li style=\"text-align: justify;\">The electric dynamo uses rotating coils of wire and magnetic fields to convert mechanical rotation into a pulsing direct electric current.</li>\n</ul>\n\n<p style=\"text-align: justify;\">So, <strong>Fan, Telephone receiver, Dynamo </strong>all are dependent of magnetic power of electricity.</p>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "62e2a8e59b5195f7f6de97bd",
+  "q": "Paramagnetic substances are:",
+  "o": [
+   "Weakly repelled to a magnet.",
+   "Strongly repelled to a magnet.",
+   "Strongly attracted to a magnet.",
+   "Weakly attracted to a magnet."
+  ],
+  "a": 3,
+  "s": "<p style=\"\">The correct answer is<u><strong> Weakly attracted to a magnet.</strong></u></p>\n\n<p style=\"\"><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li style=\"\">Those substances which are weakly magnetised when placed in an external magnetic field in the same direction as the applied field are called paramagnetic substances.</li>\n\t<li style=\"\">They tend to move from the weaker to the stronger part of the field. The magnetism exhibited by these substances is called <strong>Para magnetism.</strong></li>\n\t<li><span style=\"font-weight: 700; \">Examples: </span><span style=\"\">Aluminium, platinum, sodium, calcium</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "6456123e60a91e7b06a67cf6",
+  "q": "Which of the following is NOT correct with regard to the properties of magnetic lines of force? ",
+  "o": [
+   "Magnetic lines of force do not intersect each other ",
+   "Each line is a closed and continuous curve ",
+   "The direction of field lines outside the magnet is from the South pole to the North pole ",
+   "They are crowded near the poles, where the magnetic field is strong  "
+  ],
+  "a": 0,
+  "s": "<p><u><strong>Concept</strong></u>:</p>\n\n<ul>\n\t<li><strong>Magnetic field lines</strong>, also known as magnetic lines of force, represent the strength and direction of a magnetic field. They are used to illustrate how the magnetic field behaves in a certain region.</li>\n\t<li>Here are some fundamental properties of magnetic lines of force:\n\t<ul>\n\t\t<li>Magnetic field lines never intersect each other.</li>\n\t\t<li>They are continuous lines emanating from the north pole and merging at the south pole.</li>\n\t\t<li>The direction of the magnetic field is always from the North pole to the South pole outside the magnet, and from the South pole to the North pole inside the magnet.</li>\n\t\t<li>The density of magnetic lines of force is more near the poles where the magnetic field is the strongest.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><u><strong>Explanation</strong></u>:</p>\n\n<ul>\n\t<li>The statement <strong>\"Magnetic lines of force do not intersect each other\"</strong> is correct. If they did intersect, they would have two different directions of the magnetic field at the point of intersection, which is not possible.</li>\n\t<li>The statement<strong> \"Each line is a closed and continuous curve\"</strong> is correct. Magnetic field lines form continuous loops from the North pole to the South pole outside the magnet and from South to North inside.</li>\n\t<li>The statement <strong>\"The direction of field lines outside the magnet is from the South pole to the North pole\" </strong>is incorrect.</li>\n\t<li>The statement <strong>\"They are crowded near the poles, where the magnetic field is strong\"</strong> is also correct. The density of magnetic field lines is a measure of the strength of the magnetic field; therefore, it is more concentrated near the poles, which are the strongest parts of the magnet.</li>\n</ul>\n\n<p><img alt=\"Define magnetic lines of force and state its two properties.\" src=\"//cdn.testbook.com/images/production/quesImages/qImage6475f4e5489e86090d8a5ed4.png\" /></p>\n\n<p><strong>All statements provided are correct with regard to the properties of magnetic lines of force, so none of them are correct.</strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /> <strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>Remember that while we often visualize magnetic field lines as starting at the North pole and ending at the South pole, this is a simplification. In reality, magnetic field lines form continuous loops, and the concept of them \"starting\" or \"ending\" is just a convention used for simplicity. Magnetic field lines are also a visualization tool; they do not exist physically in the way that electric field lines do.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "6448b3fe0934d78f8b6fd3b6",
+  "q": "The law related to the integrated magnetic field around a closed loop to the electric current passing through the loop is called ______.",
+  "o": [
+   "Coulomb's Law",
+   "Lenz's Law",
+   "Ampere's Law",
+   "Gauss' Law"
+  ],
+  "a": 2,
+  "s": "<p style=\"color: (33, 37, 41);\"><span style=\"font-weight: 700;\"><u>CONCEPT</u></span><span style=\"font-weight: 700;\">:</span></p>\n\n<ul style=\"color: (33, 37, 41);\">\n\t<li><span style=\"font-weight: 700;\">Ampere's Law</span>: Line integral of the <span style=\"font-weight: 700;\">magnetic field B around any closed curve</span> is equal to &mu;<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">0</span> times the net current I threading through the area enclosed by the curve i.e.</li>\n</ul>\n\n<p style=\"color: (33, 37, 41);\"><span class=\"math-tex\">\\(\\oint \\vec B \\cdot \\overrightarrow {dl} = {\\mu _o}I\\)</span></p>\n\n<p style=\"color: (33, 37, 41);\">where I - current flowing</p>\n\n<p style=\"color: (33, 37, 41);\"><span style=\"font-weight: 700;\"><u>EXPLANATION</u>:</span></p>\n\n<ul style=\"color: (33, 37, 41);\">\n\t<li>In a simplified form, <span style=\"font-weight: 700;\">Ampere's circuital law </span>states that if the <span style=\"font-weight: 700;\">field</span><span style=\"font-weight: 700;\"> is directed along the tangent to every point on the perimeter L of a closed curve</span> and its <span style=\"font-weight: 700;\">magnitude is constant along the curve</span>, then BL = &mu;<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">o</span>I</li>\n</ul>\n\n<p style=\"color: (33, 37, 41);\">where I = the net current enclosed by the closed circuit.</p>\n\n<ul style=\"color: (33, 37, 41);\">\n\t<li>The <span style=\"font-weight: 700;\">closed curve is called the Amperean loop</span> which is a <span style=\"font-weight: 700;\">geometrical entity and not a real wire loop</span>.</li>\n</ul>\n\n<ul style=\"color: (33, 37, 41);\">\n\t<li>According to this law, <span style=\"font-weight: 700;\">magnetic fields are related to the electric current produced in them</span>.</li>\n\t<li>The law specifies the <span style=\"font-weight: 700;\">magnetic field that is associated with a given current or vice-versa</span>, provided that the <span style=\"font-weight: 700;\">electric field doesn't change with time</span>.</li>\n\t<li>It can be <span style=\"font-weight: 700;\">applied outside the conductor only</span>.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "63708ccd26c209184338b6de",
+  "q": "The direction of the magnetic field produced by the current carrying solenoid is: ",
+  "o": [
+   "parallel to the axis of the solenoid ",
+   "perpendicular to the axis of the solenoid ",
+   "parallel to the direction of the current ",
+   "parallel to the diameter of the solenoid "
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <strong><u>parallel to the axis of the solenoid</u>.</strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li> <strong>Magnetic field lines</strong> in the solenoid <strong>follow a longitudinal path</strong>, i.e., parallel to its own axis.</li>\n\t<li>The longitudinal path is the <strong>result of </strong>the <strong>formation of the loop</strong> from the lines. </li>\n\t<li>The magnitude of the <strong>magnetic field inside</strong> the solenoid is <strong>uniform</strong> and is independent of length and cross-sectional area.</li>\n\t<li>The <strong>direction</strong> of the magnetic field can be known using your <strong>right hand</strong>:\n\t<ul>\n\t\t<li>If you wrap your fingers in the direction of current, the direction in which your thumb points is the direction of the magnetic field.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/20/04/F1_P.Y_Madhu_14.04.20_D%203.png\" style=\" width: 413px; height: 136px;\" /></p>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "637e6916d1bf7bbdf1856abc",
+  "q": "How are the field lines inside the solenoid?",
+  "o": [
+   "Parallel straight lines  ",
+   "Straight lines",
+   "Concentric circles ",
+   "Curved lines"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is \"<strong><span style=\"\">Parallel straight lines</span></strong>\".<span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li bis_skin_checked=\"1\"><strong>Straight parallel lines</strong> make up the field lines on the inside of the <strong>solenoid</strong>.</li>\n\t<li>The <strong>south pole</strong> to the <strong>north pole</strong> inside the solenoid and the north pole to the south pole outside the solenoid is connected by straight lines that are <strong>perpendicular to the axis</strong> of the solenoid.</li>\n\t<li>This suggests that the<strong> magnetic field </strong>is <strong>constant</strong> (i.e., the exact same at every position inside the solenoid) inside the device.</li>\n\t<li>Electromagnets are created using the magnetic field of a current-carrying solenoid.</li>\n\t<li><img alt=\"\" src=\"//cdn.testbook.com/images/production/quesImages/qImage6669869e0acd83a4db554d42.png\" /></li>\n</ul>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<ul>\n\t<li bis_skin_checked=\"1\">An <strong>electromagnet</strong> known as a <strong>solenoid</strong> creates a regulated magnetic field using a helical coil of wire whose length is significantly higher than its diameter.</li>\n\t<li bis_skin_checked=\"1\">When an electric <strong>current </strong>is run through the<strong> coil</strong>, it can create a consistent magnetic field inside a defined region of space.</li>\n\t<li bis_skin_checked=\"1\">A solenoid's<strong> helical</strong> coil does not always have to circle around an axis that is in a <strong>straight line</strong>.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "64578dd8842165d4d2ad352f",
+  "q": "Which of the following is non-ferromagnetic?",
+  "o": [
+   "Ni",
+   "Co",
+   "Fe",
+   "Mn"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Mn </strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p style=\" ;\"><u><span style=\"font-weight: 700;\">CONCEPT</span></u>:</p>\n\n<ul style=\" ;\">\n\t<li><span style=\"font-weight: 700;\">Ferromagnetic: </span>Materials that exhibit a strong attraction to magnetic fields are ferromagnetic materials.\n\n\t<ul>\n\t\t<li>They are able to retain their magnetic properties after the external field has been removed. </li>\n\t\t<li>These materials have a large, positive susceptibility to an external magnetic field.</li>\n\t</ul>\n\t</li>\n\t<li><span style=\"font-weight: 700;\">Iron, nickel, and cobalt are examples of ferromagnetic materials.</span></li>\n</ul>\n\n<p style=\" ;\"><u><span style=\"font-weight: 700;\">EXPLANATION</span></u>:</p>\n\n<ul style=\" ;\">\n\t<li><span style=\"font-weight: 700;\">Iron, nickel, and cobalt </span>are examples of<span style=\"font-weight: 700;\"> ferromagnetic materials.</span></li>\n\t<li><span style=\"font-weight: 700;\">Platinum </span>is a<span style=\"font-weight: 700;\"> paramagnetic material.</span></li>\n\t<li>So the correct answer is <span style=\"font-weight: 700;\">option 4.</span></li>\n</ul>\n\n<p style=\" ;\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span> </span></span></p>\n\n<ul style=\" ;\">\n\t<li><span style=\"font-weight: 700;\">Paramagnetic materials</span> include magnesium, molybdenum, lithium, and tantalum.</li>\n\t<li>Most elements in the periodic table like copper, <span style=\"font-weight: 700;\">silver</span>, and gold, are <span style=\"font-weight: 700;\">diamagnetic</span>.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "63ecb185d142c6ffa28223c0",
+  "q": "Maximum magnetic force of a magnet is at ________",
+  "o": [
+   "North Pole",
+   "At both poles",
+   "South Pole",
+   "Between both poles"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>At both poles</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The magnetic <span style=\"font-weight: 700;\">field at the center of a bar magnet is zero in the ideal case and is maximum at the poles.</span>\n\n\t<ul>\n\t\t<li>The field lines near the center are parallel to the bar magnet.</li>\n\t\t<li>The <span style=\"font-weight: 700;\">density of the field lines is maximum at the poles of the bar magnet and zero at the center </span>which means that the magnitude of the magnetic field is small at the center and more in strength at the two ends.</li>\n\t\t<li>So, the maximum force of attraction in the magnet is at the <u><span style=\"font-weight: 700;\">two ends of a magnet.</span></u></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "643928367ba2babceda0c777",
+  "q": "Which of the following describes a natural magnet? ",
+  "o": [
+   "A bar magnet",
+   "Horse - shoe magnet",
+   "Magnetite of Lodestone",
+   "Electromagnet"
+  ],
+  "a": 2,
+  "s": "<p><u><span style=\"font-weight: 700;\">CONCEPT</span></u>:</p>\n\n<ul>\n\t<li data-darkreader-inline-bgimage=\"\" style=\"margin: 0cm 0cm 7.5pt; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; --darkreader-inline-bgimage: initial;\"><span style=\"font-weight: 700;\">Magnet: </span>A magnet is an object that has a magnetic field. A magnet <span style=\"font-weight: 700;\">attracts</span> or <span style=\"font-weight: 700;\">repels </span>other magnets or magnetic materials.\n\n\t<ul>\n\t\t<li>When two magnets are brought together, the opposite poles will attract one another, but the like poles will repel one another. </li>\n\t</ul>\n\t</li>\n\t<li>A <strong>natural magnet</strong> is nothing but an ore of iron that attracts small pieces of iron, nickel, and cobalt towards it.</li>\n</ul>\n\n<p><u><strong>EXPLANATION</strong></u>:</p>\n\n<ul>\n\t<li>The <strong>magnetite of Lodestone is an example of Natural magnets</strong>. </li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>Bar magnet, Horseshoe magnet &amp; Electromagnet are examples of the <strong>artificial magnet</strong>. </li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 51] CT 11: Physics (Magnetism)",
+  "year": "2026",
+  "qid": "5ed4eba7f60d5d1d24cae845",
+  "q": "<p>In a Fleming's right-hand rule, the thumb indicates the:</p>\n",
+  "o": [
+   "Direction of current flow",
+   "Direction of induced voltage",
+   "Direction of motion of conductor",
+   "Direction of magnetic field"
+  ],
+  "a": 2,
+  "s": "<p><span style=\"font-weight: 700;\">Fleming's Right-hand Rule</span> shows the direction of induced current when a conductor attached to a circuit moves in a magnetic field. It can be used to determine the direction of current in a generator's windings.</p>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/18/04/ITI%20Trade_Electrician_Set0_5_%28Q21-Q25%29_Hindi%20Reviewed_images_Q4.PNG\" style=\"height: 126px; width: 150px;\" /></p>\n\n<p>As shown on the above figure, if the thumb, the forefinger, and the middle finger of the right hand are bent at right angles to one another with <strong>the thumb pointed in the direction of motion of a conductor relative to a magnetic field</strong> and the forefinger in the direction of the field, then the middle finger will point in the direction of the induced electromotive force.</p>\n\n<div> </div>\n"
+ }
+]

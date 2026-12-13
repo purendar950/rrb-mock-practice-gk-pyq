@@ -1,0 +1,226 @@
+[
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "6013aa3cad6264c51cc49d93",
+  "q": "What is Gini coeﬃcient used for?",
+  "o": [
+   "To measure income equality",
+   "To measure income inequality",
+   "To measure distribution of income",
+   "To measure proﬁt and loss"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>To measure income inequality</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Gini Coefficient represents <strong>measures the degree of income inequality</strong> in the country's population.</li>\n\t<li>The value of the Gini Coefficient varies from <strong>0 to 1</strong>.</li>\n\t<li><strong>0 means perfect equality</strong> where everyone has the same income, and <strong>1 means perfect inequality </strong>where all the income is received by a single individual.</li>\n\t<li style=\"padding-bottom: 0.375rem;\"><span style=\"font-weight: 700;\">Graphical Representation of the</span><strong> Gini I</strong><span style=\"font-weight: 700;\">ndex (Lorenz curve)</span></li>\n</ul>\n\n<p style=\"padding-bottom: 0.375rem;\"><img alt=\"\" src=\"https://storage.googleapis.com/tb-img/production/20/10/5f7c427d1e1f9887296aaac0_Lalita_Sunny_21.10.20%201.PNG\" style=\"width: 459px; height: 249px;\" /></p>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "606d3497b4ff0d957de9f4cb",
+  "q": "Which of the following five-year plans was affected due to drought and two wars?",
+  "o": [
+   "First Five-Year Plan",
+   "Third Five-Year Plan",
+   "Fifth Five-Year Plan",
+   "Sixth Five-Year Plan"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>Third Five-Year Plan</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>First five-year plan</strong> was launched from <strong>1951-1956</strong> under the <strong>leadership of</strong> <strong>Pandit Jawaharlal Nehru</strong>.\n\n\t<ul>\n\t\t<li>It was based on the<strong> Harrod-Domar model</strong>.</li>\n\t\t<li>The <strong>targeted growth rate</strong> of the plan was<strong> 2.1%</strong>.</li>\n\t\t<li>The <strong>plan was successful </strong>and <strong>achieved a growth rate of 3.6% </strong>which was more than its target.</li>\n\t\t<li>The <strong>agricultural development</strong> of the country was the <strong>major objective</strong> of the plan.</li>\n\t\t<li>At the end of this plan, <strong>five IITs were set up</strong> in the country.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>The third Five Year Plan</strong> was launched from <strong>1961-1966</strong> under the<strong> leadership of Pandit Jawaharlal Nehru</strong>.\n\n\t<ul>\n\t\t<li>The <strong>Deputy Chairman </strong>of the <strong>Planning commission </strong>at the time of the third five-year plan was<strong> D. R. Gadgil</strong>.</li>\n\t\t<li>The plan was also known as the <strong>Gadgil Yojana</strong>.</li>\n\t\t<li>The <strong>independent economy, agriculture, and improvement in the production of wheat </strong>were the <strong>major objectives </strong>of the plan.</li>\n\t\t<li>The third Five Year Plan was<strong> affected due to drought and two wars</strong> (Sino-India war of 1962 and Indo-Pakistani war of 1965).</li>\n\t</ul>\n\t</li>\n\t<li><strong>The fifth Five year Plan</strong> was launched from <strong>1974-1978</strong>.\n\t<ul>\n\t\t<li><strong>Eradication of poverty, employment, and justice</strong> was the <strong>major objective</strong> of the Fifth Five Year Plan.</li>\n\t\t<li>The plan was <strong>successful </strong>and achieved a <strong>growth rate of 4.8%</strong>.</li>\n\t\t<li><strong>Indian National Highway system </strong>was introduced.</li>\n\t\t<li>The newly elected <strong>Morarji Desai Government in 1978 terminated</strong> the plan.</li>\n\t</ul>\n\t</li>\n\t<li><strong>The seventh Five Year Plan</strong> was launched from <strong>1985-1990</strong> under the <strong>leadership of Rajiv Gandhi</strong>.\n\t<ul>\n\t\t<li>The <strong>private sector was given priority over the public sector </strong>for the first time.</li>\n\t\t<li>The <strong>targeted growth rate</strong> of the plan was <strong>5%</strong>.</li>\n\t\t<li>The plan was <strong>successful</strong> and <strong>achieved a growth rate of 6.01%</strong>.</li>\n\t\t<li><strong>The establishment of a self-sufficient economy, opportunities for productive employment, up-gradation of technology, accelerating food grain production, raising productivity with a focus on food work and productivity</strong> were the<strong> major objectives</strong> of the Seventh Five Year Plan.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "615575ccd31c54f9a34ac1c8",
+  "q": "Total cost per unit of output is known as:",
+  "o": [
+   "Average fixed cost",
+   "Average cost",
+   "Average variable cost",
+   "Average product"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>average cost</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>The average cost per unit of production (AC) </strong>is also known as the average total cost (ATC). Divide the total cost (TC) by the quantity produced by the company <span style=\"\">(Q) </span>to find it. The average cost has a significant impact on how companies price their goods.</li>\n\t<li>Firms' sales of specific commodities are directly proportional to the size of the market and how their competitors choose to operate.</li>\n\t<li>With cost on the vertical axis and quantity on the horizontal axis, an average cost curve can be shown.</li>\n\t<li>The average fixed cost (AFC) is calculated by dividing the fixed costs of production (FC) by the quantity (Q) of output generated.</li>\n\t<li>The variable cost per unit is the average variable cost in economics. The entire variable cost is divided by the output to get the average variable cost.</li>\n\t<li>The average product, also known as the output per unit of factor inputs or the average of the total product per unit of input, is determined by dividing the Total Product by the inputs (variable factors).</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "5e70e8b6f60d5d6bc4c8ff2a",
+  "q": "The largest nationalized bank of India is the ________.",
+  "o": [
+   "Central Bank of India",
+   "State Bank of India",
+   "Reserve Bank of India",
+   "Bank of India"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is Option 2 i.e. <u><strong>State Bank of India.</strong></u></p>\n\n<ul>\n\t<li><strong>State Bank of India</strong> is the largest nationalized bank of India.</li>\n\t<li>It is the <strong>biggest public-sector bank of India.</strong></li>\n\t<li>In terms of assets, it has a market share of 23%.</li>\n\t<li>HQs of SBI is in <strong>Mumbai.</strong></li>\n\t<li>Nationalization of bank is the transfer of public sector assets to be owned or operated by the central or state governments.</li>\n\t<li><strong>Reserve Bank of India is the Central bank of the country.</strong></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "6142f2728f95957d9726869c",
+  "q": "In which year Indian government enact the Consumer Protection Act?",
+  "o": [
+   "1978",
+   "1986",
+   "1990",
+   "1992"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>1986</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>In India, the Consumer Protection Act(COPRA) was implemented in 1986.</strong></li>\n\t<li>It gives easy and fast compensation for consumer grievances.</li>\n\t<li>It safeguards and encourages consumers to speak against insufficiency and flaws in goods and services.</li>\n\t<li>If traders and manufacturers practice any illegal trade, this act protects their rights as a consumer.</li>\n\t<li>Under COPRA, three-tier quasi-judicial machinery at the district, state, and national levels was set up for redressal of consumer disputes.\n\t<ul>\n\t\t<li>The district-level court called <strong>District Forum</strong> deals with cases involving claims up to Rs 20 lakh,</li>\n\t\t<li>The state-level court called the <strong>State Commission </strong>between Rs 20 lakh and Rs 1 crore</li>\n\t\t<li>The national-level court called the <strong>National Commission </strong>deals with cases involving claims exceeding Rs 1 crore.</li>\n\t</ul>\n\t</li>\n\t<li>If a case is dismissed in district-level court, a consumer can also appeal in the state and then in national-level courts.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>The consumer movement in India has led to the formation of various organizations, locally known as <strong>consumer forums or consumer protection councils.</strong></li>\n\t<li>They guide consumers on how to file cases in the consumer court.</li>\n\t<li>On many occasions, they also represent individual consumers in consumer courts.</li>\n\t<li>These voluntary organizations also receive financial support from the government to create awareness among people.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "63306601ddaca29060adc4e2",
+  "q": "<span style=\"\">______ is the difference between the value of a country's imports and exports for a given period.</span>",
+  "o": [
+   "<span style=\"\">The Balance of Economic growth</span>",
+   "<span style=\"\">The Balance of Payment</span>",
+   "<span style=\"\">The Balance of Trade</span>",
+   "<span style=\"\">The Balance of Exchange rate</span>"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>The balance of Trade.</strong></u><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span><strong><span style=\"\">Balance of Trade (BOT):</span></strong></p>\n\n<ul>\n\t<li>Balance of Trade (BOT) is the <strong>difference between the value of exports and value of imports of goods of a country in a given period of time.</strong></li>\n\t<li><strong>Export of goods is entered as a credit item in BOT</strong>, whereas import of goods is entered as a debit item in BOT.\n\t<ul>\n\t\t<li>It is<strong> also known as Trade Balance.</strong></li>\n\t</ul>\n\t</li>\n\t<li><strong>BOT is said to be in balance when exports of goods are equal to the imports of goods.</strong></li>\n\t<li><strong>Surplus BOT or Trade surplus will arise if country exports more goods than what it imports.</strong></li>\n\t<li>Whereas, <strong>Deficit BOT or Trade deficit will arise if a country imports more goods than what it exports</strong>.</li>\n\t<li><strong>Net Invisibles is the difference between the value of exports and value of imports of invisibles of a country in a given period of time.</strong>\n\t<ul>\n\t\t<li><strong>Invisibles include services, transfers and flows of income </strong>that take place between different countries.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Services trade includes both factor and non-factor income.</strong>\n\t<ul>\n\t\t<li><strong>Factor income includes</strong> net international earnings on factors of production<strong> (like labour, land and capital)</strong>.</li>\n\t\t<li><strong>Non-factor income</strong> is net sale of service products like <strong>shipping, banking, tourism, software services</strong>, etc.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span><strong>The Balance of Payment:</strong></p>\n\n<ul>\n\t<li><strong>The balance of payments (BoP) record the transactions in goods, services and assets between residents of a country with the rest of the world for a specified time period typically a year.</strong></li>\n\t<li>There are two main accounts in the BoP:\n\t<ul>\n\t\t<li><strong>The current account </strong></li>\n\t\t<li><strong>The capital account.</strong><strong>​</strong></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "63f0c17718f150117f9d9a3c",
+  "q": "<span style=\"\">The government of India launched a scheme named 'SAMARTH' to:</span>",
+  "o": [
+   "<span style=\"\">improve the credit capacity of financial institutions.</span>",
+   "<span style=\"\">provide skills to the youth for gainful and sustainable employment in the textile sector.</span>",
+   "<span style=\"\">promote entrepreneurship among women under Stand Up India Mission.</span>",
+   "<span style=\"\">strengthen the Self Help Group-Bank Linkage.</span>"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>option 2.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p><strong><span style=\"\">SAMARTH:</span></strong></p>\n\n<ul>\n\t<li>Samarth (Scheme for Capacity Building In Textile Sector) is a <strong>flagship skill development scheme</strong> approved <strong>in continuation to the Integrated Skill Development Scheme</strong> for the <strong>12th Five Year Plan (FYP), Cabinet Committee of Economic Affairs.</strong></li>\n\t<li>The <strong>office of the Development Commissioner (Handicrafts) is implementing the SAMARTH</strong> t<strong>o provide skill training to handicraft artisans under the component 'Skill Development in Handicrafts Sector' </strong>of National Handicrafts Development Programme (NHDP). </li>\n\t<li>To<strong> provide skills to the youth for gainful and sustainable employment </strong>in the textile sector. <em style=\"color: rgb(33, 37, 41);\"><span style=\"font-weight: bolder;\">Hence, option 2 is the correct answer.</span></em></li>\n\t<li><strong>Objectives:</strong>\n\t<ul>\n\t\t<li><strong>​</strong>To provide <strong>demand-driven, placement-oriented skilling programmes to incentivize the efforts of the industry in creating jobs in the organized textile</strong> and related sectors to promote skilling and skill up-gradation in the traditional sectors through respective sectoral divisions/organizations of the Ministry of Textile.</li>\n\t\t<li>To provide a<strong> livelihood to all sections of society across the country.</strong></li>\n\t</ul>\n\t</li>\n\t<li><strong>​</strong>Under the <strong>SAMARTH Scheme of the Textile Ministry, more than 13,235 artisans have been trained</strong> in the last three years.</li>\n</ul>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span>Other Schemes of the Textile Sector:</strong></p>\n\n<ul>\n\t<li><strong>Scheme for Integrated Textile Park (SITP): </strong>\n\n\t<ul>\n\t\t<li><strong>Launched in 2005</strong>, it aims to provide the industry with w<strong>orld-class state-of-the-art infrastructure facilities</strong> for setting up its textile units.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Power-Tex India:</strong>\n\t<ul>\n\t\t<li>It is an all-inclusive scheme that's made for the <strong>development of the power loom sector</strong> which further addresses the unheard needs of the power loom sector.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Silk Samagra Scheme:</strong>\n\t<ul>\n\t\t<li>It focuses on improving the<strong> quality and productivity of domestic silk</strong> thereby reducing the country's dependence on imported silk.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Amended Technology Upgradation Fund Scheme (ATUFS):</strong>\n\t<ul>\n\t\t<li>It is a <strong>credit-linked Capital Investment Subsidy (CIS) scheme</strong> to catalyze capital investments for technology upgradation and modernization of the textile industry.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "64f9399a77346e597a1075cb",
+  "q": "In which type of economy, all activities are organised by market?",
+  "o": [
+   "Centrally planned economy",
+   "Liberal economy",
+   "Market economy",
+   "Mixed economy"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is the <u><strong>Market Economy.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>A market economy</strong> is an economic system where <strong>two forces</strong>, known as <strong>supply and demand</strong>, direct the <strong>production of goods and services</strong>. </li>\n\t<li><strong>Market economies</strong> are <em><strong>not </strong></em>measured by a <strong>central authority (like a government) </strong>and are in their place based on intended exchange.</li>\n\t<li><strong>Market economies</strong> depend on the <em>interplay between supply and demand to function.</em></li>\n\t<li>\"<strong>Demand</strong>\" refers to the <em><strong>amount of goods and services people need/want. </strong></em></li>\n\t<li>\"<strong>Supply</strong>\" refers to the <em><strong>amount of goods and services accessible for purchase.</strong></em> </li>\n\t<li>If the <strong>supply </strong>is <strong>low </strong>whereas the <strong>demand </strong>is <strong>high</strong>, it <em>energies up the price that someone can charge for it. </em></li>\n\t<li>Contrary, if there is a greater supply of a certain good and people do not want it as much, the price will go down.</li>\n\t<li><strong>Market economies</strong> have other features as well. <strong>The concept of private property</strong> is <strong>central </strong>to the <strong>market economy</strong> because it gives owners the <em><strong>right to sell their goods.</strong></em></li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<p><u><strong>Mixed Economy:</strong></u></p>\n\n<ul>\n\t<li><strong>The Mixed Economy</strong> is a structure that cartels <em><strong>capitalism and socialism.</strong></em></li>\n\t<li><strong>The Mixed Economy</strong> includes the <strong>benefits </strong>of <strong>capitalism and socialism</strong> while sidestepping their negatives.</li>\n\t<li><strong>Under a Mixed Economy</strong>, the <strong>private </strong>and <strong>public </strong>sectors co-occur.</li>\n\t<li>Economic activity is focused by the government toward socially important sectors of the <strong>Economy</strong>, and <strong>the stability</strong> is determined by the procedure of the <em><strong>pricing mechanism.</strong></em></li>\n\t<li><strong>The public and private sectors</strong> work together to achieve <strong>social ideas</strong> within the <strong>framework of a common Economic plan.</strong></li>\n\t<li><strong>The private sector</strong> is an <strong>important factor </strong>in the <strong>Mixed Economy</strong> and is looked upon as a perilous engine of Economic growth.</li>\n\t<li><strong>India </strong>is broadly recognized as the <strong>world's best example of a Mixed Economy.</strong></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "5f911d316ebbf054d2793020",
+  "q": "The economic survey is usually presented _______ before the Union Budget.",
+  "o": [
+   "1 day",
+   "15 days",
+   "7 days",
+   "2 days"
+  ],
+  "a": 0,
+  "s": "<p>The Correct Answer is <u><strong>1 day.</strong></u></p>\n\n<p> <span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The Economic Survey is presented in both the houses of Parliament, <strong>a day before the announcement of the Union Budget.</strong></li>\n\t<li>The Economic Survey is prepared under the guidance of the <strong>Chief Economic Advisor. </strong></li>\n</ul>\n\n<p><strong>​ <span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></strong></p>\n\n<ul>\n\t<li>The Economic Survey contains detailed information about the Indian economy over the past year.</li>\n\t<li>Although the <strong>Constitution does not bind the government </strong>to present the Economic Survey. But over the years, it has become common practice for every government to present the Economic Survey before the Union Budget.</li>\n</ul>\n\n<p> <span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>The first Economic Survey was presented in the year <strong>1950-51.</strong></li>\n\t<li>Until 1964, it was presented along with the Union Budget, but later it was disjointed from the Union Budget to give a better understanding of the budget proposals.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "65bb47cc3c818307a98fc61f",
+  "q": "As per the union budget 2024-25, how many normal train bogies will be converted into high-speed Vande Bharat ones?",
+  "o": [
+   " 20,000",
+   " 30,000",
+   " 40,000",
+   " 50,000"
+  ],
+  "a": 2,
+  "s": "The correct answer is <span data-darkreader-inline-color=\"\" style=\"color: rgb(33, 37, 41); --darkreader-inline-color: #d1cdc7;\"> <strong>40,000</strong></span>"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "650b409fd48edf591e3477f6",
+  "q": "Which of the following is an example of capital receipt in the government budget?",
+  "o": [
+   "Sale of government bonds",
+   "Income from government-owned enterprises",
+   "Tax revenue collected from citizens",
+   "Grants received from foreign countries"
+  ],
+  "a": 0,
+  "s": "The correct answer is <strong>Sale of government bonds</strong>.\n\n<p><span style=\"display: flex; gap: 6px; align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle; font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Capital Receipts</strong> are non-recurring by nature and include the funds received from the sale of fixed assets, borrowings, and the sale of government securities.</li>\n\t<li><strong>Sale of government bonds</strong> is considered a capital receipt because it involves raising funds by borrowing from the public or institutions, which increases the government's liabilities.</li>\n\t<li><strong>Capital receipts</strong> are distinct from revenue receipts, which are regular and recurring income sources like taxes and duties.</li>\n\t<li>The funds raised through capital receipts are often used for financing large-scale projects, investments, or to pay off existing debts.</li>\n\t<li>Capital receipts, including the sale of government bonds, do not recur regularly and do not form part of the regular income of the government.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<table border=\"1\" style=\"width:350px;\">\n\t<thead>\n\t\t<tr>\n\t\t\t<th>Type</th>\n\t\t\t<th>Description</th>\n\t\t</tr>\n\t</thead>\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><strong>Government Bonds</strong></td>\n\t\t\t<td>Debt securities issued by the government to finance its fiscal deficit, infrastructure projects, and other public expenditure.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><strong>Revenue Receipts</strong></td>\n\t\t\t<td>Regular income from taxes, fees, fines, and dividends from investments that do not lead to a liability or diminish an asset.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><strong>Deficit Financing</strong></td>\n\t\t\t<td>The practice of funding government spending by borrowing, leading to a fiscal deficit.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><strong>Public Debt</strong></td>\n\t\t\t<td>Total amount owed by the government to creditors within the country and abroad.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><strong>Fiscal Policy</strong></td>\n\t\t\t<td>Government policies regarding taxation and spending to influence the economy.</td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "65bb48c5882a753b11eb835e",
+  "q": "What is the amount of capital expenditure (capex) outlay announced by the Indian government in the union budget 2024-25?",
+  "o": [
+   "Rs 10.10 lakh crore",
+   "Rs 11.11 lakh crore",
+   "Rs 12.12 lakh cror",
+   "Rs 13.45 lakh crore"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is<u><strong> <span data-darkreader-inline-color=\"\" style=\"color: rgb(33, 37, 41); --darkreader-inline-color: #d1cdc7;\">Rs 11.11 lakh crore</span></strong></u></p>\n\n<p><strong><span data-darkreader-inline-color=\"\" style=\"color: rgb(33, 37, 41); --darkreader-inline-color: #d1cdc7;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/in_news.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>In News</u></span></strong></span></span></strong></p>\n\n<ul>\n\t<li><strong><span data-darkreader-inline-color=\"\" style=\"color: rgb(33, 37, 41); --darkreader-inline-color: #d1cdc7;\"> </span></strong><span data-darkreader-inline-color=\"\" style=\"color: rgb(33, 37, 41); --darkreader-inline-color: #d1cdc7;\">Rs 11.11 lakh crore </span>is the amount of capital expenditure (capex) outlay announced by the Indian government in the union budget 2024-25.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><span style=\"\">Rupee comes from:</span>\n\n\t<ul>\n\t\t<li><span style=\"\">Borrowing and Other Liabilities (28%)</span></li>\n\t\t<li><span style=\"\"><span style=\"\">Income Tax (19%)</span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\">GST and other taxes (18%)</span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Corporation tax (17%)</span></span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Non-Tax Receipts (7%)</span></span></span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Others (10%)</span></span></span></span></span></span></li>\n\t</ul>\n\t</li>\n\t<li><span style=\"\">Rupee goes to:</span>\n\t<ul>\n\t\t<li><span style=\"\">Interest Payments (20%)</span></li>\n\t\t<li><span style=\"\"><span style=\"\">States' share of Taxes and Duties (20%)</span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\">Central Sector Schemes (16%)</span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Centrally Sponsored Schemes (8%)</span></span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Finance Commission and other transfers (8%)</span></span></span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Others (27%)</span></span></span></span></span></span></li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><span style=\"\">Budgetary allocation for Specific Ministries:</span>\n\n\t<ul>\n\t\t<li><span style=\"\">Ministry of Defence - 6.2 Lakh Cr.</span></li>\n\t\t<li><span style=\"\"><span style=\"\">Ministry of Road Transport and Highways - 2.78 Lakh Cr.</span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\">Ministry of Railways - 2.55 Lakh Cr.</span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Ministry of Consumer Affairs, Food &amp; Public Distribution - 2.1 Lakh Cr.</span></span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Ministry of Home Affairs - 2.03 Lakh Cr.</span></span></span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Ministry of Rural Development - 1.77 Lakh Cr.</span></span></span></span></span></span></li>\n\t\t<li><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\"><span style=\"\">Ministry of Agriculture - 1.27 Lakh Cr.</span></span></span></span></span></span></span></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "601cf726be27d52a74e4af46",
+  "q": "Which of the following fixes the poverty line in India?",
+  "o": [
+   "Central Council of Ministers",
+   "Lok Sabha",
+   "Rajya Sabha",
+   "Planning Commission (Now Niti Ayog)"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is the <u><strong>Planning Commission (Now Niti Ayog)</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>The Planning Commission estimated</strong> levels of poverty in the country on the basis of consumer expenditure surveys conducted by the National Sample Survey Office of the Ministry of Statistics and Programme Implementation.</li>\n\t<li>A common method used to estimate poverty in India is based on the income or consumption levels and if the income or consumption falls below a given minimum level, then the household is said to be Below the Poverty Line (BPL).</li>\n\t<li>Poverty estimation in India is now carried out by<strong> NITI Aayog's task force </strong>through the calculation of the poverty line based on the data captured by the National Sample Survey Office.</li>\n\t<li>Poverty line estimation in India is based on the consumption expenditure and not on the income levels</li>\n\t<li><strong>In India, the first official rural and urban poverty lines at the national level were introduced in 1979 by Y. K. Alagh Committee </strong>and official poverty counts began for the first time.</li>\n\t<li>The Tendulkar poverty line remained the official poverty line for official poverty estimates in 1993-94, 2004-05 and 2011-12.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "62304d73e5b8f8d028b8af4b",
+  "q": "What is the full form of WPI?",
+  "o": [
+   "Wholesale Price Information",
+   "Wholesale Price Index",
+   "World Product Index",
+   "Wholesale Product Index"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is the <u><strong>Wholesale Price Index.</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li>A<strong> wholesale price index (WPI)</strong> is an index that measures and tracks the<strong> changes in the price of goods</strong> in the stages before the retail level.</li>\n\t<li>This refers to goods that are sold in bulk and traded between<strong> entities or businesses.</strong></li>\n\t<li>Usually expressed as <strong>a ratio or percentage,</strong> the WPI shows the included goods' average price change.</li>\n\t<li>It is often seen as one indicator of a <strong>country's level of inflation.</strong></li>\n\t<li>Wholesale price indexes (WPIs) are reported monthly in order to show the <strong>average price changes of goods.</strong></li>\n\t<li>The total costs of the goods being considered in one year are then compared with the total costs of goods in the base year.</li>\n\t<li>The total prices for the base year are equal to 100 on the scale.</li>\n\t<li>Prices from another year are compared to that total and expressed as a percentage of change.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Consumer price index (CPI):</strong>\n\n\t<ul>\n\t\t<li>It is a price index, the price of a weighted average market basket of consumer goods and services purchased by households.</li>\n\t\t<li>Changes in measured CPI track changes in prices over time.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Inflation:</strong>\n\t<ul>\n\t\t<li>Inflation is a general <strong>increase in the prices of goods and services</strong> in an economy.</li>\n\t\t<li>When the general price level rises, each unit of currency buys fewer goods and services; consequently, inflation corresponds to a reduction in the purchasing power of money.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "608835d662b1d351d73c4a42",
+  "q": "Which of the following is the function of the Commercial Bank ?",
+  "o": [
+   "Accepting deposits",
+   "Lends some of accepted deposits to the borrowers",
+   "Creates money in the economy",
+   "All of these"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is<u><strong> All of these.</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li><strong>Accepting deposits:</strong>\n\n\t<ul>\n\t\t<li>​The most important function of a commercial bank is to accept deposits from the public.</li>\n\t\t<li>Various section of society, according to their needs and economic growth condition, deposits their savings with the banks.</li>\n\t\t<li>There are mainly three types of deposits such as:</li>\n\t</ul>\n\t</li>\n\t<li><span id=\"cke_bm_7092E\" style=\"display: none;\"> </span><strong><span id=\"cke_bm_7503S\" style=\"display: none;\"> </span><span id=\"cke_bm_7467S\" style=\"display: none;\"> </span><span id=\"cke_bm_7431S\" style=\"display: none;\"> </span>​Fixed deposits:</strong>\n\t<ul>\n\t\t<li>These are the deposits that are deposited for a fixed period of time. </li>\n\t\t<li>This period is generally not less than one year and therefore, these are called long-term deposits.</li>\n\t\t<li>These deposits cannot be withdrawn before the expiry of the stipulated time and, therefore, these are called time deposits.</li>\n\t\t<li>These deposits generally carry a higher rate of interest because banks can use these deposits for a definite time without having the fear of being withdrawn.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Current deposits: </strong>\n\t<ul>\n\t\t<li>​The depositors of such deposits can withdraw and deposit money whenever they desire.</li>\n\t\t<li>Since the bank has to keep the deposited amount of such account in cash always.</li>\n\t\t<li>They carry either no interest or a very low rate of interest.</li>\n\t\t<li>These deposits are called Demand deposits because these can be demanded or withdrawn by the depositors at any time they want.</li>\n\t\t<li>Such deposits are very useful for traders and big companies because they have to make payments and accept payments many times in a day<span id=\"cke_bm_8168E\" style=\"display: none;\"> </span>.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Saving deposits:</strong>\n\t<ul>\n\t\t<li>​In this deposit, money can be deposited up to a certain limit and withdraw once or twice a week.</li>\n\t\t<li>On such deposits, the rate of interest is very less.</li>\n\t\t<li>These deposits are generally done by salaried people and the people who have fixed and less income.   </li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></strong></p>\n\n<ul>\n\t<li><strong>Credit creation:</strong>\n\n\t<ul>\n\t\t<li>​In this, banks give loans to their customers on the basis of bonds, inventories, and other approved securities.</li>\n\t\t<li>Under this, the bank enters into an agreement with its customers to which money can be withdrawn many times during a year.</li>\n\t\t<li>Under this setup, banks open accounts of their customers and deposit the loan money.</li>\n\t</ul>\n\t</li>\n\t<li><strong><span style=\"\">Lends some of accepted deposits from the borrowers: </span></strong>\n\t<ul>\n\t\t<li><span style=\"\">Commercial banks lends some amount of the accepted deposits to the borrowers </span></li>\n\t\t<li>The interest rate paid by the banks to depositors is lower than the rate charged from the borrowers.</li>\n\t\t<li>This difference between these two types of interest rates, called the 'spread' is the profit appropriated by the bank.</li>\n\t</ul>\n\t</li>\n\t<li><span style=\"font-weight: 700; \">Creates money in the economy: </span>\n\t<ul>\n\t\t<li>The money created by the commercial banks is known as credit money. </li>\n\t\t<li>This is achieved by the commercial banks in the form of purchasing securities and providing loans.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Agency function:</strong>\n\t<ul>\n\t\t<li>​Bank functions in the form of agents and representatives of their customers.</li>\n\t\t<li>Customers give their consent for performing such a function.</li>\n\t\t<li>The important function of these types are as follows:\n\t\t<ul>\n\t\t\t<li><strong>​</strong>Banks collect cheques, drafts, bills of exchange, and dividends of the share for their customers.</li>\n\t\t\t<li>Banks make payments for their client and at times accept the bills of exchange of their customers for which payment is made at the fixed time.</li>\n\t\t\t<li>Banks pay the insurance premium of their customers.</li>\n\t\t\t<li>Banks Purchase and sell securities, shares, and debentures on behalf of their customers.</li>\n\t\t</ul>\n\t\t</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 61] Sectional Test 14 ( Economy & Budget)",
+  "year": "2026",
+  "qid": "625f1e383ff42ce4a6dcf666",
+  "q": "Which one of the following items is <em><strong>not</strong></em> covered under GST?",
+  "o": [
+   "Cosmetics",
+   "Medical grade oxygen",
+   "Jewellery",
+   "Petrol"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Petrol</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Goods and Service Tax (GST)</strong>\n\n\t<ul>\n\t\t<li>It is an <strong>indirect tax</strong> used in India on the supply of goods and services.</li>\n\t\t<li>It is a value-added tax levied on most goods and services sold for domestic consumption.</li>\n\t\t<li><strong>It was launched in India on 1 July 2017 as a comprehensive indirect tax for the entire country.</strong></li>\n\t\t<li>It is a comprehensive, multistage, <strong>destination-based tax</strong> comprehensive because it has subsumed almost all the indirect taxes except a few state taxes. </li>\n\t\t<li><strong>It is paid by the consumers and is remitted to the government by the businesses selling the goods and services.</strong></li>\n\t\t<li>It is of three types i.e. \n\t\t<ul>\n\t\t\t<li>CGST to be levied by the Centre, </li>\n\t\t\t<li>SGST to be levied by the States and </li>\n\t\t\t<li>IGST is a tax levied on all Inter-State supplies of goods and/or services.  </li>\n\t\t</ul>\n\t\t</li>\n\t\t<li>All these taxes are levied at rates mutually agreed upon by the Centre and the States. </li>\n\t\t<li><strong>The GST Council headed by the Union Finance Minister is the governing and key decision-making body for GST. </strong></li>\n\t\t<li><strong>The following goods are not covered under GST:</strong>\n\t\t<ul>\n\t\t\t<li><strong>Petrol, high-speed diesel, aviation turbine fuel, crude oil. Hence, Option 4 is correct.</strong></li>\n\t\t\t<li>Electricity</li>\n\t\t\t<li>Alcohol used for human consumption</li>\n\t\t\t<li>Natural Gas</li>\n\t\t</ul>\n\t\t</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ }
+]

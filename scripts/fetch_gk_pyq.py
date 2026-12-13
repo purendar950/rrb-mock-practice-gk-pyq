@@ -1,30 +1,22 @@
 #!/usr/bin/env python3
 """
-rrb-mock-practice-gk-pyq / scripts/fetch_gk_pyq.py
+Fetch ALL SSC GK PYQs from Testbook's "SSC GK PYP Mock Test Series (20k+ Questions)".
 
-Fetches SSC GK PYQ questions from Testbook and saves them as structured JSON
-matching the rrb-mock-practice official400.json format.
-
-Data format:
-{
-  "paper": "SSC CGL 2024 Tier 1",
-  "year": "2024",
-  "qid": "SSC-CGL-24-T1-GK-001",
-  "q": "Which article...?",
-  "o": ["A", "B", "C", "D"],
-  "a": 0,
-  "s": "<p>Solution text...</p>",
-  "topic": "Polity",
-  "sub": "Indian Constitution",
-  "sec": "General Knowledge",
-  "exam": "SSC CGL",
-  "shift": "Shift 1",
-  "source": "testbook"
-}
+Pipeline (mirrors the persisted-login Playwright approach):
+  1. Get auth token (tb_token) from a logged-in Testbook browser profile.
+  2. Read the test-series detail API to enumerate every exam section and
+     year subsection (2621 tests across 16 exams).
+  3. For each test, call /api/v2/tests/<id> to collect question IDs, text and
+     options, plus exam/year metadata.
+  4. For each unique question ID, call /api/v2/questions/<id> to get the
+     English solution HTML, then parse the correct-answer option index.
+  5. Write data/gk_pyq.json in the rrb-mock-practice official400.json format:
+     { paper, year, qid, q, o, a, s }
 
 Usage:
-    python scripts/fetch_gk_pyq.py [force]
-      force="true"  -> re-fetch all test series even if data exists
+    TESTBOOK_TOKEN=<jwt> python scripts/fetch_gk_pyq.py
+    # or, with a Playwright profile:
+    TB_PROFILE=/path/to/profile python scripts/fetch_gk_pyq.py
 """
 
 import json
@@ -32,243 +24,236 @@ import os
 import re
 import sys
 import time
-import uuid
-from urllib.parse import urljoin, urlparse
+import html as htmlmod
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
-from bs4 import BeautifulSoup
 
-BASE_URL = "https://testbook.com"
-LISTING_URL = "https://testbook.com/ssc-gk-pyp-mock-test-series"
-OUTPUT_FILE = "data/gk_pyq.json"
+SERIES_ID = "636cfd4913310b7bde6fe9f9"
+SERIES_URL = "https://testbook.com/ssc-gk-previous-year-questions/test-series"
+API_TEST_SERIES = "https://api.testbook.com/api/v2/test-series"
+API_NEW = "https://api-new.testbook.com/api/v2"
+OUTPUT = "data/gk_pyq.json"
+
+TOKEN = os.environ.get("TESTBOOK_TOKEN", "").strip()
+if not TOKEN:
+    print("ERROR: set TESTBOOK_TOKEN (JWT tb_token) in environment", file=sys.stderr)
+    sys.exit(1)
+
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9",
+    "Cookie": f"auth_code={TOKEN}; tb_token={TOKEN}",
+    "X-Tb-Client": "web,1.4",
+    "User-Agent": "Mozilla/5.0 (Linux; Android) AppleWebKit/537.36 Chrome/120 Safari/537.36",
 }
-
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 
+ENT = {
+    "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'",
+    "&nbsp;": " ", "&lsquo;": "'", "&rsquo;": "'", "&ldquo;": '"',
+    "&rdquo;": '"', "&hellip;": "…",
+}
 
-def log(msg):
-    print(f"[fetch_gk_pyq] {msg}", flush=True)
 
-
-def safe_get_text(el):
-    if el is None:
+def dec(s):
+    if not s:
         return ""
-    return el.get_text(" ", strip=True)
+    for k, v in ENT.items():
+        s = s.replace(k, v)
+    return s
 
 
-def extract_json_from_script(html):
-    """Try to extract embedded JSON data from <script id=\"__NEXT_DATA__\"> or similar."""
-    patterns = [
-        r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>',
-        r'<script[^>]*id="[^"]*state[^"]*"[^>]*>(.*?)</script>',
-        r'window\.__INITIAL_STATE__\s*=\s*(\{.*?\});',
-        r'window\.__NUXT__\s*=\s*(\{.*?\});',
-    ]
-    for pat in patterns:
-        m = re.search(pat, html, re.DOTALL)
-        if m:
-            try:
-                return json.loads(m.group(1))
-            except Exception:
+def strip_tags(s):
+    if not s:
+        return ""
+    return re.sub(r"<[^>]*>", " ", dec(s)).strip()
+
+
+def norm(s):
+    s = strip_tags(s).lower()
+    s = re.sub(r"[^a-z0-9 ]", "", s)
+    return " ".join(s.split())
+
+
+def extract_a(sol_html, options):
+    t = dec(sol_html)
+    m = re.search(r"correct answer is", t, re.I)
+    if not m:
+        return -1
+    seg = t[m.end():]
+    cut = seg.find("</p>")
+    if cut >= 0:
+        seg = seg[:cut]
+    mo = re.search(r"Option\s*(\d+)", seg, re.I)
+    if mo:
+        n = int(mo.group(1))
+        if 1 <= n <= len(options):
+            return n - 1
+    txt = " ".join(strip_tags(seg).split())
+    mm = re.search(r"is\s+(.*?)(?:\.|$)", txt, re.S)
+    cand = mm.group(1).strip() if mm else txt
+    for i, o in enumerate(options):
+        no, nc = norm(o), norm(cand)
+        if no == nc or (no and nc in no) or (nc and no in nc):
+            return i
+    return -1
+
+
+def get_json(url, tries=8):
+    for attempt in range(tries):
+        try:
+            r = SESSION.get(url, timeout=30)
+            if r.status_code == 429:
+                time.sleep(4 + attempt * 5)
                 continue
+            if not r.ok:
+                time.sleep(2)
+                continue
+            j = r.json()
+            if j.get("success"):
+                return j
+        except Exception:
+            time.sleep(2)
     return None
 
 
-def extract_questions_from_page(html, exam_name, year):
-    """Extract question objects from a Testbook test-series HTML page."""
-    questions = []
-    data = extract_json_from_script(html)
+def get_series_sections():
+    url = f"{API_TEST_SERIES}/slug?url=ssc-gk-previous-year-questions&language=English"
+    j = get_json(url)
+    if not j:
+        return []
+    details = (j.get("data") or {}).get("details", {})
+    return details.get("sections", [])
 
-    # Try to find questions in embedded JSON
-    if data:
-        q_list = find_questions_in_json(data)
-        for q in q_list:
-            qo = normalize_question(q, exam_name, year)
-            if qo:
-                questions.append(qo)
-        if questions:
-            return questions
 
-    # Fallback: parse HTML directly
-    soup = BeautifulSoup(html, "html.parser")
-
-    # Look for question cards / blocks
-    candidates = soup.select(
-        ".question-card, .question-box, .ques-card, .q-card, "
-        "[data-testid*='question'], .mcq-question, .question-item"
-    )
-    for el in candidates:
-        q_text = safe_get_text(el.select_one(".question-text, .q-text, .question, h3, h4")) or ""
-        if len(q_text) < 5:
-            continue
-        opts = [safe_get_text(o) for o in el.select(".option, .opt, .choice, label")]
-        if len(opts) < 2:
-            opts = [safe_get_text(o) for o in el.select("input[type='radio'] + label, li")]
-        ans_idx = None
-        for i, o in enumerate(el.select(".correct, .answer, .answer-key, [data-correct='true']")):
-            ans_idx = i
+def get_tests(section_id, subsection_id):
+    tests = []
+    skip = 0
+    limit = 200
+    while True:
+        url = (f"{API_TEST_SERIES}/{SERIES_ID}/tests/details?"
+               f"sectionId={section_id}&subSectionId={subsection_id}"
+               f"&skip={skip}&limit={limit}&testType=all&language=English")
+        j = get_json(url)
+        batch = ((j or {}).get("data") or {}).get("tests", [])
+        for t in batch:
+            tests.append({
+                "id": t.get("id"), "title": t.get("title"),
+                "exam": "", "year": "", "qCount": t.get("questionCount", 0),
+            })
+        if len(batch) < limit:
             break
-        sol = safe_get_text(el.select_one(".solution, .explanation, .answer-text, .ans-text"))
-        qid = el.get("data-qid") or el.get("id") or str(abs(hash(q_text)))
-        questions.append({
-            "qid": f"{exam_name.upper().replace(' ', '-')}-{qid}",
-            "q": q_text,
-            "o": opts[:4] if opts else ["", "", "", ""],
-            "a": ans_idx if ans_idx is not None else 0,
-            "s": sol,
-            "topic": "",
-            "sub": "",
-            "sec": "General Knowledge",
-            "exam": exam_name,
-            "shift": "",
-            "source": "testbook",
-        })
-    return questions
+        skip += limit
+        if skip > 600:
+            break
+    return tests
 
 
-def find_questions_in_json(obj, path=""):
-    """Recursively search JSON for question-like objects."""
-    results = []
-    if isinstance(obj, dict):
-        # Heuristic: object with 'question' or 'q' and 'options' or 'o'
-        keys = set(obj.keys())
-        if ("question" in keys or "q" in keys) and ("options" in keys or "o" in keys or "optionsList" in keys):
-            results.append(obj)
-        for k, v in obj.items():
-            results.extend(find_questions_in_json(v, f"{path}.{k}" if path else k))
-    elif isinstance(obj, list):
-        for i, v in enumerate(obj):
-            results.extend(find_questions_in_json(v, f"{path}[{i}]"))
-    return results
+def collect_all_test_ids(sections):
+    all_tests = []
+    for s in sections:
+        for ss in s.get("subsections", []):
+            tests = get_tests(s.get("id"), ss.get("id"))
+            for t in tests:
+                t["exam"] = s.get("name", "")
+                t["year"] = ss.get("name", "")
+            all_tests.extend(tests)
+            print(f"  {s.get('name')} / {ss.get('name')}: {len(tests)} tests", flush=True)
+    uniq = {t["id"]: t for t in all_tests if t["id"]}
+    return list(uniq.values())
 
 
-def normalize_question(q, exam_name, year):
-    """Normalize a raw question object into official400.json format."""
-    qtext = q.get("question") or q.get("q") or ""
-    if not qtext or len(qtext) < 5:
+def parse_test(t):
+    url = f"{API_NEW}/tests/{t['id']}?auth_code={TOKEN}&language=English"
+    j = get_json(url)
+    out = {}
+    if not j:
+        return out
+    data = j.get("data", {})
+    title = data.get("title") or t.get("title", "")
+    for sec in data.get("sections", []):
+        for q in sec.get("questions", []):
+            if not q or not q.get("_id"):
+                continue
+            en = q.get("en", {})
+            qtext = dec(en.get("value", ""))
+            opts = [dec(o.get("value", "")) for o in en.get("options", [])]
+            if not qtext or len(opts) < 2:
+                continue
+            out[q["_id"]] = {
+                "exam": t.get("exam", ""), "year": t.get("year", ""),
+                "title": title, "q": qtext, "o": opts,
+            }
+    return out
+
+
+def parse_question(qid):
+    url = f"{API_NEW}/questions/{qid}?auth_code={TOKEN}&language=English"
+    j = get_json(url)
+    if not j or not j.get("data"):
         return None
-    opts = q.get("options") or q.get("o") or []
-    if isinstance(opts, dict):
-        opts = [opts.get(k, "") for k in sorted(opts.keys())]
-    opts = [str(o) for o in opts][:4]
-    while len(opts) < 4:
-        opts.append("")
-    ans = q.get("answer", q.get("a", 0))
-    if isinstance(ans, str):
-        # Try to map letter to index
-        letter_map = {"A": 0, "B": 1, "C": 2, "D": 3, "a": 0, "b": 1, "c": 2, "d": 3}
-        ans = letter_map.get(ans.strip().upper(), 0)
-    try:
-        ans = int(ans)
-    except Exception:
-        ans = 0
-    sol = q.get("solution") or q.get("s") or q.get("explanation") or ""
+    en = j["data"].get("en", {})
+    q = dec(en.get("value", ""))
+    o = [dec(x.get("value", "")) for x in en.get("options", [])]
+    sol = en.get("sol", [])
     if isinstance(sol, list):
-        sol = " ".join(str(s) for s in sol)
-    sol = str(sol)
-    qid = q.get("questionId") or q.get("qid") or q.get("id") or str(abs(hash(qtext)))
-    topic = q.get("topic") or q.get("subject") or ""
-    sub = q.get("subtopic") or q.get("sub") or ""
-    return {
-        "paper": exam_name,
-        "year": str(year),
-        "qid": f"{exam_name.upper().replace(' ', '-')}-{qid}",
-        "q": qtext,
-        "o": opts,
-        "a": ans,
-        "s": sol,
-        "topic": topic,
-        "sub": sub,
-        "sec": "General Knowledge",
-        "exam": exam_name,
-        "shift": q.get("shift", ""),
-        "source": "testbook",
-    }
-
-
-def fetch_url(url):
-    try:
-        r = SESSION.get(url, timeout=30)
-        r.raise_for_status()
-        return r.text
-    except Exception as e:
-        log(f"Fetch failed: {url} -> {e}")
-        return ""
-
-
-def discover_test_series(html):
-    """From the listing page, extract test-series links."""
-    soup = BeautifulSoup(html, "html.parser")
-    links = []
-    for a in soup.find_all("a", href=True):
-        href = a["href"]
-        text = a.get_text(" ", strip=True)
-        if "pyst" in href.lower() or "pyt" in href.lower() or "mock" in href.lower() or "pyq" in href.lower():
-            full = urljoin(BASE_URL, href)
-            if full not in [l[1] for l in links]:
-                links.append((text or full, full))
-    return links
-
-
-def load_existing_data():
-    if os.path.exists(OUTPUT_FILE):
-        try:
-            with open(OUTPUT_FILE, "r", encoding="utf-8") as f:
-                return json.load(f)
-        except Exception:
-            pass
-    return []
-
-
-def save_data(data):
-    os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-    log(f"Wrote {len(data)} questions to {OUTPUT_FILE}")
+        sol_text = "\n".join(p.get("value", "") for p in sol if isinstance(p, dict))
+    elif isinstance(sol, str):
+        sol_text = sol
+    else:
+        sol_text = ""
+    s = dec(sol_text)
+    a = extract_a(sol_text, o) if o and s else -1
+    return {"qid": qid, "q": q, "o": o, "a": a, "s": s}
 
 
 def main():
-    force = len(sys.argv) > 1 and sys.argv[1].lower() == "true"
-    existing = load_existing_data()
-    existing_qids = {q["qid"] for q in existing}
+    print("Reading series structure...", flush=True)
+    sections = get_series_sections()
+    tests = collect_all_test_ids(sections)
+    print(f"Total unique tests: {len(tests)}", flush=True)
 
-    log(f"Starting GK PYQ fetch. Existing questions: {len(existing)}")
+    print("Fetching tests (question IDs)...", flush=True)
+    qmeta = {}
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        futs = {ex.submit(parse_test, t): t for t in tests}
+        for i, fut in enumerate(as_completed(futs), 1):
+            for qid, rec in fut.result().items():
+                qmeta.setdefault(qid, rec)
+            if i % 100 == 0:
+                print(f"  tests {i}/{len(tests)}, qids {len(qmeta)}", flush=True)
 
-    # Step 1: Fetch listing page
-    log(f"Fetching listing: {LISTING_URL}")
-    html = fetch_url(LISTING_URL)
-    if not html:
-        log("ERROR: Could not fetch listing page")
-        sys.exit(1)
+    print(f"Fetching {len(qmeta)} question details...", flush=True)
+    details = {}
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        futs = {ex.submit(parse_question, qid): qid for qid in qmeta}
+        for i, fut in enumerate(as_completed(futs), 1):
+            rec = fut.result()
+            if rec:
+                details[rec["qid"]] = rec
+            if i % 500 == 0:
+                print(f"  questions {i}/{len(qmeta)}", flush=True)
 
-    series = discover_test_series(html)
-    log(f"Discovered {len(series)} test series")
-    for name, url in series[:20]:
-        log(f"  - {name}: {url}")
-
-    # Step 2: Fetch each test series
-    new_questions = []
-    for name, url in series:
-        log(f"Processing series: {name}")
-        h = fetch_url(url)
-        if not h:
+    records = []
+    for qid, meta in qmeta.items():
+        d = details.get(qid, {})
+        q = d.get("q") or meta.get("q", "")
+        o = d.get("o") or meta.get("o", [])
+        if not q or len(o) < 2:
             continue
-        qs = extract_questions_from_page(h, name, "2024")
-        log(f"  Found {len(qs)} questions")
-        for q in qs:
-            if q["qid"] not in existing_qids:
-                new_questions.append(q)
-                existing_qids.add(q["qid"])
+        ym = re.search(r"(19|20)\d{2}", str(meta.get("year", "")))
+        year = ym.group(0) if ym else "2026"
+        records.append({
+            "paper": meta.get("title", meta.get("exam", "SSC GK PYQ")),
+            "year": year, "qid": qid, "q": q, "o": o,
+            "a": d.get("a", -1) if d.get("a", -1) >= 0 else 0,
+            "s": d.get("s", ""),
+        })
 
-    # Step 3: Merge and save
-    merged = existing + new_questions
-    save_data(merged)
-    log(f"Total questions: {len(merged)} (new: {len(new_questions)})")
+    os.makedirs(os.path.dirname(OUTPUT), exist_ok=True)
+    with open(OUTPUT, "w", encoding="utf-8") as f:
+        json.dump(records, f, ensure_ascii=False, indent=1)
+    print(f"Wrote {len(records)} questions to {OUTPUT}", flush=True)
 
 
 if __name__ == "__main__":

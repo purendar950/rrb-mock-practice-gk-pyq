@@ -1,0 +1,212 @@
+[
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "657472aa0499af0dfcac7236",
+  "q": "The rockets work on the principle of conservation of  ",
+  "o": [
+   "mass ",
+   "energy ",
+   "momentum ",
+   "velocity"
+  ],
+  "a": 2,
+  "s": "<p><strong>So, the correct option is <u>momentum</u>.</strong></p>\n\n<p><u><strong>Concept</strong></u><strong>:</strong></p>\n\n<p>Sir Isaac Newton has given three laws to describe the motion of an object. These laws are known as Newton's laws of motion.</p>\n\n<p><strong>Newton's First Law Of Motion: </strong></p>\n\n<ul>\n\t<li>A body that continues to its state of rest will remain in uniform speed in a straight line unless and until it is compelled by an external force to change its state of rest or of uniform motion.</li>\n\t<li>Newton's first law recognizes that everybody has some inertia.</li>\n\t<li>Inertia is an intrinsic property of the body by the virtue of which it resists a change in its state of rest or of uniform motion.</li>\n</ul>\n\n<p><span style=\"font-weight: bolder;\">Newton's Second Law Of Motion</span></p>\n\n<ul>\n\t<li>The net force applied to a body is equal to the rate of change of momentum.</li>\n\t<li>For the case of mass, force equals mass times acceleration.</li>\n\t<li> F = m&times;a (Where F = force applied, m = mass, and, a = acceleration)</li>\n</ul>\n\n<p><span style=\"font-weight: bolder;\">Newton's Third Law Of Motion</span></p>\n\n<ul>\n\t<li>It states that for every action there will be an equal and opposite reaction.</li>\n\t<li>i.e. \"when one object exerts a force on the other object, the first object experiences a force which is equal in magnitude in the opposite direction of the force which is exerted\".</li>\n</ul>\n\n<p><u><strong>Explanation</strong></u>:</p>\n\n<ul>\n\t<li>The rockets work on the principle of action and reaction which is one of the illustrations of <strong>Newton's third law of motion.</strong></li>\n\t<li>The hot gases produced by the rapid burning of the fuel rush out of the jet at the bottom of the rocket at a very high speed.</li>\n\t<li>Rocket in other words also works on the <strong>principle of conservation of momentum.</strong></li>\n\t<li>A rocket ejaculates gases in a backward direction which creates momentum of the gases backward and thus by conservation of momentum, the rocket gets momentum in the forward direction making it move forward.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "651d486cc865b8f2c40822b7",
+  "q": "An object falls freely from a height of 16 m towards the ground. The time in which it will strike the ground is",
+  "o": [
+   "0.9 sec",
+   "1.8 sec",
+   "2.3 sec",
+   "3.2 sec"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <strong><u>1.8 sec</u></strong>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<p>The time taken by an object to fall freely under gravity is given by the formula:<strong> t = &radic;(2h/g)</strong></p>\n\n<p>where:</p>\n\n<p>t is the<strong> time taken</strong> to fall<br />\nh is the <strong>height</strong> of the object<br />\ng is the <strong>acceleration due to gravity</strong> (&asymp; 9.8 m/s&sup2;)</p>\n\n<p>In this case, h = 16 m and g = 9.8 m/s&sup2;, so:</p>\n\n<p>t = &radic;(2 * 16 m / 9.8 m/s&sup2;) &asymp; <strong>1.8 s</strong></p>\n\n<p><strong>Therefore, the object will take approximately 1.8 seconds to strike the ground.</strong></p>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "648afc5fb334bf4ae39e7ac4",
+  "q": "Which of the following is the example of a uniform acceleration?",
+  "o": [
+   "The motion of a free falling body",
+   "The motion of a ball rolling down on an inclined plane",
+   "Both (1) and (2)",
+   "None of the above"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is<u><strong> <span data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); \">Both (1) and (2)</span></strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); list-style-type: disc; \">\n\t<li><span style=\"font-weight: 700;\">Circular Motion</span>: \n\n\t<ul>\n <li style=\"text-align: justify;\">Circular motion is a movement of an object along the circumference of a circle or rotation along a circular path.​</li>\n <li style=\"text-align: justify;\"> The force acts continuously at right angles to the velocity of the particle.</li>\n\t</ul>\n\t</li>\n\t<li style=\"text-align: justify;\"><span style=\"font-weight: 700;\">Uniform circular motion</span>: The circular motion in which the speed of the particle remains constant is called uniform circular motion. In a <span style=\"font-weight: 700;\">uniform circular motion</span>, <span style=\"font-weight: 700;\">force</span> supplies the <span style=\"font-weight: 700;\">centripetal</span> <span style=\"font-weight: 700;\">acceleration</span>.</li>\n</ul>\n\n<ul data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); margin-left: 40px; \">\n\t<li style=\"text-align: justify;\">In a <span style=\"font-weight: 700;\">uniform circular motion</span>, a body is experiencing a force in the inward direction.</li>\n</ul>\n\n<p data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); \"><img alt=\"\" src=\"https://storage.googleapis.com/tb-img/production/20/05/F1_J.K_Madhu_19.05.20_D1.png\" style=\"width: 288px; height: 235px;\" /></p>\n\n<p data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); \"><span style=\"font-weight: bolder;\"><u>EXPLANATION</u>:</span></p>\n\n<ul data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); \">\n\t<li style=\"text-align: justify;\">From the above, it is clear that the <strong><span data-darkreader-inline-color=\"\" style=\"color: (33, 37, 41); \">motion of a free falling body</span><span style=\"font-weight: bolder;\"> </span>is</strong> an example of <span style=\"font-weight: bolder;\">uniform circular motion</span>. Therefore option 1 is correct.</li>\n\t<li style=\"text-align: justify;\">For a ball rolling down an inclined plane (again ignoring air resistance and assuming a smooth surface), the component of gravitational force acting along the inclined plane causes the ball to accelerate down the slope at a constant rate.<strong> This is because the component of gravitational force in the direction of the slope (which is what causes the acceleration) remains constant if the slope of the incline and gravitational force are constant. This situation also exemplifies uniform acceleration.</strong></li>\n</ul>"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "646f83eb3024ba2a6ed48676",
+  "q": "If the athlete takes 60 seconds to go once around the circular path of radius 70 m, the velocity is ________ m/s.",
+  "o": [
+   "5.33",
+   "6.33",
+   "7.33",
+   "8.33"
+  ],
+  "a": 2,
+  "s": "<p><u><strong>Concept:</strong></u></p>\n\n<p>Linear velocity in a circular motion:<br />\n<span class=\"math-tex\">\\(v =\\frac{2{\\pi}r}{t}\\)</span></p>\n\n<p>v = velocity, r = the radius of the circular path, and t = the time taken to complete one revolution.</p>\n\n<p><u><strong>Calculation:<br />\nGiven:</strong></u></p>\n\n<p>The radius of the circular path (r) = 70 m<br />\nTime is taken to go once around the circular path (t) = 60 seconds</p>\n\n<p>Substituting these values into the formula, we get:<br />\n<span class=\"math-tex\">\\(v =\\frac{2\\times{\\pi}\\times70}{60}\\)</span><br />\n<strong>v= 7.33 m/s</strong></p>\n\n<p><strong>Therefore, the velocity of the athlete is approximately 7.33 m/s.</strong></p>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "646f83bb98d3b55fcfc89b38",
+  "q": "A car is of mass 800 kg, is moving with a velocity of 144 km/h and the force exerted by the brakes to stop this car is 8 kN. Find the time taken to stop this car.",
+  "o": [
+   "2 seconds",
+   "3 seconds",
+   "4 seconds",
+   "8 seconds"
+  ],
+  "a": 2,
+  "s": "<u><strong>Calculation:<br />\nGiven:</strong></u><br />\nMass of the car (m) = 800 kg<br />\nInitial velocity of the car (u) = 144 km/h = 144 &times; (1000/3600) m/s = 40 m/s<br />\nForce exerted by the brakes (F) = 8 kN = 8 * 1000 N = 8000 N\n<p>We need to find the time taken to stop the car (t).</p>\n\n<p>First, let's calculate the deceleration (a) using Newton's second law:</p>\n\n<p><strong>F = m &times; a</strong><br />\n8000  = 800 &times;  a<br />\na = <span class=\"math-tex\">\\(\\frac{8000}{ 800} \\)</span><br />\n<strong>a = 10 m/s<sup>2</sup></strong><br />\nNow, we  can use the kinematic equation to find the time taken to stop the car:<br />\n<strong>v = u + at</strong><br />\nHere, v is the final velocity, which is 0 m/s since the car stops. We know u = 40 m/s, a = -10 m/s^2 (negative because it's deceleration), and we need to solve for t.</p>\n\n<p>0 = 40 m/s + (-10)&times;  t<br />\nRearranging the equation:<br />\n10 &times;  t = 40<br />\nt = <span class=\"math-tex\">\\(\\frac{40}{ 10} \\)</span><br />\n<strong>t = 4 s<br />\nTherefore, the car takes 4 seconds to stop.</strong></p>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "6456077c18e08abde2f2057d",
+  "q": "If u and v are the initial and final velocities and s is the distance covered in time t, then which of the following equations is correct ?",
+  "o": [
+   "v<sup>2</sup> = u<sup>2</sup> + 2as",
+   "s + ut = 0.5at<sup>2</sup>",
+   "v + at = u",
+   "v<sup>2</sup> = u<sup>2 </sup>- 2as"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is<strong> <u><span style=\"color: rgb(33, 37, 41);\">v</span><span style=\"position: relative;  line-height: 0; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">2</span><span style=\"color: rgb(33, 37, 41);\"> = u</span><span style=\"position: relative;  line-height: 0; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">2</span><span style=\"color: rgb(33, 37, 41);\"> + 2as.</span></u></strong></p>\n\n<p><u><span style=\"color: rgb(33, 37, 41);\"><span style=\"display: flex;gap: 6px;align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></span></u></p>\n\n<p>The correct equation is:</p>\n\n<p><strong>v<sup>2</sup> = u<sup>2</sup> + 2as.</strong><br />\nThis equation is known as the equation of motion for uniformly accelerated linear motion and relates:</p>\n\n<p>final velocity = v,</p>\n\n<p>initial velocity =u,</p>\n\n<p>acceleration = a,</p>\n\n<p>and distance covered = s in time (t).</p>\n\n<p>It quantifies the change in velocity of an object in terms of its initial velocity, acceleration, and the distance it travels.</p>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "644e6344d33ceda03a6d17b6",
+  "q": "A particle is performing a uniform circular motion. Which is the WRONG statement regarding its motion?",
+  "o": [
+   "The acceleration vector is tangential to the circle",
+   "The acceleration vector is directed towards the center of the circle",
+   "The velocity and acceleration vectors are perpendicular to each other ",
+   "The velocity vector is tangential to the circle"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is The acceleration vector is tangential to the circle</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /> <strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Uniform motion is the type of motion where a moving object traces equal distances in equal intervals of time.\n\t<ul>\n\t\t<li>​Since the distance and time intervals are the same, speed is constant in uniform motion.</li>\n\t</ul>\n\t</li>\n\t<li>Uniform circular motion is where a moving object traces a circular path with constant speed.\n\t<ul>\n\t\t<li>​A circle is assumed to be a polygon with infinitely many sides such that each side approximates a point.</li>\n\t\t<li>So, if the object moving on a circular path undergoes a change in direction at every point.</li>\n\t\t<li>Since direction changes and speed remains constant, velocity is varying.</li>\n\t\t<li>The acceleration vector is not tangential but is directed toward the center of the circle. This is also known as centripetal acceleration.</li>\n\t\t<li>The velocity and acceleration vectors are indeed perpendicular to each other in a uniform circular motion.</li>\n\t\t<li>The velocity vector is tangential to the circle in a uniform circular motion.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/20/05/F1_J.K_Madhu_19.05.20_D1.png\" /></p>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "641d3ca2dd0518958dbe3cec",
+  "q": "An object which is undergoing uniform circular motion has________.",
+  "o": [
+   "zero acceleration",
+   "constant acceleration",
+   "constant velocity",
+   "constant speed"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is option 4 i.e<strong> constant speed</strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span> </p>\n\n<ul>\n\t<li>For the uniform circular motion to be there, uniform speed is required.</li>\n\t<li>The reason why we don't use velocity over speed is the fact that velocity is direction based, whereas speed means the movement of an object at a certain rate and is thus taken into account direction.</li>\n\t<li>And in the given question, since the direction is constantly changing, we would use speed.</li>\n\t<li> </li>\n</ul>\n\n<p><img alt=\"\" src=\"https://storage.googleapis.com/tb-img/production/20/05/F1_J.S_14.5.20_Pallavi_D6.png\" /></p>\n\n<ul>\n\t<li>The distance is not always equal to the displacement in a uniform circular motion.</li>\n\t<li>In a uniform circular motion, an object moves along a circular path with uniform speed.</li>\n\t<li>Due to a circular path traveled the distance will be greater than zero but the displacement can or cannot be zero.</li>\n\t<li>The displacement in UCM is called as angular displacement.</li>\n\t<li>Velocity is always perpendicular to the radius.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "63ef754f4f5466ff42a4ccfa",
+  "q": "If the velocity of the body is 4 m/s and its Mass 12 kg. Find the Momentum?",
+  "o": [
+   "42 kg m/s",
+   "46 kg m/s",
+   "48 kg m/s",
+   "40 kg m/s"
+  ],
+  "a": 2,
+  "s": "<p style=\"\"><u><span style=\"font-weight: 700;\">Concept</span></u>:</p>\n\n<ul style=\"\">\n\t<li><span style=\"font-weight: 700;\">Momentum </span>is the quantity of motion of a moving body, measured as a product of its mass and velocity.\n\n\t<ul>\n\t\t<li>It is also described as <span style=\"font-weight: 700;\">Linear Momentum</span>.</li>\n\t\t<li><span style=\"font-weight: 700;\">Momentum </span>is directly proportional to the object's mass and also its velocity.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p style=\"\">The<span style=\"font-weight: 700;\"> linear momentum (p)</span> is given by:</p>\n\n<p style=\"\">p = mv</p>\n\n<p><span style=\"font-weight: 700;\">Law of Conservation of Linear Momentum:</span></p>\n\n<ul style=\"\">\n\t<li>When no external force acts on a system of several interacting particles, the total linear momentum of the system is conserved.</li>\n\t<li>The <span style=\"font-weight: 700;\">total linear momentum</span> is the vector sum of the linear momenta of all the particles of the system.</li>\n</ul>\n\n<p><u><strong>Calculation:</strong></u></p>\n\n<p><u><strong>Given:</strong></u></p>\n\n<p>v = 4 m/s, m = 12 kg</p>\n\n<p style=\"\">The<span style=\"font-weight: 700;\"> linear momentum (p)</span> is given by:</p>\n\n<p style=\"\">p = mv</p>\n\n<p style=\"\"><strong>p = 12 &times; 4 = <span style=\"\">48 kg m/s</span></strong></p>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "63b650986efadac5613761ed",
+  "q": "The wire of resistance 'R' is cut into 'm' equal parts. These parts are then connected in parallel with each other. The effective resistance of the combination is:",
+  "o": [
+   "R/m<sup>2</sup>",
+   "R/m",
+   "m/R<sup>2</sup>",
+   "mR"
+  ],
+  "a": 1,
+  "s": "<p><u><strong>Concept:</strong></u></p>\n\n<p><b>Resistance:</b></p>\n\n<ul>\n\t<li>Resistance is the property of the substance to resist the flow of electric current through it.</li>\n\t<li>In the conductor, Resistance, <span class=\"math-tex\">\\(R=ρ\\frac{l}{A}\\)</span>, where, &rho; = resistivity, l = length, A = cross-sectional area</li>\n</ul>\n\n<p><strong>There are two types of combinations of resistance. </strong></p>\n\n<ul>\n\t<li><strong>Series combination-</strong> In this type of combination, resistors are usually connected in a sequential manner one after another. The current through each resistor is the same.\n\n\t<ul>\n\t\t<li>R<sub>eq</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub> + - - -</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><img src=\"https://storage.googleapis.com/tb-img/production/21/05/F1_JItendra.K_11-05-21_Savita_D6.png\" /></p>\n\n<ul>\n\t<li><strong>Parallel-</strong> In this type of connection, the resistors are usually connected on parallel wires originating from a common point. In this case, the voltage through each resistor is the same.\n\n\t<ul>\n\t\t<li><span class=\"math-tex\">\\(\\frac {1}{R_{eq}}=\\frac 1{R_1}+\\frac 1{R_2}+\\frac 1{R_3} +--\\)</span>+....</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><img src=\"https://storage.googleapis.com/tb-img/production/21/05/F1_JItendra.K_11-05-21_Savita_D7.png\" /></p>\n\n<p><u><strong>Calculation:</strong></u></p>\n\n<p><u><strong>Calculation:</strong></u></p>\n\n<p>Given,</p>\n\n<p>Resistance of the original wire, R = R</p>\n\n<p>The wire is divided into m equal parts. Resistance of each part,</p>\n\n<p><span class=\"math-tex\">\\(R_{\\text{part}} = \\frac{R}{m}\\)</span></p>\n\n<p>All m parts are connected in parallel. The effective resistance for parallel combination is given by,</p>\n\n<p><span class=\"math-tex\">\\(\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_{\\text{part}}} + \\frac{1}{R_{\\text{part}}} + \\ldots + m \\text{ terms}\\)</span></p>\n\n<p><span class=\"math-tex\">\\(\\frac{1}{R_{\\text{eq}}} = m \\times \\frac{1}{\\left(\\frac{R}{m}\\right)} = \\frac{m^2}{R}\\)</span></p>\n\n<p>Hence, the effective resistance is:</p>\n\n<p><span class=\"math-tex\">\\(R_{\\text{eq}} = \\frac{R}{m^2}\\)</span></p>\n\n<p><strong>&there4; The effective resistance of the combination is <span class=\"math-tex\">\\(R_{\\text{eq}} = \\frac{R}{m^2}\\)</span><span style=\"\">.</span></strong></p>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "63a2b65df4ac1d1695105f40",
+  "q": "When you double the speed of a car, it takes ________ times more distance to stop it.",
+  "o": [
+   "two",
+   "<span style=\"\">three</span>",
+   "<span style=\"\">four</span>",
+   "<span style=\"\">one</span>"
+  ],
+  "a": 2,
+  "s": "<p>Let us suppose the initial velocity (u) and the final velocity (v) of a car. So here v = 0 the vehicle stops.</p>\n\n<p>By 3<sup>rd</sup> law of equation of motion,</p>\n\n<p>v<sup>2</sup> - u<sup>2</sup> = 2aS<sub>1</sub></p>\n\n<p>0 - u<sup>2</sup> = 2aS<sub>1</sub></p>\n\n<p>S<sub>1</sub> = <span class=\"math-tex\">\\(\\rm \\frac{-u^2}{2a}\\)</span>      ...... (i)</p>\n\n<p>When the initial velocity is doubled then u = 2u</p>\n\n<p><span style=\"\">v</span><span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">2</span><span style=\"\"> - u</span><span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">2</span><span style=\"\"> = 2aS<sub>2</sub></span></p>\n\n<p><span style=\"\">2aS<sub>2</sub> = -(2u)<sup>2</sup></span></p>\n\n<p><span style=\"\">S<sub>2</sub> = <span class=\"math-tex\">\\(\\rm \\frac{-4u^2}{2a}\\)</span>      .......(ii)</span></p>\n\n<p><span style=\"\">From equation (i) and equation (ii)</span></p>\n\n<p><span style=\"\"><span class=\"math-tex\">\\(\\rm \\frac{S_1}{S_2}=\\left(\\frac{-u^2/2a}{-4u^2/2a}\\right)\\)</span></span></p>\n\n<p><span style=\"\"><span class=\"math-tex\">\\(\\rm \\frac{S_1}{S_2}=\\frac{1}{4}\\)</span></span></p>\n\n<p><span style=\"\">S<sub>2</sub> = 4S<sub>1</sub></span></p>\n\n<p>Hence, when we double the speed of a car, the stopping distance increases by a factor of four. </p>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "637e5eab9ce6767af9eda2b0",
+  "q": "Which of the following is an example of an oscillatory motion?",
+  "o": [
+   "Moving of an object in a straight line",
+   "Moving of a bus in a circular path",
+   "To and fro motion of a simple pendulum",
+   "Dropping of an object from a height"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong><span style=\"\">To and fro motion of a simple pendulum.</span></strong></u></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span><strong><span style=\"\">Oscillatory motion</span></strong></p>\n\n<ul>\n\t<li><strong><span style=\"\">​</span></strong>The<strong> to-and-fro </strong>movement of an object from its mean position is referred to as oscillatory motion.</li>\n\t<li>In a perfect world, the object would be able to oscillate indefinitely without encountering any<strong> friction</strong>; however, in the real world, this is not possible, and the object must come to an<strong> equilibrium.</strong></li>\n\t<li><strong>Examples</strong> of oscillatory motion are as follows:\n\t<ul>\n\t\t<li>Oscillation of <strong>simple pendulum</strong></li>\n\t\t<li><strong>Vibrating strings</strong> of musical instruments are a mechanical example of oscillatory motion</li>\n\t\t<li>Movement of <strong>spring</strong></li>\n\t\t<li><strong>Alternating current</strong> is an electrical example of oscillatory motion</li>\n\t\t<li>A series of oscillations are seen in<strong> the cosmological model</strong></li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span><strong>Simple Harmonic Motion</strong></p>\n\n<ul>\n\t<li>A type of oscillatory motion known as simple harmonic motion (SHM) is defined as a particle moving along a<strong> straight line</strong> at an acceleration that is<strong> inversely proportional </strong>to the distance from a fixed point on the line.</li>\n\t<li>A <strong>restoring force</strong> that complies with <strong>Hooke's law</strong> is required to bring any simple mechanical harmonic system (such as the weight hanging from the spring to the wall) back to its <strong>equilibrium position.</strong></li>\n\t<li>There are two types of <strong>Simple Harmonic Motion (SHM):</strong>\n\t<ul>\n\t\t<li style=\"list-style-type: disc; margin-bottom: 5px;\"><strong>Linear SHM</strong>: Simple harmonic motion is referred to as linear when a particle moves in a <strong>straight line</strong> around a fixed point (called equilibrium position).</li>\n\t\t<li style=\"list-style-type: disc; margin-bottom: 5px;\"><strong>Angular SHM</strong>: An angular simple harmonic motion occurs when a system moves <strong>long and angularly</strong> with respect to a fixed axis.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "6379188f6c4a96e3765c989d",
+  "q": "The forces between two bodies are always equal and opposite. This idea is stated in the form of Newton's:",
+  "o": [
+   "second law of motion",
+   "third law of motion",
+   "first and second law of motion",
+   "first law of motion"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong><span style=\"\">third law of motion</span></strong></u></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><span style=\"\">Newton's laws give the relation between the moving object and the forces acting on it.</span></li>\n\t<li><strong><span style=\"\">Newton's third law states that for every action, there will be an equal and opposite reaction and it is also known as the law of action and reaction. Hence option 2 is correct.</span></strong>\n\t<ul>\n\t\t<li><span style=\"\">For example, when a bullet is fired from a gun, the gun exerts a force on the bullet in the forward direction.</span></li>\n\t</ul>\n\t</li>\n\t<li><strong>Newton's second law of motion states that the rate of change of momentum of an object is proportional to the applied force in the direction of the force.</strong>\n\t<ul>\n\t\t<li>That means F &prop; Rate of change of momentum.</li>\n\t\t<li>Or,<strong> F = ma, where m is the mass of the body and a is the acceleration.</strong></li>\n\t</ul>\n\t</li>\n\t<li>A fielder moving his hand backwards while catching the ball is an example of Newton's second law.</li>\n</ul>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></span></p>\n\n<ul>\n\t<li><strong><span style=\"\">Newton's first law states that a body is in a rest state along a straight line until an external force acted on it.</span></strong>\n\n\t<ul>\n\t\t<li><strong><span style=\"\">​This is also known as the law of Inertia.</span></strong></li>\n\t</ul>\n\t</li>\n\t<li><span style=\"\">A person standing on a bus falls backwards when the bus starts moving suddenly is one of the examples.</span></li>\n\t<li><strong><span style=\"\">The property of an object to resist any change in its state of motion along a straight line is called Inertia.</span></strong></li>\n\t<li><span style=\"\">The momentum of a moving body is equal to the product of its mass and its velocity and its SI unit is kg m/s.</span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "63767539c64277f21b3df81b",
+  "q": "<span style=\"\">If the initial velocity of a car is 5 m/s, and the final velocity is 10 m/s in 5 s, then the acceleration is ________.</span>",
+  "o": [
+   "<span style=\"\">0.1 m/s</span><span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">2</span>",
+   "<span style=\"\">1 </span><span style=\"\">m/s</span><span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">2</span>",
+   "<span style=\"\">5 </span><span style=\"\">m/s</span><span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">2</span>",
+   "<span style=\"\">10 </span><span style=\"\">m/s</span><span style=\" line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">2</span>"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>1 m/s<sup>2</sup>.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Given, </strong>\n\n\t<ul>\n\t\t<li>Initial Velocity = 5 m/s</li>\n\t\t<li>Final Velocity = 10 m/s</li>\n\t\t<li>Time = 5 s</li>\n\t</ul>\n\t</li>\n\t<li>Acceleration= final velocity(v) - initial velocity(u) /time</li>\n\t<li>Acceleration = (10 - 5)/5</li>\n\t<li>Acceleration = 1 m/s<sup>2</sup></li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Initial Velocity:</strong>\n\n\t<ul>\n\t\t<li>Initial Velocity is the velocity at time interval t = 0 and it is represented by u.</li>\n\t\t<li>It is the velocity at which the motion starts.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Final Velocity:</strong>\n\t<ul>\n\t\t<li>The final velocity (v) of an object equals the initial velocity (u) of that object plus acceleration (a) of the object times the elapsed time (t) from u to v. </li>\n\t</ul>\n\t</li>\n\t<li><strong>Acceleration:</strong>\n\t<ul>\n\t\t<li>An object is said to accelerate if there is a change in its speed.</li>\n\t\t<li>A change in the velocity of an object can be an increase or decrease in velocity or a change in direction of motion.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 42] CT 2: Physics (Motion)",
+  "year": "2026",
+  "qid": "637477083524217828e5bdb8",
+  "q": "The rate of change of displacement is called:",
+  "o": [
+   "Velocity",
+   "Speed",
+   "Distance",
+   "Acceleration"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Velocity</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>When a body moves from one position to another position, the shortest distance (straight line between the two positions) is called Displacement.\n\t<ul>\n\t\t<li>It is a vector quantity and its unit is meter.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Velocity is the rate of change of displacement of a body and it is a vector quantity. Hence option 1 is correct.</strong>\n\t<ul>\n\t\t<li>So, the formula of velocity is <span class=\"math-tex\">\\(V = Displacement/Time\\)</span>  and the SI unit is m/s.</li>\n\t</ul>\n\t</li>\n\t<li><strong>The magnitude of the velocity of an object is always equal to or less than its speed.</strong></li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>Speed is the rate of change of position of an object in any direction.\n\t<ul>\n\t\t<li>It is a scalar quantity and its SI unit is m/s.</li>\n\t\t<li>The formula of Speed is, S = Distance travelled (s)/Time taken (t).</li>\n\t</ul>\n\t</li>\n\t<li>The distance is the actual length of the path covered by a moving body irrespective of the direction.</li>\n\t<li><strong>Acceleration is the rate of change of velocity of a body and it is a vector quantity.</strong>\n\t<ul>\n\t\t<li>Its formula is given by, <span style=\"font-size:18px;\"><strong><span class=\"math-tex\">\\(a = \\frac{\\mathbf{Final Velocity- Initial Velocity}}{t}\\)</span></strong></span></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ }
+]

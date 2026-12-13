@@ -1,73 +1,79 @@
 # rrb-mock-practice-gk-pyq
-SSC GK PYQ Mock Test Series — Questions, Answers & Solutions for rrb-mock-practice website.
 
-## What this repo does
-Automatically fetches GK (General Knowledge & General Awareness) Previous Year Questions from Testbook's SSC GK PYQ Mock Test Series and syncs them to your **rrb-mock-practice** website as structured JSON.
+SSC GK PYQ data for the **rrb-mock-practice** website, sourced from Testbook's
+**SSC GK PYP Mock Test Series (20k+ Questions)**.
 
-## Data format (matches `official400.json`)
+## Source structure (verified from the Testbook API)
+
+The test series `636cfd4913310b7bde6fe9f9` contains **16 exam sections / 2621 tests**
+with questions for these exams and years:
+
+| Exam | Years |
+|------|-------|
+| SSC CHSL PYST (New Pattern) | 2025, 2024, 2023, 2022-23, 2022, 2021, 2020, 2019, 2018 |
+| SSC CGL PYST | 2026, 2025, 2024, 2023, 2022, 2021-22, 2021, 2020, 2019, 2017 |
+| Delhi Police Constable PYST | 2025, 2023 (Executive), 2020, 2017 |
+| SSC CPO PYST (New Pattern) | 2025, 2024, 2023, 2022, 2020, 2019, 2017 |
+| SSC Stenographer PYST | 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2017 |
+| DP Head Constable (AWO/TPO) PYST | 2022 |
+| 75 Days Hard Challenge | Test |
+| PYCT | History, Geography, Polity, Economy, Arts & Culture, General Science, Miscellaneous |
+| SSC GD PYST | 2026, 2025, 2024, 2023, 2021, 2019 |
+| SSC MTS PYST | 2025, 2024, 2023 (September), 2023, 2022, 2021, 2019, 2017 |
+| SSC JE PYST | PYCT, 2024 |
+| SSC CGL PYST (Tier II) | 2023-2026 |
+| SSC Selection Post PYST | Matriculation, 10+2 (Higher Secondary), Graduation and Above |
+| DP Head Constable | 2025, 2022 |
+| SSC CPO PYST (Old Pattern) | 2024, 2023, 2022, 2020, 2019, 2017 |
+| SSC CHSL PYST (Old Pattern) | 2025, 2024, 2023, 2022-23, 2022, 2021, 2020, 2019, 2018 |
+
+## Data format
+
+`data/gk_pyq.json` matches the `official400.json` schema used by rrb-mock-practice:
+
 ```json
 {
-  "paper": "SSC CGL 2024 Tier 1",
-  "year": "2024",
-  "qid": "SSC-CGL-24-T1-GK-001",
-  "q": "Which article of the Indian Constitution deals with...?",
-  "o": ["Option A", "Option B", "Option C", "Option D"],
-  "a": 0,
-  "s": "<p><strong>Correct Answer:</strong> Option A ...</p>",
-  "topic": "Polity",
-  "sub": "Indian Constitution",
-  "sec": "General Knowledge",
-  "exam": "SSC CGL",
-  "shift": "Shift 1",
-  "source": "testbook"
+  "paper": "PYST 1 - SSC CHSL 2025 - General Awareness (Held On: 12 Nov, 2025 Shift 2)",
+  "year": "2025",
+  "qid": "69428089f125608711ba7903",
+  "q": "Which of the following ...?",
+  "o": ["Option 1", "Option 2", "Option 3", "Option 4"],
+  "a": 2,
+  "s": "<p>The correct answer is ...</p>"
 }
 ```
 
-## Folders
-| Folder | Purpose |
-|--------|---------|
-| `data/` | Generated `gk_pyq.json` — all fetched questions |
-| `scripts/` | Python fetch & sync scripts |
-| `.github/workflows/` | Auto-sync on schedule + manual trigger |
+`a` is the 0-based index of the correct option in `o`.
 
-## Setup (one-time)
+## How the data is fetched
 
-```bash
-# 1. Clone this repo
-git clone https://github.com/purendar950/rrb-mock-practice-gk-pyq.git
-cd rrb-mock-practice-gk-pyq
+Testbook has no public question API. The pipeline:
 
-# 2. Install Python deps
-pip install requests beautifulsoup4 lxml
+1. Reads `tb_token` from a logged-in browser profile (Playwright with persisted
+   login), or from the `TESTBOOK_TOKEN` environment variable.
+2. Calls `api.testbook.com/api/v2/test-series/slug?url=ssc-gk-previous-year-questions`
+   to enumerate all 16 exam sections and their year subsections.
+3. Calls `api.testbook.com/api/v2/test-series/{id}/tests/details` (paginated) for
+   every subsection to collect all 2621 test IDs.
+4. Calls `api-new.testbook.com/api/v2/tests/<id>` for each test to collect the
+   question IDs, question text and options.
+5. Calls `api-new.testbook.com/api/v2/questions/<qid>` for each unique question
+   to get the English solution HTML, then parses the correct answer from it.
 
-# 3. Run the fetcher locally (optional)
-python scripts/fetch_gk_pyq.py
-
-# 4. Push to trigger GitHub Actions
-git add -A && git commit -m "Initial GK PYQ data" && git push
-```
+See `scripts/fetch_gk_pyq.py` for the implementation.
 
 ## Auto-sync
-GitHub Actions runs daily at 02:00 UTC and on every push. It:
-1. Runs `scripts/fetch_gk_pyq.py` to scrape Testbook GK PYQs
-2. Commits new questions to `data/gk_pyq.json`
-3. Triggers a dispatch to `purendar950/rrb-mock-practice` to rebuild
 
-## Connect to rrb-mock-practice website
-Add this to your `rrb-mock-practice` repo's GitHub Actions or build step:
+`.github/workflows/sync_gk_pq.yml` runs daily and on manual trigger. It needs a
+`TESTBOOK_TOKEN` repository secret. It regenerates `data/gk_pyq.json` and commits
+the changes.
 
-```yaml
-- name: Fetch GK PYQ data
-  run: |
-    curl -L -o data/gk_pyq.json \
-      https://raw.githubusercontent.com/purendar950/rrb-mock-practice-gk-pyq/main/data/gk_pyq.json
-```
+## Website integration
 
-Then load `data/gk_pyq.json` in your frontend the same way you load `official400.json`.
-
-## Limitations
-Testbook does not expose a public API that returns question text/options/solutions. The fetch script navigates Testbook's test-series pages and extracts questions from the rendered HTML. If Testbook changes their DOM or adds CAPTCHA, the script may need updating — check GitHub Actions logs for failures.
+The website (rrb-mock-practice) loads `data-ssc-chapter-gk-testbook.js` in
+`ensureGkBanks()` and merges its quizzes/qbank into `window.MMH_SSC_CHAPTER_GK`,
+so all PYQs appear under SSC → GK Practice with per-exam/per-year chapters.
 
 ## License
+
 MIT — for educational exam preparation use.
-```

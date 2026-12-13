@@ -33,8 +33,10 @@ jobs:
 
       - name: Run GK PYQ fetch
         id: fetch
+        env:
+          TESTBOOK_TOKEN: ${{ secrets.TESTBOOK_TOKEN }}
         run: |
-          python scripts/fetch_gk_pyq.py ${{ github.event.inputs.force || 'false' }}
+          python scripts/fetch_gk_pyq.py
 
       - name: Commit and push if changed
         run: |

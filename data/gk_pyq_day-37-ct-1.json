@@ -1,0 +1,198 @@
+[
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "660a7251dfc51a01b6f04c66",
+  "q": "What is called the reaction in which oxidation and reduction occurs simultaneously?",
+  "o": [
+   "Redox",
+   "Exothermic",
+   "Endothermic",
+   "Coupling"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Redox</strong></u>.</p>\n\n<ul>\n\t<li><u><strong>An oxidation-reduction (redox) reaction is a type of chemical reaction that involves the transfer of electrons between two species</strong></u>.</li>\n\t<li>This transfer of electrons can be identified by observing the changes in the oxidation states of the reacting species.</li>\n\t<li style=\"\"><u style=\"\"><span style=\"font-weight: 700;\">Redox reaction is the reaction in which oxidation and reduction occur simultaneously</span></u>.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>Oxidation is the gain of oxygen and Reduction is the loss of oxygen.</li>\n\t<li>Redox reactions are common and vital to some of the basic functions of life, including photosynthesis, respiration, combustion, and corrosion or rusting.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Types of Redox Reactions:</strong> There are different types of redox reactions are:\n\n\t<ul>\n\t\t<li>Combination reactions</li>\n\t\t<li>Decomposition reactions</li>\n\t\t<li>Displacement reactions</li>\n\t\t<li>Disproportionation reactions</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "65ccbcb6538ca020934b963b",
+  "q": "Which of the following compounds show maximum hydrogen bonding?",
+  "o": [
+   "HF",
+   "H<sub>2</sub>O",
+   "NH<sub>3</sub>",
+   "CH<sub>3</sub>OH"
+  ],
+  "a": 2,
+  "s": "<p><u><strong>Concept:</strong></u></p>\n\n<p><strong>HYDROGEN BONDING </strong></p>\n\n<ul>\n\t<li>Hydrogen bond is a special type of dipole-dipole interaction that exist between a hydrogen atom and an electronegative atom such as nitrogen, oxygen, Fluorine etc.</li>\n</ul>\n\n<p>Hydrogen bond formed between two water molecules is shown below,</p>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/07/F1_Utkarsh_Madhu_07.07.21_D7.png\" style=\"width: 198px; height: 89px;\" /></p>\n\n<p><u><strong>Explanation:</strong></u></p>\n\n<ul>\n\t<li>For the formation of Hydrogen bond, we need an <strong>H-bond donor</strong>(Lone pairs of electrons)  and an <strong>H-bond acceptor</strong>(H-atom).</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/07/F1_Utkarsh_Madhu_07.07.21_D8.png\" style=\"width: 165px; height: 157px;\" /></p>\n\n<ul>\n\t<li>In the case of <strong>HF</strong> molecule, there is only one H-atom (acceptor) and three lone pairs of electrons on F. Since because of the limiting factor HF can form only <strong>two hydrogen bonds is possible per HFmolecule</strong>. </li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/07/F1_Utkarsh_Madhu_07.07.21_D9.png\" style=\"width: 360px; height: 111px;\" /></p>\n\n<ul>\n\t<li>In <strong>NH<sub>3</sub></strong> there are three hydrogen atoms are present as H-bond acceptors, but only one lone pair is present as an H-bond donor. Due to this limiting factor, a maximum of <strong>two hydrogen bonds are possible per NH<sub>3</sub> molecule</strong>.</li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/07/F1_Utkarsh_Madhu_07.07.21_D10.png\" style=\"width: 385px; height: 109px;\" /></p>\n\n<ul>\n\t<li>In <strong>CH<sub>3</sub>OH</strong> there is one H-bond acceptor and two lone pairs as H-bond donors. Due to this limiting factor, <strong>two hydrogen bonds are possible per CH<sub>3</sub>OH molecule</strong>.</li>\n</ul>\n\n<p> <img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/07/F1_Utkarsh_Madhu_07.07.21_D11.png\" style=\"width: 231px; height: 240px;\" /></p>\n\n<ul>\n\t<li>In the case of <strong>H<sub>2</sub>O</strong>,  there are two H-bond acceptors and two H-bond donors. Due to this perfect balance, the formation of <strong>four hydrogen bonds possible per H<sub>2</sub>O molecule. </strong></li>\n</ul>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/07/F1_Utkarsh_Madhu_07.07.21_D12.png\" style=\"width: 370px; height: 245px;\" /></p>\n\n<p>So, Among the given compounds,<strong>H<sub>2</sub>O show maximum hydrogen bonding.</strong></p>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "659a800eaaa6623a496ff648",
+  "q": "Which one of the following is also called Stranger Gas ?",
+  "o": [
+   "Argon",
+   "Neon",
+   "Xenon",
+   "Nitrous oxide"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>Xenon</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul style=\"color:  (33, 37, 41);\">\n\t<li><span style=\"font-weight: 700;\">Xenon</span>(Xe) gas is also known as <span style=\"font-weight: 700;\">stranger gas.</span></li>\n\t<li>It is called '<span style=\"font-weight: 700;\">STRANGER GAS</span>' because the word 'XENON' means 'STRANGE' in Greek.</li>\n\t<li>It was discovered by<span style=\"font-weight: 700;\"> William Ramsay and Morris Travers </span>in<span style=\"font-weight: 700;\"> 1898.</span></li>\n\t<li>It is more than 4.5 times heavier than air.</li>\n\t<li>xenon is colorless, odorless, and tasteless.</li>\n\t<li>It is used in instruments for <span style=\"font-weight: 700;\">radiation detection</span>.</li>\n</ul>\n\n<p style=\"color:  (33, 37, 41);\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span> </span></p>\n\n<ul style=\"color:  (33, 37, 41);\">\n\t<li><span style=\"font-weight: 700;\">Noble Gases:</span>\n\n\t<ul>\n\t\t<li>Noble gases are a group of <span style=\"font-weight: 700;\">chemical elements</span> that <span style=\"font-weight: 700;\">do not interact with other elements in a manner</span>.</li>\n\t\t<li>Generally, because their <span style=\"font-weight: 700;\">electron orbits are complete</span> and <span style=\"font-weight: 700;\">filled with electrons</span>.</li>\n\t\t<li><span style=\"font-weight: 700;\">​Helium, Neon, Argon, Krypton, Xenon, and Radon </span>are<span style=\"font-weight: 700;\"> </span>Noble gases.</li>\n\t\t<li>These elements are in the <span style=\"font-weight: 700;\">eighteenth groups</span> of the <span style=\"font-weight: 700;\">periodic table.</span></li>\n\t\t<li>Noble gases contain <span style=\"font-weight: 700;\">0.93%</span> of the <span style=\"font-weight: 700;\">atmospheric volume</span> and <span style=\"font-weight: 700;\">1.29% of its mass.​</span></li>\n\t</ul>\n\t</li>\n\t<li><span style=\"font-weight: 700;\">Properties of Noble Gases:</span>\n\t<ul>\n\t\t<li>​​Show as gases in room conditions.</li>\n\t\t<li>No color and no smell.</li>\n\t\t<li>Have 8 electrons equivalent.</li>\n\t\t<li>Produce vehicles only in special circumstances.</li>\n\t\t<li>It is drawn from the air in liquefaction and distillation.</li>\n\t\t<li>Found in the form of single-atom gases.</li>\n\t\t<li>The very weak internal attraction between their atoms.</li>\n\t\t<li>It has very low melting and boiling grades.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Nitrous Oxide</strong>:\n\t<ul>\n\t\t<li>Nitrous oxide, also known as <strong>laughing gas</strong>, is a colorless gas with a slightly sweet odor that has various applications.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "659a7d75cd2577733fc9dd68",
+  "q": "Which one of the following monatomic? ",
+  "o": [
+   "Hydrogen ",
+   "Sulphur",
+   "Phosphorus ",
+   "Helium "
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Helium</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span><span style=\"font-weight: bolder;\">Monatomic or monoatomic elements</span> are elements that are stable as single atoms.</p>\n\n<p style=\"color: (33, 37, 41);\">For an element to be stable, it needs to have a stable octet of valence electrons.</p>\n\n<ul style=\"color: (33, 37, 41);\">\n\t<li>List of <span style=\"font-weight: bolder;\">Monatomic</span> Elements\n\n\t<ul>\n\t\t<li><span style=\"font-weight: bolder;\">Helium (He)</span></li>\n\t\t<li>neon (Ne)</li>\n\t\t<li>argon (Ar)</li>\n\t\t<li>krypton (Kr)</li>\n\t\t<li>xenon (Xe)</li>\n\t\t<li>radon (Rn)</li>\n\t</ul>\n\t</li>\n\t<li>List of <span style=\"font-weight: bolder;\">Diatomic</span> Elements\n\t<ul>\n\t\t<li>Hydrogen (H<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">2</span>)<br />\n\t\tNitrogen (N<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">2</span>)<br />\n\t\tOxygen (O<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">2</span>)<br />\n\t\tFluorine (F<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">2</span>)<br />\n\t\tChlorine (Cl<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">2</span>)<br />\n\t\tIodine (I<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">2</span>)<br />\n\t\tBromine (Br<span style=\"position: relative;  line-height: 0; vertical-align: baseline; bottom: -0.25em;font-size:10.5px;\">2</span>)</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "659815f4c27aaa6d04a3d536",
+  "q": "Which of the enlisted compounds is termed as slaked lime?",
+  "o": [
+   "Calcium Oxide",
+   "Calcium Hydroxide",
+   "Calcium Sulphate",
+   "Calcium Carbonate"
+  ],
+  "a": 1,
+  "s": "<p>The answer is <u><strong><span style=\"color: rgb(33, 37, 41);\">Calcium Hydroxide.</span></strong></u></p>\n\n<p><u><strong><span style=\"color: rgb(33, 37, 41);\">Explanation:-</span></strong></u></p>\n\n<ul>\n\t<li><strong>Calcium oxide (CaO), often known as quicklime</strong> or burnt lime, is a widely used chemical compound. When q<strong>uicklime is combined with water, a reaction takes place, resulting in calcium hydroxide (Ca(OH)<sub>2</sub>)</strong>.</li>\n\t<li>This process is known as \"slaking of lime\" or hydration of lime. The output, calcium hydroxide, is known as slaked lime or hydrated lime because it is produced using a process called \"slaking.\" The reaction is as follows:</li>\n</ul>\n\n<p>CaO + H<sub>2</sub>O &rarr; Ca(OH)<sub>2</sub></p>\n\n<ul>\n\t<li><strong>Slaked lime is a white, powdery solid that has a strong affinity for carbon dioxide,</strong> and it is commonly used as a mortar in building construction, to reduce the acidity of soils or waste gases, and in water treatment.</li>\n\t<li>The product is a mild alkali that can neutralize acids and thus has many applications in chemistry. It is also the main species present in lime water, which is used as the medium for the limewater CO<sub>2</sub> test.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Calcium Oxide: </strong>As stated before, this is not slaked lime but quicklime. Quicklime is the material that reacts with water to form slaked lime.</li>\n\t<li><strong>Calcium Sulphate</strong>: It is commonly known as gypsum and is used in plaster and drywall.</li>\n\t<li><strong>Calcium Carbonate</strong>: It is usually found naturally as the mineral calcite or aragonite and is a common substance found as rock in all parts of the world, mainly as limestone, marble, and chalk. It is also the main component of eggshells and snail shells. It is used in industry as a building material, dietary calcium supplement, and more.</li>\n</ul>\n\n<p><u><strong><span style=\"color: rgb(33, 37, 41);\">Conclusion:-</span></strong></u></p>\n\n<p><strong>So, <span style=\"color: rgb(33, 37, 41);\">Calcium Hydroxide is slaked lime.</span></strong></p>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "6587f4af727f7f5d8a897051",
+  "q": "What happens to the electropositive character of elements on moving from left to right in a periodic table?",
+  "o": [
+   "Increases",
+   "Decreases",
+   "First increases then decreases",
+   "First decreases then increases"
+  ],
+  "a": 1,
+  "s": "<p>The answer is <strong><span style=\"color: rgb(33, 37, 41);\">Decreases</span></strong></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span>Periodic Trend: This term refers to the predictable change in a particular characteristic of elements as you move across the periodic table. Electropositive character is one such trend.</p>\n\n<p>Atomic Radius: This represents the size of an atom. As you move from left to right in a period, the atomic radius decreases, contributing to increasing nuclear charge that holds electrons more tightly and decreases electropositivity.</p>\n\n<p>Ionization Energy: Ionization energy is the energy required to remove an electron from a gaseous atom or ion. This energy generally increases from left to right across a period due to increasing nuclear charge, which makes it harder for atoms to lose electrons, resulting in a decrease in electropositive character.</p>\n\n<p><strong><u>Explanation:-</u></strong></p>\n\n<ul>\n\t<li>The<strong> electropositive character of elements decreases as we move from left to right across a period in the periodic table.</strong></li>\n\t<li><strong>Electropositivity is the ability of an atom to lose electrons and form positive ions.</strong></li>\n\t<li>This property is characteristic of metals, which are found on the left side of the periodic table.</li>\n\t<li>The <strong>alkali metals in group one of the periodic table are the most electropositive elements.</strong></li>\n\t<li>As we move from left to right across a period,<strong> the number of protons in the nucleus increases, leading to a stronger attraction between the negatively charged electrons and positively</strong> charged nucleus; thus, <strong>atoms become less willing to lose their electrons.</strong></li>\n\t<li>Simply put, t<strong>he electropositive character decreases.</strong></li>\n</ul>\n\n<p><strong><u>Conclusion:-</u></strong></p>\n\n<p>So, the electropositive character of elements on moving from left to right in a periodic table <span style=\"font-weight: bolder;\">Decreases</span></p>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "6587f3dc80a59b9b798e8cf0",
+  "q": "The electronic configuration of an element M is 2, 8, 4 in modern periodic table. The element is placed in which group? ",
+  "o": [
+   "4<span style=\"position: relative;  line-height: 0; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">th</span> group",
+   "2<span style=\"position: relative;  line-height: 0; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">nd </span>group",
+   "14<span style=\"position: relative;  line-height: 0; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">th </span>group",
+   "18<span style=\"position: relative;  line-height: 0; vertical-align: baseline; top: -0.5em;font-size:10.5px;\">th </span>group"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is<strong> the 1<span style=\"color: rgb(33, 37, 41);\">4</span><span style=\"color: rgb(33, 37, 41); position: relative; line-height: 0; vertical-align: baseline; top: -0.5em; font-size:10.5px;\">th</span><span style=\"color: rgb(33, 37, 41);\"> group.</span></strong></p>\n\n<p><strong><span style=\"color: rgb(33, 37, 41);\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /> <u style=\"font-family: var(--bs-body-font-family); text-align: var(--bs-body-text-align); font-size: 21px; font-weight: bolder; display: inline !important;\">Key Points</u></span></span></strong></p>\n\n<ul>\n\t<li><strong>Periodic Table: </strong>The periodic table arranges elements according to their atomic number and electron configuration, revealing trends in element properties.</li>\n\t<li><strong>Electron Configuration:</strong> The arrangement of electrons in an atom's electron shell. It dictates an element's chemical and physical properties.</li>\n\t<li><strong>Valence Electrons:</strong> The electrons in an atom's outermost shell are the valence electrons. They participate in chemical reactions and determine the atom's reactivity.</li>\n\t<li><strong>Groups in the Periodic Table:</strong> Elements are arranged into 18 vertical groups according to their valence electron configuration.</li>\n</ul>\n\n<p><strong><u>Explanation:-</u></strong></p>\n\n<p>The electronic configuration for the given element M is 2, 8, 4. This indicates it has 2 electrons in the first (K) shell, 8 in the second (L) shell, and 4 in the third (M) shell.</p>\n\n<ul>\n\t<li>In the modern periodic table, the group number of main group elements (not the transition metals) is determined by the number of valence electrons.</li>\n\t<li>The valence electrons are the electrons in the outermost shell of an atom, and these electrons are responsible for an element's chemical behavior or its reactivity.</li>\n\t<li>To determine the group, we need to understand some rules:</li>\n\t<li>1. If the element is in s block, then the group number is equal to the number of valence electrons.</li>\n\t<li>Example: Mg(12) - 2,8,2</li>\n\t<li>Group = No. of valence electrons = 2</li>\n\t<li>2. If the element is in the p block, then the number of the group can be determined by the formula: (Number of valence electrons + 10)</li>\n\t<li>Example: S(16) - 2,8,6</li>\n\t<li>Group = No. of valence electrons + 10 = 6 + 10 = 16<br />\n\t </li>\n</ul>\n\n<p>Similarly, The electronic configuration of an element M is 2, 8, 4 will be in 4+10<br />\nSo, as element M has 4 electrons in its outermost shell, it is placed in the 14th group.</p>\n\n<p><u><strong>Conclusion:-</strong></u></p>\n\n<p>So, The element is placed in the <strong>14th group.</strong></p>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "6571466336439d2a06cbfa59",
+  "q": "What would be to pH of a solution which turns red litmus blue?",
+  "o": [
+   "1",
+   "4",
+   "5",
+   "10"
+  ],
+  "a": 3,
+  "s": "<p>The answer is <u><strong>10</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li><strong>pH scale: </strong>The pH scale measures how acidic or basic a substance is. The scale ranges from 0 to 14. A pH of 7 is neutral. A pH less than 7 is acidic. A pH greater than 7 is basic.</li>\n\t<li><strong>Litmus Paper:</strong> Litmus paper is an indicator used to determine whether a substance is acidic or basic. Red litmus paper turns blue under basic conditions and blue litmus paper turns red under acidic conditions.</li>\n\t<li><strong>Acids and Bases</strong>: Acids are substances that produce hydrogen ions (H+) when dissolved in water. Bases are substances that produce hydroxide ions (OH-) when dissolved in water. This production of ions is responsible for the acidic or basic nature of substances.</li>\n</ul>\n\n<p><u><strong>Explanation:-</strong></u></p>\n\n<ul>\n\t<li>A solution that turns red litmus paper blue is basic.</li>\n\t<li>The pH scale runs from 0 to 14.</li>\n\t<li>Anything below 7 is considered acidic, 7 is considered neutral, and anything above 7 is considered basic (also known as alkaline).</li>\n\t<li>Hence, if a solution turns red litmus paper blue, it would indicate that the solution is basic and hence would have a pH value of over 7.</li>\n</ul>\n\n<p><u><strong>Conclusion:-</strong></u></p>\n\n<p>So, the pH of a solution which turns red litmus blue is 10</p>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "656f37fecc356479811d813f",
+  "q": "Silver article become black on prolonged exposure to air. This is due to formation of",
+  "o": [
+   "Ag<sub>3</sub>N",
+   "Ag<sub>2</sub>S",
+   "Ag<sub>2</sub>O",
+   "Ag<sub>2</sub>SO<sub>3</sub>"
+  ],
+  "a": 1,
+  "s": "<p style=\"color: (33, 37, 41);\">The correct answer is<u><span style=\"font-weight: bolder;\"> ​Ag<span style=\"position: relative; line-height: 0; vertical-align: baseline; bottom: -0.25em; font-size:10.5px;\">2</span>S.</span></u></p>\n\n<p style=\"color: (33, 37, 41);\"><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span> </span></p>\n\n<ul style=\"color: (33, 37, 41);\">\n\t<li>Silver articles become <strong>black </strong>on prolonged exposure to air.</li>\n\t<li>After an <span style=\"font-weight: bolder;\">interval of time,</span> it will form <span style=\"font-weight: bolder;\">silver sulphide</span> after coming in contact with <span style=\"font-weight: bolder;\">oxygen and Hydrogen sulphide</span> present in the atmospheric air.</li>\n\t<li><span style=\"color: (32, 33, 36);\">The phenomenon </span><span style=\"font-weight: bolder;\">is</span><span style=\"color: (32, 33, 36);\"> known as corrosion. It </span><span style=\"font-weight: bolder;\">is</span><span style=\"color: (32, 33, 36);\"> called </span><span style=\"font-weight: bolder;\">silver</span><span style=\"color: (32, 33, 36);\"> tarnishing, particularly for </span><span style=\"font-weight: bolder;\">silver</span><span style=\"color: (32, 33, 36);\">. The </span><span style=\"font-weight: bolder;\">black</span><span style=\"color: (32, 33, 36);\"> substance obtained </span><span style=\"font-weight: bolder;\">is</span><span style=\"color: (32, 33, 36);\"> known as the </span><span style=\"font-weight: bolder;\">silver</span><span style=\"color: (32, 33, 36);\"> sulphide.</span></li>\n\t<li><span style=\"font-weight: bolder;\">Silver sulphide</span> is also black in<span style=\"font-weight: bolder;\"> colour.</span></li>\n\t<li>The reaction that happens is:\n\t<ul>\n\t\t<li><span style=\"font-weight: bolder;\">4Ag + O<sub>2</sub> + 2H<sub>2</sub>S &rarr; 2Ag<sub>2</sub>S + 2H<sub>2</sub>O</span></li>\n\t</ul>\n\t</li>\n\t<li>A dense black solid is the only <span style=\"font-weight: bolder;\">sulfide of silver. </span>It is useful as a <span style=\"font-weight: bolder;\">photosensitizer in photography.</span> It constitutes the <span style=\"font-weight: bolder;\">tarnish that forms over time on silverware and other silver objects. </span></li>\n\t<li>The <span style=\"font-weight: bolder;\">size of silver sulfide particles in deposited powders and colloidal solutions</span> has been estimated with the <span style=\"font-weight: bolder;\">use of X-ray diffraction, dynamic light scattering, transmission electron microscopy, and Brunauer&ndash;Emmett&ndash;Teller techniques.</span></li>\n\t<li>The <span style=\"font-weight: bolder;\">average size of silver sulfide Ag2S nanoparticles in stable colloidal solutions is equal to 10&ndash;20 nm</span>. Special attention has been devoted to the investigation of the <span style=\"font-weight: bolder;\">stability of synthesized colloidal solutions on the duration of their storage. </span></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "63eceea70861efd399fa6054",
+  "q": "The chemical reactions which release heat are _______ reactions.",
+  "o": [
+   "None of these",
+   "Exothermic",
+   "Photochemical",
+   "<span style=\"color: rgb(33, 37, 41);\">Endothermic</span>"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is<strong> <span style=\"\"><u>Exothermic</u>.</span></strong></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li><strong><span style=\"\">Exothermic reaction</span></strong>\n\n\t<ul>\n\t\t<li><span style=\"\">​</span>An exothermic process is a<strong> thermodynamic process</strong> or reaction that releases energy from the system to its surroundings, typically in the form of heat but also in the <strong>form of light</strong> (such as a spark, flame, or flash), <strong>electricity</strong> (such as a battery), or <strong>sound</strong> (such as an explosion heard when burning hydrogen).</li>\n\t\t<li>In thermodynamics, this energy is known as an exothermic reaction. <strong>Marcellin Berthelot,</strong> a French chemist from the <strong>19th century</strong>, was the first to use the term exothermic.</li>\n\t\t<li>In the physical sciences, the idea is frequently applied to chemical reactions in which the <strong>energy</strong> of chemical bonds is converted <strong>into thermal energy (heat).<strong>​​</strong></strong></li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong><span style=\"\">Endothermic reaction</span></strong>\n\n\t<ul>\n\t\t<li><strong><span style=\"\">​</span></strong>Any thermodynamic process with an increase in the system's <strong>enthalpy H</strong> (or internal energy U) is an endothermic process in thermochemistry.</li>\n\t\t<li><strong>Heat transfer</strong> into a closed system typically occurs when a closed system <strong>absorbs</strong> thermal energy from its surroundings.</li>\n\t\t<li>As a result, an endothermic reaction typically results in the system's <strong>temperature rising</strong> and the surrounding temperature falling.</li>\n\t\t<li>It could be a physical process like <strong>melting ice cubes</strong> or a chemical one like dissolving <strong>ammonium nitrate (NH<sub>4</sub>NO<sub>3</sub>) </strong>in water (H<sub>2</sub>O).</li>\n\t</ul>\n\t</li>\n\t<li><strong>Photochemical reaction</strong>\n\t<ul>\n\t\t<li>The photochemical reaction is none other than a chemical reaction that starts with<strong> light being absorbed as a form of energy.</strong></li>\n\t\t<li>A thorough description of the primary events as outlined by the classification of photochemical reaction pathways should ideally be included in the mechanism of a photo reaction.</li>\n\t\t<li>The structure and fate of any reactive intermediates, as well as their lifetimes and reactivities, are revealed by the <strong>quantum yields </strong>and, as a result, the rate constants of all relevant <strong>photophysical</strong> and photochemical processes.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "63eb908a09fec284c66efb26",
+  "q": "Who discovered oxygen?",
+  "o": [
+   "Albert Einstein",
+   "John Emburey",
+   "Graham Bell",
+   "Joseph Priestly"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Joseph Priestley.</strong></u><span style=\"user-select: initial !important; display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul style=\"color: (30, 43, 51);    user-select: initial !important;\">\n\t<li style=\"user-select: initial !important;\"><strong>Joseph Priestly discovered Oxygen</strong><span style=\"user-select: initial !important; font-weight: bolder;  line-height: 20px;\">.</span>\n\n\t<ul>\n\t\t<li>It is a chemical element with the <strong>symbol O and atomic number 8.</strong></li>\n\t\t<li>It is a member of the chalcogen group in the periodic table, a highly reactive nonmetal, and an oxidizing agent that readily forms oxides with most elements as well as with other compounds. </li>\n\t\t<li>When Joseph Priestley discovered oxygen in <strong>1774</strong>, he answered age-old questions of why and how things burn.  </li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Symbol</strong>: O</li>\n\t<li><strong>Atomic mass</strong>: 15.999 u</li>\n\t<li><strong>Atomic number</strong>: 8</li>\n\t<li><strong>Electron configuration:</strong> [He] 2s&sup2;2p⁴</li>\n\t<li><strong>Electronegativity:</strong> 3.44</li>\n\t<li><strong>Discoverers:</strong> Joseph Priestley, Antoine Lavoisier, Carl Wilhelm Scheele</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Albert Einstein</strong>\n\n\t<ul>\n\t\t<li>He was a German-born Physicist, widely acknowledged to be one of the greatest physicists of all time.</li>\n\t\t<li>He revolutionized modern physics and quantum mechanics with his famous thesis on the Theory of Relativity and the photoelectric effect.</li>\n\t\t<li>He is widely known to the people for the mass-energy equivalence formula, <strong>E= mc<sup>2</sup>.</strong></li>\n\t\t<li>In 1921, he won the Nobel Prize for physics for his explanation of the photoelectric effect. </li>\n\t</ul>\n\t</li>\n\t<li><strong>Alexander Graham Bell</strong> invented the telephone in 1876.\n\t<ul>\n\t\t<li>Alexander Graham Bell called on his assistant Thomas Watson on 10 March 1876.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "63e1ee4d1104f539c50272d7",
+  "q": "What is the structural geometry of CH<sub>4</sub>:",
+  "o": [
+   "Octahedral",
+   "Tetrahedral",
+   "Linear",
+   "Trigonal planar"
+  ],
+  "a": 1,
+  "s": "<p>The correct option is <u><strong>Tetrahedral</strong></u>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>The structural geometry of CH<sub>4</sub> is <strong>tetrahedral.</strong></li>\n\t<li>The central <strong>carbon</strong> atom is attached to <strong>4 hydrogen</strong> atoms.</li>\n\t<li>It shows the <strong>AX<sub>4</sub> generic formula</strong> of VSEPR theory.</li>\n\t<li>It has <strong>no lone pair</strong> of electrons on a central carbon atom.</li>\n\t<li>The four outer hydrogen bonds are arranged at the corners of the <strong>regular tetrahedron</strong>.</li>\n\t<li>It has a bond angle of <strong>109.5 degrees</strong> within H-C-H bonds.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span> <strong>Octahedral</strong></p>\n\n<ul>\n\t<li>Octahedral geometry is formed within the molecules which shows <strong>AX6, AX5E, and AX4E2</strong> generic formula of VSEPR theory.</li>\n\t<li>Here, the central atom is surrounded by <strong>6, 5, and 4 bonded</strong> atoms.</li>\n\t<li>It has <strong>0, 1, and 2 lone pair</strong> electrons.</li>\n\t<li>It has <strong>90 degrees</strong> bond angle.</li>\n</ul>\n\n<p><strong>Linear</strong></p>\n\n<ul>\n\t<li>Linear geometry is formed within the molecules which shows <span style=\"font-weight: 700;\">AX, AX2, and AXE</span> generic formula of VSEPR theory.</li>\n\t<li>Here, the central atom is surrounded by <span style=\"font-weight: 700;\">0 and 1 bonded</span> atoms.</li>\n\t<li>It has <span style=\"font-weight: 700;\">0 and 1 lone pair</span> electrons.</li>\n\t<li>It has <strong>18</strong><span style=\"font-weight: 700;\">0 degrees</span> bond angle.</li>\n</ul>\n\n<p><strong>Trigonal planar</strong></p>\n\n<ul style=\"\">\n\t<li>Trigonal planar geometry is formed within the molecules which shows <span style=\"font-weight: 700;\">AX3, AX2E, and AXE2</span> generic formula of VSEPR theory.</li>\n\t<li>Here, the central atom is surrounded by <strong>3</strong><span style=\"font-weight: 700;\">, 2, and 1 bonded</span> atoms.</li>\n\t<li>It has <span style=\"font-weight: 700;\">0, 1, and 2 lone pair</span> electrons.</li>\n\t<li>It has <strong>12</strong><span style=\"font-weight: 700;\">0 degrees</span> bond angle.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "63e3969a3f8e45e94af57abb",
+  "q": "According to Dalton's atomic theory, an atom can-",
+  "o": [
+   "Be created",
+   "Be destroyed",
+   "Be created and destroyed",
+   "Neither be created nor destroyed"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Neither be created nor destroyed.</strong></u><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li>Atoms could not be subdivided, <strong>generated, or destroyed.</strong></li>\n\t<li>As reported by <strong>Dalton atomic theory,</strong> atoms are divisible particles and could be generated in a chemical reaction.</li>\n\t<li>Atoms of a given element are similar in <strong>size, mass, and other properties.</strong></li>\n\t<li>Atoms of dissimilar elements vary in <strong>size, mass, and other properties.</strong></li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>Atoms of <strong>dissimilar elements can merge in simple whole number </strong>proportions to form chemical compounds.</li>\n\t<li>All matter is made up of very tiny particles known as <strong>atoms.</strong></li>\n\t<li> Atoms of<strong> a particular element are dissimilar</strong> from those of any other element.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 37] CT 1: Chemistry",
+  "year": "2026",
+  "qid": "63ea5cb74d1cafb2bd27e2c3",
+  "q": "Which non metal is used in water purification?",
+  "o": [
+   "Phosphorous",
+   "Bromine",
+   "Chlorine",
+   "Sulphur"
+  ],
+  "a": 2,
+  "s": "<p>The correct answer is <u><strong>Chlorine.</strong></u></p>\n\n<p><u><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></strong></u></p>\n\n<ul>\n\t<li><strong>Chlorine</strong>\n\n\t<ul>\n\t\t<li><strong>​Chlorine </strong>is a <strong>non-metal</strong> and it is used in water <strong>purification</strong>.</li>\n\t\t<li>At room <strong>temperature</strong>, chlorine is a gas that is yellow-green.</li>\n\t\t<li>At low <strong>concentrations</strong>, <strong>chlorine </strong>emits a strong, unpleasant smell that is comparable to that of bleach.</li>\n\t\t<li>As chlorine gas has a density that is around <strong>2.5 times</strong> that of air, it will first settle close to the ground in places with little air <strong>movement</strong>.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li>Because chlorine has a small water <strong>solubility</strong>, it combines with moisture to produce <strong>hypochlorous </strong>and <strong>hydrochloric </strong>acids<strong> (HCl)</strong>.</li>\n\t<li>For <strong>storage </strong>and <strong>transportation</strong>, chlorine is frequently compressed and cooled to form an<strong> amber-colored</strong> liquid.</li>\n</ul>\n"
+ }
+]

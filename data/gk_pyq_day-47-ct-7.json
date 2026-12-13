@@ -1,0 +1,184 @@
+[
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "62511e5c4c625ba1d4b6b340",
+  "q": "Which of the following is NOT a medium for a mechanical wave, that is sound, to travel?",
+  "o": [
+   "Air",
+   "Water",
+   "Steel",
+   "Vacuum"
+  ],
+  "a": 3,
+  "s": "<p>The correct answer is <u><strong>Vacuum.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li>A sound may be a type of energy that results from an object's or body's vibration.</li>\n\t<li>Sound travels through air particles and wishes a medium to go through.</li>\n\t<li>The vacuum, as we all know, is an empty space barren of all stuff.</li>\n\t<li>It is a place where the gaseous pressure is significantly lower than the atmospheric pressure.</li>\n\t<li>The sound may be a mechanical wave and requires a medium to travel. during a vacuum, sound cannot travel because there are not any molecules that can vibrate or convey the wave. Hence, sound cannot travel in a vacuum.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Mechanical Wave:</strong>\n\n\t<ul>\n\t\t<li>A mechanical wave may be a wave that is a <strong>vibration in matter, transferring energy through a cloth.</strong></li>\n\t\t<li>Not all waves are like this. for instance, electromagnetic waves like visible light are not mechanical because they can travel through the vacuum of space to reach us from the sun.</li>\n\t\t<li>Mechanical waves include water waves, sound waves, earthquake waves, and lots more.</li>\n\t\t<li>Like all waves, those of the mechanical variety have peaks, crests, and troughs.</li>\n\t\t<li>They even have a frequency, which is the number of waves that pass by per second, and a wavelength, which is the distance from one peak to the next, or one trough to the subsequent.</li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "65715cf96a90d02f2ebfe700",
+  "q": "Which one of the following media has maximum speed of light?",
+  "o": [
+   "Air ",
+   "Water",
+   "Glass",
+   "Diamond"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>Air</strong></u>.</p>\n\n<p><u><strong>Concept:</strong></u></p>\n\n<ul>\n\t<li>The speed of light is dependent on the refractive index of the medium it is travelling in.</li>\n\t<li>The higher the refractive index of the medium, the lower is the speed of light.</li>\n\t<li>Hence, the speed of light in a medium is inversely proportional to the refractive index of the medium in which it is travelling through.</li>\n\t<li>The speed of light is thus minimum in solids as they are denser and will be maximum in a vacuum as a vacuum is the least dense medium.</li>\n\t<li>Speed of light follows the following order (decreasing order)\n\t<ul>\n\t\t<li>Air > Liquid > Solids > Diamond</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p><u><strong>Explanation:</strong></u></p>\n\n<p>Among the options given:</p>\n\n<ul>\n\t<li>Air:\n\t<ul>\n\t\t<li>The speed of light in air is close to its speed in a vacuum.</li>\n\t\t<li>The refractive index of air is 1.</li>\n\t</ul>\n\t</li>\n\t<li>Water:\n\t<ul>\n\t\t<li>The speed of light in water is slower than in air but faster than in some other materials.</li>\n\t\t<li>The refractive index of water is 1.33.</li>\n\t</ul>\n\t</li>\n\t<li>Glass:\n\t<ul>\n\t\t<li>The speed of light in glass is further reduced compared to air and water. </li>\n\t\t<li>The refractive index of glass is 1.52.</li>\n\t</ul>\n\t</li>\n\t<li>Diamond:\n\t<ul>\n\t\t<li>Diamond has a higher refractive index than air, water, and glass.</li>\n\t\t<li>The refractive index of diamond is 2.42.</li>\n\t</ul>\n\t</li>\n\t<li>So, among the given options, air has the least refractive index and maximum speed of light.</li>\n</ul>\n\n<p>Thus, Air has maximum speed of light.</p>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "5d0e112ffdb8bb5627e9fee5",
+  "q": "A boat at anchor is rocked by waves whose consecutive crests are 125 m apart. The velocity of the wave of the moving crests is 25 ms<sup>-1</sup>. What is the frequency of the rocking of the boat?",
+  "o": [
+   "0.20 (Hz)",
+   "100 (Hz)",
+   "625 (Hz)",
+   "250 (Hz)"
+  ],
+  "a": 0,
+  "s": "<ul>\n\t<li>Distance between two consecutive crests (&lambda;) = 125 m</li>\n\t<li>Velocity of the waves (v) = 25 m/s</li>\n\t<li>We know that velocity v = &lambda;/t where t = time</li>\n</ul>\n\n<p>t = &lambda;/v</p>\n\n<ul>\n\t<li>Now substituting the above value, we get</li>\n</ul>\n\n<p>t = 125 / 25</p>\n\n<p>time (t) = 5</p>\n\n<ul>\n\t<li>We know that frequency (f) = 1/t</li>\n</ul>\n\n<p>We get f = 1/5</p>\n\n<p>= 0. 20 Hz.</p>\n\n<ul>\n\t<li>Hence, we get the frequency of the boat <u><strong>(f) = 0.20 Hz.</strong></u></li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "623072cee1d5330ff476d437",
+  "q": "The sound of thunder is heard much later than the flash of light is seen. What does this show?",
+  "o": [
+   "The speed of sound is much less than the speed of light.",
+   "The speed of sound is thrice the speed of light.",
+   "The speed of sound is twice the speed of light.",
+   "The speed of sound is same as the speed of light."
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong><span style=\"\">The speed of sound is much less than the speed of light.</span></strong></u></p>\n\n<p><u><strong><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></strong></u></p>\n\n<ul>\n\t<li><strong>Sound </strong>is a set of vibrations produced in the air column.</li>\n\t<li>As a result, the speed eventually drops.</li>\n\t<li>Since light waves are electromagnetic, they may flow through any material without the need for a medium, unlike sound, which NEEDS a material medium to do so.</li>\n</ul>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:350px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td><strong>Sound Waves</strong></td>\n\t\t\t<td><strong>Light Waves</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">Require a medium.</span></td>\n\t\t\t<td><span style=\"\">Do not require a medium.</span></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">Travel with a speed of 332 m/s at 0 C.</span></td>\n\t\t\t<td>\n\t\t\t<p><span style=\"\">Travel with a speed of </span></p>\n\n\t\t\t<p><span style=\"\">3 &times; 10<sup>8</sup> m/s.</span></p>\n\t\t\t</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">Are longitudinal waves consisting of compressions and rarefactions</span></td>\n\t\t\t<td><span style=\"\">Are electromagnetic waves consisting of varying electric and magnetic fields?</span></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">Are of different frequencies, giving notes of different pitches.</span></td>\n\t\t\t<td><span style=\"\">Are of different frequencies, resulting in different colours.</span></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td><span style=\"\">Do not travel far as their energy is dissipated easily.</span></td>\n\t\t\t<td><span style=\"\">Can travel through a much greater distance.</span></td>\n\t\t</tr>\n\t</tbody>\n</table>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "634e430fe5db6edd9af07e24",
+  "q": "<p style=\"\">Arrange the following electromagnetic waves according to the increasing frequency:</p>\n\n<p style=\"\">(1) Gamma rays</p>\n\n<p style=\"\">(2) X-rays</p>\n\n<p style=\"\">(3) Radio waves</p>\n\n<p style=\"\">(4) Microwaves </p>\n",
+  "o": [
+   "<span style=\"\">(3), (4), (2), (1)</span>",
+   "<span style=\"\">(1), (2), (4), (3)</span>",
+   "<span style=\"\">(2), (1), (4), (3)</span>",
+   "<span style=\"\">(4), (3), (1), (2)</span>"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is <u><strong>(3), (4), (2), (1).</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li> In order of<strong> increasing frequency and decreasing wavelength,</strong> these are <strong>radio waves, microwaves, infrared radiation, visible light, ultraviolet radiation, X-rays, and gamma rays.<strong>​</strong></strong></li>\n</ul>\n\n<p><strong><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></strong></p>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:350px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td>Gamma Rays </td>\n\t\t\t<td>It consists of the shortest wavelength electromagnetic waves, typically shorter than those of X-rays.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>X-rays</td>\n\t\t\t<td>X-rays are a form of electromagnetic radiation, similar to visible light. Unlike light, however, x-rays have higher energy and can pass through most objects, including the body.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Radio waves</td>\n\t\t\t<td>Radio waves are a type of electromagnetic radiation with the longest wavelengths in the electromagnetic spectrum.</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Microwaves </td>\n\t\t\t<td>Microwaves are a type of electromagnetic radiation, as are radio waves, ultraviolet radiation, X-rays, and gamma rays.</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<p><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/22/11/frequencychart.PNG\" style=\"width: 350px; height: 242px;\" /></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<p><strong>Electromagnetic Wave:</strong> </p>\n\n<ul>\n\t<li>When a charged particle is moving with a constant velocity then it is equivalent to an electric current which only creates a magnetic field around it.</li>\n\t<li>Electromagnetic waves can be produced by an accelerating electric charge</li>\n\t<li>When a charged particle is moving with acceleration then it produced an electromagnetic wave around it. </li>\n</ul>\n\n<p><strong>Applications of Electromagnetic Waves</strong></p>\n\n<ul>\n\t<li>Electromagnetic waves can transmit energy through a vacuum.</li>\n\t<li>Electromagnetic waves play an important role in communication technology.</li>\n\t<li>Electromagnetic waves are used in RADARS.</li>\n\t<li>UV rays are used to detect forged bank notes. Real banknotes don't turn fluorescent under UV light.</li>\n\t<li>Infrared radiation is used for night vision and is used in the security camera.​</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "645424d211ae758acc8975f3",
+  "q": "Which colour has the shortest wavelength out of the following?",
+  "o": [
+   "Red",
+   "Blue",
+   "Yellow",
+   "Green"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong><span style=\"color:  (33, 37, 41);\">Blue</span></strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul style=\"color:  (33, 37, 41);\">\n\t<li><strong><span style=\"color:  (33, 37, 41);\">Blue </span></strong><span style=\"font-weight: bolder;\">color</span> has the <span style=\"font-weight: bolder;\">shortest wavelength</span>.</li>\n\t<li><strong><span style=\"color:  (33, 37, 41);\">Blue </span></strong><span style=\"font-weight: bolder;\">light</span> has the<span style=\"font-weight: bolder;\"> shortest wavelength</span>.</li>\n\t<li><span style=\"font-weight: bolder;\">White light</span> is a<span style=\"font-weight: bolder;\"> combination of all colors</span> in the<span style=\"font-weight: bolder;\"> color spectrum</span>. It has all the<span style=\"font-weight: bolder;\"> colors of the rainbow</span>.</li>\n\t<li>The <span style=\"font-weight: bolder;\">order of colors in light</span>, arranged from <span style=\"font-weight: bolder;\">shortest wavelength to longest</span>, is called the <span style=\"font-weight: bolder;\">visible spectrum of light</span>.</li>\n</ul>\n\n<p><span style=\"display: flex; gap: 6px; align-items: center;\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/important-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Important Points</u></span></strong></span> </span></p>\n\n<ul style=\"color:  (33, 37, 41);\">\n\t<li>The <span style=\"font-weight: bolder;\">image below shows light's visible spectrum, </span>which runs from<span style=\"font-weight: bolder;\"> violet to red.</span> You might recognize the <span style=\"font-weight: bolder;\">spectrum</span> as the <span style=\"font-weight: bolder;\">order of colors in a rainbow. </span></li>\n</ul>\n\n<p style=\"color:  (33, 37, 41);\"><img alt=\"\" src=\"https://cdn.testbook.com/images/production/quesImages/quesImage7805.png\" style=\"height: 259px; width: 350px;\" /></p>\n\n<p style=\"color:  (33, 37, 41);\"><img alt=\"\" src=\"https://cdn.testbook.com/images/production/quesImages/quesImage7806.png\" /></p>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "5cca9eb7fdb8bb2b975a5e0f",
+  "q": "Echoes may be heard more than once due to successive or multiple ________.",
+  "o": [
+   "Diffractions",
+   "Refractions",
+   "Rarefactions",
+   "Reflections"
+  ],
+  "a": 3,
+  "s": "<p style=\"\"><span style=\"font-weight: 700;\"><u style=\"\">CONCEPT</u>:</span></p>\n\n<ul style=\"list-style-type: disc;\">\n\t<li style=\"\"><span style=\"font-weight: 700;\">Echo</span>: If we shout or clap near a suitable reflecting object such as a tall building or a mountain, we will hear the same sound again a little later. This sound which we hear is called an echo.\n\n\t<ul style=\"\">\n\t\t<li style=\"text-align: justify;\"><strong>Echoes </strong>are heard due to the phenomenon of <span style=\"font-weight: 700;\">Reflection of sound waves</span>.</li>\n\t\t<li style=\"text-align: justify;\">To hear the echo clearly, the reflecting object must be more than 17.2 m from the sound source for the echo to be heard by a person standing at the source.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p style=\"\"><span style=\"font-weight: 700;\"><u style=\"\">EXPLANATION:</u></span> </p>\n\n<ul style=\"list-style-type: disc;\">\n\t<li>Echoes are heard more than once due to successive or multiple reflections of Sound.</li>\n\t<li>To hear a distinct echo time interval between the original sound and reflected sound should be at least 0.1s.</li>\n\t<li>For hearing a distinct echo minimum distance between the source of the sound and reflecting surface should be 17.2 m.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "62ac9dd8abf421db3881b7c9",
+  "q": "The number of oscillations per second is called the ______ of oscillation. ",
+  "o": [
+   "amplitude ",
+   "frequency ",
+   "pitch",
+   "time period"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>Frequency</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Frequency is the number of occurrences of a repeating event per unit of time.</strong></li>\n\t<li>Frequency is expressed in units o<strong>f hertz (Hz) which is equivalent to one (event) per second</strong>.</li>\n\t<li>The corresponding period is the time duration of one cycle in a repeating event, so the period is the reciprocal of the frequency.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<div>\n<ul>\n\t<li>The <strong>amplitude</strong> of a periodic variable is a measure of its change in a single period. </li>\n\t<li>The highness or lowness of<strong> sound is called Pitch.</strong> </li>\n\t<li>The time period is the time taken by a complete cycle of the wave to pass a point.</li>\n</ul>\n</div>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "5f351b14a176560d042fd608",
+  "q": "Which of the following is an electromagnetic wave?",
+  "o": [
+   "Infrared rays",
+   "Ultrasonic wave",
+   "Sound wave",
+   "Cathode rays"
+  ],
+  "a": 0,
+  "s": "<p>The correct answer is option <strong>1</strong> i.e <strong><u>Infrared rays.</u></strong></p>\n\n<ul>\n\t<li>Waves that consist of vibrating electric and magnetic fields are called electromagnetic waves.</li>\n\t<li>The examples of electromagnetic waves are:\n\t<ol>\n\t\t<li>Radio waves.</li>\n\t\t<li>Microwaves.</li>\n\t\t<li><strong>Infrared waves.</strong></li>\n\t\t<li>Visible light.</li>\n\t\t<li>Ultraviolet.</li>\n\t\t<li>X-rays.</li>\n\t\t<li>Gamma rays.</li>\n\t</ol>\n\t</li>\n\t<li><strong>Radio waves</strong> are electromagnetic waves with maximum wavelength.</li>\n\t<li><strong>Infrared ray</strong> was discovered by <strong>William Herschell.</strong>\n\t<ul>\n\t\t<li>The heat of the sunlight is due to infrared waves.</li>\n\t\t<li>Infrared waves are used in TV remotes.</li>\n\t</ul>\n\t</li>\n\t<li><strong>Sound waves</strong> are longitudinal waves.\n\t<ul>\n\t\t<li>It can not travel through a vacuum.</li>\n\t\t<li>The study of sound is called<strong> acoustics.</strong></li>\n\t\t<li>Sound travels faster in <strong>solids.</strong></li>\n\t\t<li>Sound waves higher than 20 kHz are called <strong>Ultrasonic sounds.</strong></li>\n\t</ul>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "6304dcdab62050b3d275e0bb",
+  "q": "What is the range (in nm) of <span style=\"\">&lambda; of</span> violet light?",
+  "o": [
+   "450-500",
+   "380-450",
+   "500-570",
+   "620-780"
+  ],
+  "a": 1,
+  "s": "<p>The correct option is <u><strong><span style=\"\">380-450.</span></strong></u></p>\n\n<p><u><strong><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></strong></u></p>\n\n<p>Violet light has a <strong>wavelength of around 400 nm</strong>. Because it is <strong>visible light</strong> comes in the range of <strong>380nm to 700 nm</strong>.</p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<p><strong>Electromagnetic spectrum:</strong></p>\n\n<ul>\n\t<li>The <strong>collection of different types of radiation</strong> from gamma rays to radio waves with their frequency and wavelength range is in a particular order.</li>\n</ul>\n\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:350px;\">\n\t<tbody>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\"><strong>Radiation</strong></td>\n\t\t\t<td style=\"text-align: center;\"><strong>Wavelength (nm)</strong></td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">Gamma -Rays</td>\n\t\t\t<td style=\"text-align: center;\">< 10<sup>-12</sup> m</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">X-Rays</td>\n\t\t\t<td style=\"text-align: center;\"> 1 nm - 1 pm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">Ultraviolet</td>\n\t\t\t<td style=\"text-align: center;\"> 400 nm- 1 nm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">Visible</td>\n\t\t\t<td style=\"text-align: center;\">750 nm - 380 nm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">near-infrared</td>\n\t\t\t<td style=\"text-align: center;\">2.5 &mu;m - 750 nm</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">infrared</td>\n\t\t\t<td style=\"text-align: center;\">25 &mu;m - 2.5 &mu;m</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">microwaves</td>\n\t\t\t<td style=\"text-align: center;\">1 mm - 25 &mu;m</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td style=\"text-align: center;\">radiowave</td>\n\t\t\t<td style=\"text-align: center;\">> 1 mm</td>\n\t\t</tr>\n\t</tbody>\n</table>\n\n<p><strong>Wavelength:</strong> </p>\n\n<ul>\n\t<li>It is the <strong>separation between </strong>the corresponding points of <strong>two successive waves</strong>. Two points or particles in the same phase are referred to as \"corresponding points.\"</li>\n</ul>\n\n<p><strong>Radiation:</strong></p>\n\n<ul>\n\t<li>\n\t<p>In physics, it is the<strong> flow of atomic and subatomic particles</strong>, along with <strong>waves.</strong><br />\n\tExamples: <strong>Heat rays, light rays, and X-rays</strong>.</p>\n\t</li>\n</ul>\n\n<p><strong>Waves:</strong></p>\n\n<ul>\n\t<li>\n\t<p>The <strong>regular, systematic spread of disturbances</strong> from one location to another.</p>\n\t</li>\n\t<li>\n\t<p>The waves that travel on the water's surface are the most well-known, but waves also exist in sound, light, and the movement of subatomic particles.</p>\n\t</li>\n\t<li>\n\t<p>The <strong>disturbance oscillates regularly </strong>(see the periodic motion) with a set frequency and wavelength in the simplest waves.</p>\n\t</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "627ee7259b0714b2b0d74c11",
+  "q": "Which of the following has the shortest wavelength?",
+  "o": [
+   "Visible rays",
+   "Gamma rays",
+   "Infrared rays",
+   "X-rays"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <u><strong>Gamma Rays.</strong></u></p>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></p>\n\n<ul>\n\t<li><strong>Gamma rays</strong> have the <strong>shortest wavelength</strong> and <strong>highest frequency (energy)</strong> in the electromagnetic spectrum.</li>\n\t<li>They are <strong>electromagnetic waves</strong> with <strong>wavelengths </strong>in the range of <strong>10<sup>-12</sup>m</strong> and <strong>frequencies</strong> around <strong>10<sup>20</sup>- 10<sup>24 </sup>Hz.</strong></li>\n\t<li>They have a <strong>high penetrating power</strong>.</li>\n\t<li>They are a result of decaying radioactive material and can also be found in outer space.</li>\n\t<li>They are <strong>used in medical applications</strong> for sterilisation of equipment and cancer treatment.</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span></strong></span></p>\n\n<ul>\n\t<li> Other radiations in the Electromagnetic spectrum are:</li>\n</ul>\n\n<p><img alt=\"\" src=\"//cdn.testbook.com/images/production/quesImages/qImage65d4860aea68983b78e62fb4.png\" style=\"width: 500px; height: 250px;\" /></p>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "5e82ddf0f60d5d627b80b34c",
+  "q": "What type of waves are light wave?",
+  "o": [
+   "Transverse wave",
+   "Longitudinal wave",
+   "Both A &amp; B",
+   "None"
+  ],
+  "a": 0,
+  "s": "<p style=\"\"><span style=\"font-weight: 700;\"><u style=\"\">CONCEPT</u>:</span></p>\n\n<ul style=\"\">\n\t<li style=\"\"><span style=\"font-weight: 700;\">Wave: </span>The disturbance that transfers energy from one place to another<span style=\"font-weight: 700;\"> </span>is called a wave.</li>\n</ul>\n\n<p style=\"\">There are mainly <span style=\"font-weight: 700;\">two types of waves</span>:</p>\n\n<ol style=\"list-style-type: upper-alpha; margin-left: 40px;\">\n\t<li style=\"\"><span style=\"font-weight: 700;\">Transverse waves: </span>The wave in which the movement of the particles is at right angles to the motion of the energy is called a transverse wave. <span style=\"font-weight: 700;\">Light is an example</span> of a transverse wave.</li>\n\t<li style=\"\"><span style=\"font-weight: 700;\">Longitudinal wave: </span>The wave in which the movement of the particles is parallel to the motion of the energy is called a longitudinal wave. The sound<span style=\"font-weight: 700;\"> wave</span> is an example of a longitudinal wave.</li>\n</ol>\n\n<p style=\"\"><span style=\"font-weight: 700;\"><u style=\"\">EXPLANATION</u>:</span></p>\n\n<ul>\n\t<li><strong>Light-wave is a transverse wave </strong>because its components vibrate perpendicular to its direction of propagation. So option 1 is correct.</li>\n</ul>\n"
+ },
+ {
+  "paper": "[Day 47] CT 7: Physics (Wave)",
+  "year": "2026",
+  "qid": "625a6073845fb109a98f2888",
+  "q": "<span style=\"\">Soap bubbles viewed in white light show colours. The phenomenon responsible for it is following</span>",
+  "o": [
+   "<span style=\"\">Scattering</span>",
+   "<span style=\"\">Interference</span>",
+   "<span style=\"\">Dispersion</span>",
+   "<span style=\"\">Diffraction</span>"
+  ],
+  "a": 1,
+  "s": "<p>The correct answer is <span style=\"\"><u><strong>Interference</strong></u>.</span></p>\n\n<p><span style=\"\"><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/key-point-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Key Points</u></span></strong></span></span></p>\n\n<ul>\n\t<li> The Colour of the soap bubble is due to the i<strong>nterference of reflected light from the film-air interface.</strong></li>\n\t<li>\n\t<p>In the case of <span style=\"font-weight: 700;\">soap bubble</span> made of a transparent soap film with plane parallel faces separated by a distance t as shown in the figure below.</p>\n\t</li>\n</ul>\n\n<p style=\"\"><img alt=\"\" src=\"//storage.googleapis.com/tb-img/production/21/04/F6_Jayesh%20S_22-4-2021_Swati_D7.png\" style=\"width: 310px; height: 235px;\" /></p>\n\n<ul>\n\t<li>Suppose a parallel beam of light is incident on the film at an angle i. The wave is divided into two parts at the upper surface, one is reflected and the other is refracted.</li>\n\t<li>The refracted part enters into two parts; one is transmitted out of the film and the other is reflected back.</li>\n\t<li>Multiple reflections and refraction take place and a number of reflected waves, as well as transmitted waves, are sent by the film.</li>\n\t<li>\n\t<p>The interference of reflected light waves in the thin film results in the formation of either <span style=\"font-weight: 700;\">Constructive</span> or <span style=\"font-weight: 700;\">Destructive</span>.</p>\n\t</li>\n</ul>\n\n<p><span style=\"display: flex;gap: 6px;align-items: center;\"><img height=\"26px\" src=\"//cdn.testbook.com/resources/lms_creative_elements/additional-information-image.png\" width=\"26px\" /><strong><span style=\"vertical-align: middle;font-size: 21px;\"><u>Additional Information</u></span> </strong></span></p>\n\n<ul>\n\t<li><u><span style=\"font-weight: 700;\">Scattering</span></u>: The intensity of scattered light is inversely proportional to the fourth power of the wavelength; provided the scatter is smaller in size than the wavelength of light</li>\n\t<li><u><span style=\"font-weight: 700;\">Dispersion</span></u>: The white light gets split into constituent <strong>\"VIBGYOR\".</strong></li>\n\t<li><strong><u>Diffraction</u></strong>: It is spreading out of any wave due to an encounter with any obstacle.</li>\n</ul>\n"
+ }
+]
