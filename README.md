@@ -27,9 +27,14 @@ with questions for these exams and years:
 | SSC CPO PYST (Old Pattern) | 2024, 2023, 2022, 2020, 2019, 2017 |
 | SSC CHSL PYST (Old Pattern) | 2025, 2024, 2023, 2022-23, 2022, 2021, 2020, 2019, 2018 |
 
-## Data format
+## Data layout
 
-`data/gk_pyq.json` matches the `official400.json` schema used by rrb-mock-practice:
+`data/gk_pyq.json` is a **manifest** (source name, total question count, and the
+list of data files with per-file counts). The questions themselves are sharded by
+exam into `data/gk_pyq_<exam>.json` files so no single file exceeds GitHub's
+100 MB limit.
+
+Each question record matches the `official400.json` schema used by rrb-mock-practice:
 
 ```json
 {
