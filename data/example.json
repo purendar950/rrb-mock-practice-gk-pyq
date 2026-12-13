@@ -1,0 +1,17 @@
+[
+  {
+    "paper": "SSC CGL 2024 Tier 1",
+    "year": "2024",
+    "qid": "SSC-CGL-24-T1-GK-001",
+    "q": "Which article of the Indian Constitution deals with the organization of the Supreme Court?",
+    "o": ["Article 124", "Article 125", "Article 126", "Article 127"],
+    "a": 0,
+    "s": "<p><strong>Correct Answer:</strong> Option A — Article 124</p><p>Article 124 of the Indian Constitution deals with the establishment and constitution of the Supreme Court of India.</p>",
+    "topic": "Indian Polity",
+    "sub": "Supreme Court",
+    "sec": "General Knowledge",
+    "exam": "SSC CGL",
+    "shift": "Shift 1",
+    "source": "testbook"
+  }
+]
