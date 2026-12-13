@@ -44,7 +44,10 @@ Each question record matches the `official400.json` schema used by rrb-mock-prac
   "q": "Which of the following ...?",
   "o": ["Option 1", "Option 2", "Option 3", "Option 4"],
   "a": 2,
-  "s": "<p>The correct answer is ...</p>"
+  "s": "<p>The correct answer is ...</p>",
+  "chapter": "Polity",
+  "topic": "Indian Constitution",
+  "subtopic": "Fundamental Rights"
 }
 ```
 
