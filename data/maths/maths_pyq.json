@@ -1,0 +1,54 @@
+{
+ "source": "Testbook SSC GK PYP Mock Test Series",
+ "total": 43446,
+ "files": [
+  {
+   "file": "maths_pyq_75-days-hard-challenge.json",
+   "count": 1909
+  },
+  {
+   "file": "maths_pyq_dp-head-constable.json",
+   "count": 685
+  },
+  {
+   "file": "maths_pyq_dp-head-constable-awo-tpo.json",
+   "count": 143
+  },
+  {
+   "file": "maths_pyq_delhi-police-constable.json",
+   "count": 1729
+  },
+  {
+   "file": "maths_pyq_pyct.json",
+   "count": 388
+  },
+  {
+   "file": "maths_pyq_ssc-cgl.json",
+   "count": 8024
+  },
+  {
+   "file": "maths_pyq_ssc-cgl-tier-ii.json",
+   "count": 1882
+  },
+  {
+   "file": "maths_pyq_ssc-chsl.json",
+   "count": 8671
+  },
+  {
+   "file": "maths_pyq_ssc-cpo.json",
+   "count": 3562
+  },
+  {
+   "file": "maths_pyq_ssc-gd.json",
+   "count": 6051
+  },
+  {
+   "file": "maths_pyq_ssc-mts.json",
+   "count": 6862
+  },
+  {
+   "file": "maths_pyq_ssc-selection-post.json",
+   "count": 3540
+  }
+ ]
+}
