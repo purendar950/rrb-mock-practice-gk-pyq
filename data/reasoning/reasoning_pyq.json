@@ -1,0 +1,62 @@
+{
+ "source": "Testbook SSC GK PYP Mock Test Series",
+ "total": 43030,
+ "files": [
+  {
+   "file": "reasoning_pyq_75-days-hard-challenge.json",
+   "count": 1932
+  },
+  {
+   "file": "reasoning_pyq_dp-head-constable.json",
+   "count": 782
+  },
+  {
+   "file": "reasoning_pyq_dp-head-constable-awo-tpo.json",
+   "count": 103
+  },
+  {
+   "file": "reasoning_pyq_delhi-police-constable.json",
+   "count": 2276
+  },
+  {
+   "file": "reasoning_pyq_pyct.json",
+   "count": 128
+  },
+  {
+   "file": "reasoning_pyq_ssc-cgl.json",
+   "count": 7191
+  },
+  {
+   "file": "reasoning_pyq_ssc-cgl-tier-ii.json",
+   "count": 185
+  },
+  {
+   "file": "reasoning_pyq_ssc-chsl.json",
+   "count": 7733
+  },
+  {
+   "file": "reasoning_pyq_ssc-cpo.json",
+   "count": 3196
+  },
+  {
+   "file": "reasoning_pyq_ssc-gd.json",
+   "count": 4917
+  },
+  {
+   "file": "reasoning_pyq_ssc-je.json",
+   "count": 2353
+  },
+  {
+   "file": "reasoning_pyq_ssc-mts.json",
+   "count": 6060
+  },
+  {
+   "file": "reasoning_pyq_ssc-selection-post.json",
+   "count": 3384
+  },
+  {
+   "file": "reasoning_pyq_ssc-stenographer.json",
+   "count": 2790
+  }
+ ]
+}
